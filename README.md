@@ -14,7 +14,7 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 
 - **S2**: [S2L2](S2/S2L2), [S2L4](S2/S2L4), [S2L6](S2/S2L6), [S2L7](S2/S2L7)
 - **S3**: [S3L2](S3/S3L2), [S3L4](S3/S3L4), [S3L6](S3/S3L6), [S3L7](S3/S3L7), [S3L8](S3/S3L8)
-- **S4**: [S4L2](S4/S4L2), [S4L5](S4/S4L5), [S4L6](S4/S4L6)
+- **S4**: [S4L2](S4/S4L2), [S4L4](S4/S4L4), [S4L5](S4/S4L5), [S4L6](S4/S4L6)
 - **S5**: [S5L3](S5/S5L3), [S5L5](S5/S5L5), [S5L7](S5/S5L7), [S5L8](S5/S5L8)
 - **S6**: [S6L2](S6/S6L2), [S6L4](S6/S6L4), [S6L5](S6/S6L5), [S6L7](S6/S6L7), [S6L8](S6/S6L8)
 - **S7**: [S7L2](S7/S7L2), [S7L3](S7/S7L3), [S7L5](S7/S7L5), [S7L7](S7/S7L7), [S7L9](S7/S7L9), [S7L10](S7/S7L10)
