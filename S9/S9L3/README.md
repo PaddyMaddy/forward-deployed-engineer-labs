@@ -34,10 +34,10 @@ Design and build a REST API that uses HTTP correctly and documents itself.
 
 ## Expected output
 ```
-$ curl -i -X POST http://127.0.0.1:8000/v1/tickets -H 'Content-Type: application/json' -d '{"title":"VPN drops every 10 minutes","requester":"lead-engineer@example.com","priority":"P2"}'
+$ curl -i -X POST http://127.0.0.1:8000/v1/tickets -H 'Content-Type: application/json' -d '{"title":"VPN drops every 10 minutes","requester":"paddy@paddymaddy.com","priority":"P2"}'
 HTTP/1.1 201 Created
 location: /v1/tickets/1001
-{"id":1001,"title":"VPN drops every 10 minutes","requester":"lead-engineer@example.com","priority":"P2","status":"open","description":null,"created_at":"...","updated_at":"..."}
+{"id":1001,"title":"VPN drops every 10 minutes","requester":"paddy@paddymaddy.com","priority":"P2","status":"open","description":null,"created_at":"...","updated_at":"..."}
 
 $ curl -i http://127.0.0.1:8000/v1/tickets/9999
 HTTP/1.1 404 Not Found

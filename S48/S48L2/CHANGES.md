@@ -9,4 +9,3 @@
 - `COMMANDS.md`: `pytest -q` is now `cd ..; pytest -q`.
 - `COMMANDS.md`: `uv venv && source .venv/bin/activate` is now `uv venv; .venv\Scripts\activate`.
 - `COMMANDS.md`: `Run them from the top folder of these exercise files.` is now `Run them from the project folder (the final folder, where app, sap_mock, scripts, tests and ui are).`. Section 1 itself starts with cd final; app, sap_mock and the sample data are inside final.
-- Sample email addresses of the team are replaced with example addresses.

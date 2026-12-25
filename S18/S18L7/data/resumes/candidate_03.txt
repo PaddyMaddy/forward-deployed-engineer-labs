@@ -1,0 +1,1 @@
+Candidate 03 (sample). Java developer, 8 years. Spring Boot microservices, REST API design, Docker, Kubernetes on Azure, Terraform, CI/CD pipelines, Linux. Mentored junior developers.

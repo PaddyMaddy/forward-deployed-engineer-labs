@@ -1,0 +1,11 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: claims
+resources: [../../base]
+images:
+  - name: claims-api
+    newName: paddymaddyclaims.azurecr.io/claims-api
+    newTag: replace-with-commit-sha
+replicas:
+  - name: claims-api
+    count: 3

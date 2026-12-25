@@ -44,3 +44,10 @@ terraform output role_arn
 git push origin main
 gh run watch
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `docker run --rm -v "$PWD:/repo" -w /repo rhysd/actionlint:...`: `docker run --rm -v "${PWD}:/repo" -w /repo rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667 -color .github/workflows/pipeline.yml`. PowerShell reads $PWD:/repo as a drive-qualified variable; ${PWD} is needed.
+- Instead of `python3 -c "import urllib.parse; print(urllib.parse.quote(..., safe=''))"`: `python -c "import urllib.parse; print(urllib.parse.quote('ghcr.io/paddymaddy/summary-api:sha-3f2a9c1', safe=''))"`. Python3 does not exist on Windows (it is a Store shortcut); python runs the same code.

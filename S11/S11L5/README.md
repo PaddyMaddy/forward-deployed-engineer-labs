@@ -22,7 +22,7 @@ Protect a Next.js app with sign-in, a secure session cookie, route protection an
 1. Install Node.js LTS.
 2. `npm install`
 3. Copy `.env.example` to `.env.local` and set SESSION_SECRET to the output of `openssl rand -base64 32`.
-4. Practice accounts (sample only): lead-engineer@example.com with password paddy-practice-2026 (admin) and engagement-lead@example.com with password maddy-practice-2026 (agent).
+4. Practice accounts (sample only): paddy@paddymaddy.com with password paddy-practice-2026 (admin) and maddy@paddymaddy.com with password maddy-practice-2026 (agent).
 
 ## Steps (same order as the video)
 1. Read lib/session.ts, app/actions/auth.ts, proxy.ts and lib/dal.ts.

@@ -1,0 +1,6 @@
+pillow>=12.0
+pytesseract>=0.3.13
+pytest>=9.0
+# programs: tesseract 5.x and ffmpeg (ffmpeg.org)
+# optional engines: openai>=3.60 (gpt-transcribe), faster-whisper>=1.2 (local Whisper), pyttsx3 (OS voices)
+langchain-core

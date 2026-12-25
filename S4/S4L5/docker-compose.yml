@@ -1,0 +1,10 @@
+services:
+  app:
+    build: ./app
+    expose: ["8000"]            # reachable only on the Compose network, not from the host
+  proxy:
+    image: nginx:1.30-alpine
+    ports: ["8080:80"]
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on: [app]

@@ -1,0 +1,32 @@
+# The same pipeline in Azure DevOps (overview). Approvals live on the "production" environment in Azure DevOps;
+# AWS access uses an OIDC service connection (AWS Toolkit for Azure DevOps).
+trigger: { branches: { include: [main] } }
+pr: { branches: { include: ["*"] } }
+pool: { vmImage: ubuntu-24.04 }
+
+stages:
+  - stage: Test
+    jobs:
+      - job: test
+        steps:
+          - script: curl -LsSf https://astral.sh/uv/install.sh | sh && echo "##vso[task.prependpath]$HOME/.local/bin"
+          - script: uv sync --locked && uv run ruff check . && uv run pytest -q --junitxml=junit.xml
+          - task: PublishTestResults@2
+            inputs: { testResultsFiles: junit.xml }
+  - stage: BuildPush
+    dependsOn: Test
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+    jobs:
+      - job: build
+        steps:
+          - script: docker buildx build -t summary-api:$(Build.SourceVersion) .
+  - stage: DeployProduction
+    dependsOn: BuildPush
+    jobs:
+      - deployment: prod
+        environment: production          # approvals and checks configured on the environment
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - script: bash scripts/deploy.sh prod summary-api:$(Build.SourceVersion)

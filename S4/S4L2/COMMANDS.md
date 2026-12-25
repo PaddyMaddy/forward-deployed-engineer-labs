@@ -31,8 +31,8 @@ chmod +x scripts/*.sh
 ## 4. SSH
 
 ```bash
-ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_lab -C lead-engineer@example.com
-(not run)
+ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_lab -C paddy@paddymaddy.com
+ssh-copy-id -i ~/.ssh/id_ed25519_lab.pub paddy@<lab-ip>
 ssh paddymaddy-app
 ```
 
@@ -51,3 +51,10 @@ bash from_windows.sh
 pip install -r requirements.txt
 pytest -q
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `ssh-copy-id -i ~/.ssh/id_ed25519_lab.pub paddy@<lab-ip>`: (not run). There is no second server to copy the key to, and the video does not narrate this command.
+- Add this step: `cp -n ssh/config.example ~/.ssh/config`. The video copies the config blocks; the command is not listed.

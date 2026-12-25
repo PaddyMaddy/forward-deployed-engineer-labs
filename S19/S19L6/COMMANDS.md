@@ -14,8 +14,8 @@ pip install -r requirements.txt "tokenizers<0.22"
 ```bash
 python ask_demo.py
 uvicorn app:app --port 8000
-curl -s localhost:8000/ask -H "X-User: engagement-lead@example.com" -H "content-type: application/json" -d '{"question": "What is the salary band for a senior engineer?"}'
-curl -s localhost:8000/ask -H "X-User: lead-engineer@example.com" -H "content-type: application/json" -d '{"question": "What is the salary band for a senior engineer?"}'
+curl.exe --% -s localhost:8000/ask -H "X-User: maddy@paddymaddy.com" -H "content-type: application/json" -d "{\"question\": \"What is the salary band for a senior engineer?\"}"
+curl.exe --% -s localhost:8000/ask -H "X-User: paddy@paddymaddy.com" -H "content-type: application/json" -d "{\"question\": \"What is the salary band for a senior engineer?\"}"
 ```
 
 ## 3. Incremental indexing

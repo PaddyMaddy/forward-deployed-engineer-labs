@@ -1,0 +1,1 @@
+Candidate 02 (sample). Data scientist, 6 years. Machine learning with scikit-learn and PyTorch, forecasting, Python, SQL, Power BI dashboards, Excel. Presented results to business teams.

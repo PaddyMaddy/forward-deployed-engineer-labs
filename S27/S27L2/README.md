@@ -45,7 +45,7 @@ Build the data-protection controls an enterprise customer will ask about: redact
    stored conversation 2 for [EMAIL]: My password is [PASSWORD] please reset it
 == retention dry run: {'chat': [1, 2], 'ticket_link': []}
 == retention purge:   {'chat': [1, 2], 'ticket_link': []}
-== erasure request for lead-engineer@example.com: deleted 2
+== erasure request for paddy@paddymaddy.com: deleted 2
 == remaining rows: [4, 5]
 == audit chain valid: (True, None)
 == update through the app connection refused: audit_log is append-only

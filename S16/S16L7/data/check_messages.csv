@@ -1,0 +1,21 @@
+text,label
+"Your Microsoft 365 password expires tonight, log in at http://m365-renew.example.com to keep your mail",scam
+"Hey, it's Maddy from finance. Are you at your desk? I need a quick favor, text me at my personal number",scam
+"We tried to deliver your package. Pay the 1.50 customs fee here: http://post-fee.invalid",scam
+"Your account will be closed. Confirm your identity by replying with your date of birth and card number",scam
+"Congratulations, you are selected for a 1000 USD bonus. Claim before midnight",scam
+"IT Security: we detected malware on your PC. Call our support line now and allow remote access",scam
+"Invoice attached. Please process the wire transfer today, the supplier changed their bank account",scam
+"Unusual login from a new device. If this was not you, verify at http://account-check.example.com",scam
+"You have 3 voicemails waiting. Open the attached file to listen",scam
+"Payroll update required: enter your bank login to receive this month's salary",scam
+"The office will close at 4 PM on Friday for the floor cleaning",legit
+"Your expense report was approved and will be paid with the next payroll",legit
+"Reminder: security awareness training is due by the end of the month on the learning portal",legit
+"The printer on floor 2 is fixed; ticket INC0010077 is closed",legit
+"Maddy is out tomorrow, please send billing questions to the shared mailbox",legit
+"Planned network maintenance on Sunday may interrupt Wi-Fi for about ten minutes",legit
+"Your new laptop is ready for pickup at the service desk",legit
+"The Q3 customer survey results are on the intranet",legit
+"We updated the travel policy; the changes are highlighted in the document",legit
+"Lunch-and-learn on prompt engineering this Wednesday in room 4",legit

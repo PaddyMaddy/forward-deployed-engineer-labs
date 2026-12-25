@@ -1,0 +1,1 @@
+Candidate 05 (sample). Full-stack engineer, React and FastAPI, Python, SQL, Git, Docker. Recently shipped an LLM chatbot with retrieval (RAG) for a support team and wrote its evaluation suite.

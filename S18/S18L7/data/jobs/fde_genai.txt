@@ -1,0 +1,1 @@
+Forward Deployed Engineer, Generative AI (PaddyMaddy, sample). Build RAG and LLM applications with clients on site: Python, FastAPI, LangChain or LlamaIndex, vector databases, prompt engineering, evaluation, Docker, AWS or Azure. Strong customer communication.

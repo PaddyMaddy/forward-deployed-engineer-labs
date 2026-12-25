@@ -1,0 +1,5 @@
+pillow>=12.0
+pytesseract>=0.3.13
+pytest>=9.0
+# the tesseract program itself (5.x): https://tesseract-ocr.github.io/tessdoc/Installation.html
+# managed services (optional): azure-ai-documentintelligence>=1.0 boto3

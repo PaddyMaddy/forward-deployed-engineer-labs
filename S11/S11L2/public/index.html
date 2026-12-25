@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PaddyMaddy Ticket Board</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>PaddyMaddy Ticket Board</h1>
+    <p id="stats" aria-live="polite">Loading...</p>
+  </header>
+  <div class="layout">
+    <aside class="filters">
+      <form>
+        <label for="priority">Priority</label>
+        <select id="priority" name="priority">
+          <option value="all">All</option>
+          <option value="1">Critical</option>
+          <option value="2">High</option>
+          <option value="3">Moderate</option>
+          <option value="4">Low</option>
+        </select>
+      </form>
+      <p id="errors" class="errors" role="status"></p>
+    </aside>
+    <main id="tickets" class="grid" aria-label="Tickets"></main>
+  </div>
+  <footer class="foot">Sample data. PaddyMaddy service desk practice board.</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+/* Mobile first: one column; wider screens get a sidebar and more columns. */
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7fb; --fg: #1d2330; --card: #ffffff; --muted: #5b6478; --line: #dfe3ec;
+  --p1: #d92d20; --p2: #f79009; --p3: #2e90fa; --p4: #12b76a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #11151c; --fg: #e6e9ef; --card: #1b212c; --muted: #9aa4b8; --line: #2a3242; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.5; }
+.top { padding: 1rem clamp(1rem, 4vw, 2.5rem); border-bottom: 1px solid var(--line); }
+.top h1 { margin: 0; font-size: clamp(1.25rem, 1rem + 1.5vw, 2rem); }
+#stats { margin: .25rem 0 0; color: var(--muted); }
+.layout { display: grid; gap: 1rem; padding: 1rem clamp(1rem, 4vw, 2.5rem); }
+.filters label { display: block; font-weight: 600; margin-bottom: .25rem; }
+.filters select { width: 100%; padding: .5rem; border-radius: .5rem; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
+.errors { color: var(--p1); font-size: .875rem; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+.card { container-type: inline-size; background: var(--card); border: 1px solid var(--line); border-left: .375rem solid var(--muted); border-radius: .75rem; padding: .875rem 1rem; }
+.card h2 { font-size: 1rem; margin: 0 0 .375rem; }
+.card .meta { margin: 0; color: var(--muted); font-size: .875rem; }
+.card.p1 { border-left-color: var(--p1); } .card.p2 { border-left-color: var(--p2); }
+.card.p3 { border-left-color: var(--p3); } .card.p4 { border-left-color: var(--p4); }
+@container (min-width: 22rem) { .card h2 { font-size: 1.125rem; } }
+.foot { padding: 1rem clamp(1rem, 4vw, 2.5rem); color: var(--muted); font-size: .8125rem; }
+@media (min-width: 48rem) {                   /* tablet and up: sidebar + content */
+  .layout { grid-template-columns: 14rem 1fr; align-items: start; }
+  .filters { position: sticky; top: 1rem; }
+}

@@ -21,4 +21,4 @@ All client names and data in this repository are samples; the code is mine.
 - [From 11 days to 1 hour: modernizing auto claims with AI](talks/claims-architecture-talk.md)
 
 ## Contact
-lead-engineer@example.com
+paddy@paddymaddy.com

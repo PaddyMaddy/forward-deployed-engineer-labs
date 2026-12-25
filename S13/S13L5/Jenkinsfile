@@ -1,0 +1,29 @@
+// The same pipeline as a Jenkins declarative pipeline (overview). AWS access comes from an IAM role on the agent
+// (instance profile or IRSA), never from keys typed into Jenkins.
+pipeline {
+  agent { label 'docker' }
+  options { timestamps(); disableConcurrentBuilds() }
+  environment {
+    AWS_REGION = 'us-east-1'
+    ECR_REPOSITORY = 'paddymaddy/summary-api'
+    REGISTRY = sh(returnStdout: true, script: 'echo $(aws sts get-caller-identity --query Account --output text).dkr.ecr.us-east-1.amazonaws.com').trim()
+    IMAGE = "${REGISTRY}/${ECR_REPOSITORY}:sha-${GIT_COMMIT}"
+  }
+  stages {
+    stage('Test') {
+      steps { sh 'uv sync --locked && uv run ruff check . && uv run pytest -q --junitxml=junit.xml' }
+      post { always { junit 'junit.xml' } }
+    }
+    stage('Scan') { steps { sh 'uv export --no-dev --no-hashes --format requirements.txt > requirements.lock.txt && uvx pip-audit -r requirements.lock.txt --strict' } }
+    stage('Build and push') {
+      when { branch 'main' }
+      steps {
+        sh 'aws ecr get-login-password | docker login --username AWS --password-stdin "$REGISTRY"'
+        sh 'docker buildx build --push -t "$IMAGE" .'
+      }
+    }
+    stage('Deploy staging') { when { branch 'main' } steps { sh 'bash scripts/deploy.sh staging "$IMAGE"' } }
+    stage('Approve production') { when { branch 'main' } steps { input message: 'Deploy to production?', submitter: 'release-managers' } }
+    stage('Deploy production') { when { branch 'main' } steps { sh 'bash scripts/deploy.sh prod "$IMAGE"' } }
+  }
+}

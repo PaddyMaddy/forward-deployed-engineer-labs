@@ -22,3 +22,9 @@ EXPLAIN (ANALYZE, BUFFERS) SELECT ticket_id, priority, opened_at FROM tickets_bi
 ```bash
 pytest -q
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `run Q3 (date_trunc('day', opened_at) = timestamptz '2026-06-15 00:00+00') in whatever time zone the server uses`: run SET timezone = 'UTC'; first. Date_trunc uses the session time zone; outside UTC (checked in India, +05:30) the original query matches 0 rows while the rewritten range matches 328, so the two are not equivalent.

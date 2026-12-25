@@ -1,0 +1,601 @@
+message_id,text,label
+MSG-0001,"Hi Paddy, your mailbox is full and will be suspended; verify now at http://paddymaddy-login.example.com/verify.",scam
+MSG-0002,Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.,legit
+MSG-0003,"Hi team, the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual. Thanks!",legit
+MSG-0004,a refund of 312.40 is waiting for you; call +1 555 0100 and share your PIN immediately.,scam
+MSG-0005,"Hi Paddy, your parcel is held until a 2.99 fee is paid; send the card numbers to this address now!!",scam
+MSG-0006,"Good morning, your parcel from the office supplies vendor was delivered to reception; the calendar invite has the details. Have a good day.",legit
+MSG-0007,Congratulations! payroll could not process your salary; open the attached HTML file and sign in now!!,scam
+MSG-0008,"Good morning, the HR portal will be read-only during the upgrade on Saturday; no action needed. Thanks!",legit
+MSG-0009,FYI: Maddy shared the Q4 roadmap in the team folder; reply here if anything is still wrong.,legit
+MSG-0010,the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual.,legit
+MSG-0011,Final notice: your parcel is held until a 2.99 fee is paid; send the card numbers to this address now!!,scam
+MSG-0012,"Hello Paddy, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); no action needed. Have a good day.",legit
+MSG-0013,Reminder: the new expense policy is on the intranet; reply here if anything is still wrong.,legit
+MSG-0014,URGENT: your VPN certificate has been revoked; send the card numbers to this address immediately.,scam
+MSG-0015,Reminder: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; reply here if anything is still wrong.,legit
+MSG-0016,"Good morning, your laptop refresh is scheduled for next week; reply here if anything is still wrong.",legit
+MSG-0017,"Hi team, Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.",legit
+MSG-0018,"Dear customer, you have won a 500 USD gift voucher; open the attached HTML file and sign in immediately.",scam
+MSG-0019,FYI: the all-hands meeting moved to Thursday 11:00 AM; see paddymaddy.com/it/status for updates. Thanks!,legit
+MSG-0020,"Dear customer, your account shows unusual sign-in activity; send the card numbers to this address before 5 PM.",scam
+MSG-0021,FYI: your laptop refresh is scheduled for next week; see paddymaddy.com/it/status for updates.,legit
+MSG-0022,Maddy shared the Q4 roadmap in the team folder; no action needed.,legit
+MSG-0023,Congratulations! a refund of 312.40 is waiting for you; click http://secure-update.invalid/acc to keep access.,scam
+MSG-0024,your account shows unusual sign-in activity; open the attached HTML file and sign in immediately.,scam
+MSG-0025,"Hello Paddy, your parcel from the office supplies vendor was delivered to reception; questions go to the service desk as usual.",legit
+MSG-0026,"FYI: the new expense policy is on the intranet; no action needed. Regards, IT",legit
+MSG-0027,Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; no action needed. Thanks!,legit
+MSG-0028,"Hi Paddy, I need you to buy gift cards for a client today, keep it confidential; click http://secure-update.invalid/acc to keep access.",scam
+MSG-0029,"I need you to buy gift cards for a client today, keep it confidential; verify now at http://paddymaddy-login.example.com/verify before 5 PM.",scam
+MSG-0030,"Hi Paddy, your parcel is held until a 2.99 fee is paid; confirm your bank details at http://refunds.example.com/claim within 24 hours.",scam
+MSG-0031,Reminder: the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual. Have a good day.,legit
+MSG-0032,"Hi Paddy, invoice PM-INV-7781 is overdue and service will stop; send the card numbers to this address or lose access.",scam
+MSG-0033,"URGENT: I need you to buy gift cards for a client today, keep it confidential; reply with the 6-digit code we just sent you or lose access.",scam
+MSG-0034,"Security alert: I need you to buy gift cards for a client today, keep it confidential; call +1 555 0100 and share your PIN or lose access.",scam
+MSG-0035,"your laptop refresh is scheduled for next week; details are on the intranet page. Regards, IT",legit
+MSG-0036,your mailbox is full and will be suspended; open the attached HTML file and sign in or lose access.,scam
+MSG-0037,Reminder: the HR portal will be read-only during the upgrade on Saturday; the calendar invite has the details.,legit
+MSG-0038,Security alert: your password expires today; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0039,"Hi Paddy, your password expires today; verify now at http://paddymaddy-login.example.com/verify now!!",scam
+MSG-0040,"Hi team, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); the calendar invite has the details.",legit
+MSG-0041,FYI: your parcel from the office supplies vendor was delivered to reception; the calendar invite has the details. Have a good day.,legit
+MSG-0042,"URGENT: I need you to buy gift cards for a client today, keep it confidential; open the attached HTML file and sign in within 24 hours.",scam
+MSG-0043,Final notice: a refund of 312.40 is waiting for you; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0044,Final notice: your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access.,scam
+MSG-0045,Security alert: your VPN certificate has been revoked; verify now at http://paddymaddy-login.example.com/verify now!!,scam
+MSG-0046,Security alert: your parcel is held until a 2.99 fee is paid; open the attached HTML file and sign in or lose access.,scam
+MSG-0047,"Hi Paddy, your mailbox is full and will be suspended; open the attached HTML file and sign in immediately.",scam
+MSG-0048,"Hello Paddy, the HR portal will be read-only during the upgrade on Saturday; details are on the intranet page.",legit
+MSG-0049,Congratulations! you have won a 500 USD gift voucher; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0050,"Dear customer, your password expires today; reply with the 6-digit code we just sent you within 24 hours.",scam
+MSG-0051,Reminder: the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual. Have a good day.,legit
+MSG-0052,URGENT: invoice PM-INV-7781 is overdue and service will stop; open the attached HTML file and sign in immediately.,scam
+MSG-0053,Reminder: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); reply here if anything is still wrong.,legit
+MSG-0054,"Hi team, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); see paddymaddy.com/it/status for updates.",legit
+MSG-0055,Reminder: your invoice PM-INV-2210 for October is ready in the billing portal; see paddymaddy.com/it/status for updates. Have a good day.,legit
+MSG-0056,"Hello Paddy, your laptop refresh is scheduled for next week; questions go to the service desk as usual.",legit
+MSG-0057,Congratulations! your password expires today; verify now at http://paddymaddy-login.example.com/verify before 5 PM.,scam
+MSG-0058,Reminder: the HR portal will be read-only during the upgrade on Saturday; reply here if anything is still wrong. Have a good day.,legit
+MSG-0059,the HR portal will be read-only during the upgrade on Saturday; reply here if anything is still wrong.,legit
+MSG-0060,Final notice: you have won a 500 USD gift voucher; call +1 555 0100 and share your PIN now!!,scam
+MSG-0061,Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; see paddymaddy.com/it/status for updates. Thanks!,legit
+MSG-0062,Congratulations! your mailbox is full and will be suspended; verify now at http://paddymaddy-login.example.com/verify before 5 PM.,scam
+MSG-0063,Security alert: your VPN certificate has been revoked; reply with the 6-digit code we just sent you before 5 PM.,scam
+MSG-0064,FYI: Maddy shared the Q4 roadmap in the team folder; no action needed.,legit
+MSG-0065,"Hello Paddy, the all-hands meeting moved to Thursday 11:00 AM; reply here if anything is still wrong. Thanks!",legit
+MSG-0066,"Dear customer, your VPN certificate has been revoked; verify now at http://paddymaddy-login.example.com/verify now!!",scam
+MSG-0067,"Good morning, the HR portal will be read-only during the upgrade on Saturday; reply here if anything is still wrong. Regards, IT",legit
+MSG-0068,"Good morning, your parcel from the office supplies vendor was delivered to reception; details are on the intranet page.",legit
+MSG-0069,your laptop refresh is scheduled for next week; details are on the intranet page.,legit
+MSG-0070,Final notice: your password expires today; open the attached HTML file and sign in.,scam
+MSG-0071,"Reminder: your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual. Regards, IT",legit
+MSG-0072,"Good morning, the HR portal will be read-only during the upgrade on Saturday; reply here if anything is still wrong. Regards, IT",legit
+MSG-0073,"Good morning, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; the calendar invite has the details.",legit
+MSG-0074,Reminder: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; details are on the intranet page. Have a good day.,legit
+MSG-0075,the new expense policy is on the intranet; reply here if anything is still wrong. Have a good day.,legit
+MSG-0076,Final notice: your parcel is held until a 2.99 fee is paid; send the card numbers to this address before 5 PM.,scam
+MSG-0077,Final notice: your password expires today; reply with the 6-digit code we just sent you immediately.,scam
+MSG-0078,your parcel from the office supplies vendor was delivered to reception; see paddymaddy.com/it/status for updates.,legit
+MSG-0079,URGENT: you have won a 500 USD gift voucher; click http://secure-update.invalid/acc to keep access before 5 PM.,scam
+MSG-0080,Congratulations! you have won a 500 USD gift voucher; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0081,Congratulations! invoice PM-INV-7781 is overdue and service will stop; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0082,"Reminder: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); no action needed. Regards, IT",legit
+MSG-0083,"Dear customer, you have won a 500 USD gift voucher; confirm your bank details at http://refunds.example.com/claim or lose access.",scam
+MSG-0084,URGENT: payroll could not process your salary; open the attached HTML file and sign in or lose access.,scam
+MSG-0085,"Congratulations! I need you to buy gift cards for a client today, keep it confidential; call +1 555 0100 and share your PIN or lose access.",scam
+MSG-0086,Security alert: you have won a 500 USD gift voucher; reply with the 6-digit code we just sent you now!!,scam
+MSG-0087,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; the calendar invite has the details.",legit
+MSG-0088,your mailbox is full and will be suspended; call +1 555 0100 and share your PIN or lose access.,scam
+MSG-0089,"Good morning, the HR portal will be read-only during the upgrade on Saturday; details are on the intranet page. Have a good day.",legit
+MSG-0090,FYI: ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page. Thanks!,legit
+MSG-0091,"Hi Paddy, your parcel is held until a 2.99 fee is paid; confirm your bank details at http://refunds.example.com/claim.",scam
+MSG-0092,the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; questions go to the service desk as usual.,legit
+MSG-0093,"Hi team, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; no action needed. Have a good day.",legit
+MSG-0094,Final notice: your VPN certificate has been revoked; call +1 555 0100 and share your PIN within 24 hours.,scam
+MSG-0095,"Hi Paddy, your password expires today; send the card numbers to this address immediately.",scam
+MSG-0096,"I need you to buy gift cards for a client today, keep it confidential; open the attached HTML file and sign in or lose access.",scam
+MSG-0097,URGENT: you have won a 500 USD gift voucher; confirm your bank details at http://refunds.example.com/claim.,scam
+MSG-0098,"Hello Paddy, ticket INC0010042 about the printer on floor 3 is now resolved; no action needed. Have a good day.",legit
+MSG-0099,"Reminder: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; the calendar invite has the details. Regards, IT",legit
+MSG-0100,Congratulations! your password expires today; click http://secure-update.invalid/acc to keep access immediately.,scam
+MSG-0101,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; the calendar invite has the details.",legit
+MSG-0102,"Hello Paddy, the all-hands meeting moved to Thursday 11:00 AM; reply here if anything is still wrong. Regards, IT",legit
+MSG-0103,FYI: ticket INC0010042 about the printer on floor 3 is now resolved; see paddymaddy.com/it/status for updates. Have a good day.,legit
+MSG-0104,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Thanks!",legit
+MSG-0105,FYI: your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual. Thanks!,legit
+MSG-0106,Congratulations! payroll could not process your salary; verify now at http://paddymaddy-login.example.com/verify or lose access.,scam
+MSG-0107,the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual.,legit
+MSG-0108,URGENT: a refund of 312.40 is waiting for you; verify now at http://paddymaddy-login.example.com/verify now!!,scam
+MSG-0109,Security alert: invoice PM-INV-7781 is overdue and service will stop; open the attached HTML file and sign in.,scam
+MSG-0110,Congratulations! your VPN certificate has been revoked; confirm your bank details at http://refunds.example.com/claim within 24 hours.,scam
+MSG-0111,Final notice: invoice PM-INV-7781 is overdue and service will stop; reply with the 6-digit code we just sent you now!!,scam
+MSG-0112,Security alert: your mailbox is full and will be suspended; send the card numbers to this address or lose access.,scam
+MSG-0113,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual.",legit
+MSG-0114,Reminder: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); questions go to the service desk as usual. Have a good day.,legit
+MSG-0115,"Dear customer, your parcel is held until a 2.99 fee is paid; call +1 555 0100 and share your PIN within 24 hours.",scam
+MSG-0116,Reminder: the new expense policy is on the intranet; the calendar invite has the details.,legit
+MSG-0117,"Hello Paddy, the new expense policy is on the intranet; no action needed.",legit
+MSG-0118,Security alert: you have won a 500 USD gift voucher; send the card numbers to this address.,scam
+MSG-0119,Security alert: payroll could not process your salary; call +1 555 0100 and share your PIN.,scam
+MSG-0120,Final notice: your VPN certificate has been revoked; confirm your bank details at http://refunds.example.com/claim.,scam
+MSG-0121,"Good morning, your laptop refresh is scheduled for next week; no action needed. Have a good day.",legit
+MSG-0122,URGENT: your parcel is held until a 2.99 fee is paid; reply with the 6-digit code we just sent you before 5 PM.,scam
+MSG-0123,"Hi Paddy, your password expires today; reply with the 6-digit code we just sent you within 24 hours.",scam
+MSG-0124,FYI: your laptop refresh is scheduled for next week; see paddymaddy.com/it/status for updates. Thanks!,legit
+MSG-0125,"FYI: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0126,"Hello Paddy, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); reply here if anything is still wrong. Regards, IT",legit
+MSG-0127,FYI: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; no action needed.,legit
+MSG-0128,FYI: the all-hands meeting moved to Thursday 11:00 AM; the calendar invite has the details.,legit
+MSG-0129,"Hello Paddy, the HR portal will be read-only during the upgrade on Saturday; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0130,"Hi Paddy, I need you to buy gift cards for a client today, keep it confidential; reply with the 6-digit code we just sent you immediately.",scam
+MSG-0131,"Hello Paddy, the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual.",legit
+MSG-0132,"Congratulations! I need you to buy gift cards for a client today, keep it confidential; click http://secure-update.invalid/acc to keep access before 5 PM.",scam
+MSG-0133,"Hi Paddy, your password expires today; call +1 555 0100 and share your PIN immediately.",scam
+MSG-0134,Reminder: your parcel from the office supplies vendor was delivered to reception; questions go to the service desk as usual. Thanks!,legit
+MSG-0135,your mailbox is full and will be suspended; verify now at http://paddymaddy-login.example.com/verify immediately.,scam
+MSG-0136,Reminder: the HR portal will be read-only during the upgrade on Saturday; the calendar invite has the details.,legit
+MSG-0137,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page. Have a good day.",legit
+MSG-0138,Congratulations! your password expires today; reply with the 6-digit code we just sent you within 24 hours.,scam
+MSG-0139,"Hello Paddy, the all-hands meeting moved to Thursday 11:00 AM; see paddymaddy.com/it/status for updates. Have a good day.",legit
+MSG-0140,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; no action needed.",legit
+MSG-0141,"Hi Paddy, your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access now!!",scam
+MSG-0142,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page.",legit
+MSG-0143,your parcel is held until a 2.99 fee is paid; reply with the 6-digit code we just sent you.,scam
+MSG-0144,Security alert: your password expires today; send the card numbers to this address.,scam
+MSG-0145,Security alert: your password expires today; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0146,"Good morning, your parcel from the office supplies vendor was delivered to reception; reply here if anything is still wrong. Regards, IT",legit
+MSG-0147,"Dear customer, your account shows unusual sign-in activity; call +1 555 0100 and share your PIN or lose access.",scam
+MSG-0148,"Security alert: I need you to buy gift cards for a client today, keep it confidential; confirm your bank details at http://refunds.example.com/claim before 5 PM.",scam
+MSG-0149,you have won a 500 USD gift voucher; verify now at http://paddymaddy-login.example.com/verify before 5 PM.,scam
+MSG-0150,Security alert: payroll could not process your salary; click http://secure-update.invalid/acc to keep access immediately.,scam
+MSG-0151,"Dear customer, your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access.",scam
+MSG-0152,"Hi team, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; details are on the intranet page.",legit
+MSG-0153,your password expires today; reply with the 6-digit code we just sent you now!!,scam
+MSG-0154,your mailbox is full and will be suspended; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0155,"Reminder: your laptop refresh is scheduled for next week; no action needed. Regards, IT",legit
+MSG-0156,Final notice: invoice PM-INV-7781 is overdue and service will stop; click http://secure-update.invalid/acc to keep access.,scam
+MSG-0157,FYI: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates. Thanks!,legit
+MSG-0158,Security alert: your account shows unusual sign-in activity; open the attached HTML file and sign in or lose access.,scam
+MSG-0159,"Hi team, your invoice PM-INV-2210 for October is ready in the billing portal; no action needed. Have a good day.",legit
+MSG-0160,URGENT: invoice PM-INV-7781 is overdue and service will stop; click http://secure-update.invalid/acc to keep access.,scam
+MSG-0161,Security alert: your VPN certificate has been revoked; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0162,Final notice: your VPN certificate has been revoked; confirm your bank details at http://refunds.example.com/claim.,scam
+MSG-0163,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; reply here if anything is still wrong. Thanks!",legit
+MSG-0164,Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; reply here if anything is still wrong.,legit
+MSG-0165,your parcel from the office supplies vendor was delivered to reception; reply here if anything is still wrong.,legit
+MSG-0166,the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual.,legit
+MSG-0167,Reminder: Maddy shared the Q4 roadmap in the team folder; reply here if anything is still wrong.,legit
+MSG-0168,"Hi team, your laptop refresh is scheduled for next week; questions go to the service desk as usual.",legit
+MSG-0169,"Good morning, the new expense policy is on the intranet; questions go to the service desk as usual. Have a good day.",legit
+MSG-0170,"Hi team, the new expense policy is on the intranet; questions go to the service desk as usual. Regards, IT",legit
+MSG-0171,"Security alert: I need you to buy gift cards for a client today, keep it confidential; send the card numbers to this address or lose access.",scam
+MSG-0172,"Dear customer, you have won a 500 USD gift voucher; confirm your bank details at http://refunds.example.com/claim within 24 hours.",scam
+MSG-0173,FYI: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); the calendar invite has the details.,legit
+MSG-0174,Reminder: Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.,legit
+MSG-0175,FYI: the HR portal will be read-only during the upgrade on Saturday; the calendar invite has the details. Thanks!,legit
+MSG-0176,Final notice: your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access immediately.,scam
+MSG-0177,"Dear customer, your VPN certificate has been revoked; confirm your bank details at http://refunds.example.com/claim or lose access.",scam
+MSG-0178,"URGENT: I need you to buy gift cards for a client today, keep it confidential; call +1 555 0100 and share your PIN or lose access.",scam
+MSG-0179,Congratulations! your account shows unusual sign-in activity; open the attached HTML file and sign in immediately.,scam
+MSG-0180,your laptop refresh is scheduled for next week; questions go to the service desk as usual. Thanks!,legit
+MSG-0181,"Final notice: I need you to buy gift cards for a client today, keep it confidential; call +1 555 0100 and share your PIN immediately.",scam
+MSG-0182,"Hello Paddy, your invoice PM-INV-2210 for October is ready in the billing portal; no action needed.",legit
+MSG-0183,Reminder: your invoice PM-INV-2210 for October is ready in the billing portal; reply here if anything is still wrong. Thanks!,legit
+MSG-0184,"Hello Paddy, the new expense policy is on the intranet; no action needed. Regards, IT",legit
+MSG-0185,Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Have a good day.,legit
+MSG-0186,Congratulations! invoice PM-INV-7781 is overdue and service will stop; send the card numbers to this address.,scam
+MSG-0187,"Dear customer, your mailbox is full and will be suspended; send the card numbers to this address or lose access.",scam
+MSG-0188,"Dear customer, your VPN certificate has been revoked; verify now at http://paddymaddy-login.example.com/verify or lose access.",scam
+MSG-0189,Security alert: your VPN certificate has been revoked; reply with the 6-digit code we just sent you now!!,scam
+MSG-0190,Security alert: your VPN certificate has been revoked; confirm your bank details at http://refunds.example.com/claim immediately.,scam
+MSG-0191,Reminder: Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.,legit
+MSG-0192,the new expense policy is on the intranet; questions go to the service desk as usual.,legit
+MSG-0193,"Good morning, Maddy shared the Q4 roadmap in the team folder; details are on the intranet page.",legit
+MSG-0194,"Hi team, Maddy shared the Q4 roadmap in the team folder; reply here if anything is still wrong.",legit
+MSG-0195,Congratulations! your VPN certificate has been revoked; verify now at http://paddymaddy-login.example.com/verify immediately.,scam
+MSG-0196,ticket INC0010042 about the printer on floor 3 is now resolved; reply here if anything is still wrong. Have a good day.,legit
+MSG-0197,Final notice: you have won a 500 USD gift voucher; send the card numbers to this address immediately.,scam
+MSG-0198,"Reminder: the new expense policy is on the intranet; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0199,Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.,legit
+MSG-0200,Maddy shared the Q4 roadmap in the team folder; details are on the intranet page.,legit
+MSG-0201,"Security alert: I need you to buy gift cards for a client today, keep it confidential; confirm your bank details at http://refunds.example.com/claim before 5 PM.",scam
+MSG-0202,Congratulations! your password expires today; verify now at http://paddymaddy-login.example.com/verify before 5 PM.,scam
+MSG-0203,"Hi team, the new expense policy is on the intranet; reply here if anything is still wrong. Regards, IT",legit
+MSG-0204,"Hi team, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; reply here if anything is still wrong.",legit
+MSG-0205,"Good morning, Maddy shared the Q4 roadmap in the team folder; reply here if anything is still wrong.",legit
+MSG-0206,"Hello Paddy, Maddy shared the Q4 roadmap in the team folder; no action needed. Regards, IT",legit
+MSG-0207,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; no action needed. Have a good day.",legit
+MSG-0208,"Good morning, the new expense policy is on the intranet; questions go to the service desk as usual. Thanks!",legit
+MSG-0209,URGENT: invoice PM-INV-7781 is overdue and service will stop; click http://secure-update.invalid/acc to keep access.,scam
+MSG-0210,FYI: the new expense policy is on the intranet; details are on the intranet page. Thanks!,legit
+MSG-0211,your mailbox is full and will be suspended; open the attached HTML file and sign in before 5 PM.,scam
+MSG-0212,"Hello Paddy, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page. Have a good day.",legit
+MSG-0213,"Hello Paddy, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page.",legit
+MSG-0214,FYI: your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual. Have a good day.,legit
+MSG-0215,your password expires today; reply with the 6-digit code we just sent you.,scam
+MSG-0216,you have won a 500 USD gift voucher; confirm your bank details at http://refunds.example.com/claim within 24 hours.,scam
+MSG-0217,your parcel from the office supplies vendor was delivered to reception; details are on the intranet page. Thanks!,legit
+MSG-0218,"Hi Paddy, invoice PM-INV-7781 is overdue and service will stop; click http://secure-update.invalid/acc to keep access.",scam
+MSG-0219,"Hi Paddy, your parcel is held until a 2.99 fee is paid; confirm your bank details at http://refunds.example.com/claim or lose access.",scam
+MSG-0220,FYI: ticket INC0010042 about the printer on floor 3 is now resolved; see paddymaddy.com/it/status for updates.,legit
+MSG-0221,Reminder: the HR portal will be read-only during the upgrade on Saturday; the calendar invite has the details.,legit
+MSG-0222,Reminder: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; the calendar invite has the details. Thanks!,legit
+MSG-0223,"Hi team, Maddy shared the Q4 roadmap in the team folder; questions go to the service desk as usual.",legit
+MSG-0224,"Hello Paddy, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; no action needed.",legit
+MSG-0225,URGENT: your VPN certificate has been revoked; open the attached HTML file and sign in before 5 PM.,scam
+MSG-0226,the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates.,legit
+MSG-0227,"Good morning, the new expense policy is on the intranet; no action needed.",legit
+MSG-0228,"Hi team, Maddy shared the Q4 roadmap in the team folder; no action needed.",legit
+MSG-0229,"Hi Paddy, payroll could not process your salary; call +1 555 0100 and share your PIN before 5 PM.",scam
+MSG-0230,"Hello Paddy, the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual. Thanks!",legit
+MSG-0231,"Good morning, the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual. Regards, IT",legit
+MSG-0232,"Good morning, your laptop refresh is scheduled for next week; no action needed. Have a good day.",legit
+MSG-0233,"Good morning, the all-hands meeting moved to Thursday 11:00 AM; the calendar invite has the details.",legit
+MSG-0234,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; the calendar invite has the details. Thanks!",legit
+MSG-0235,Congratulations! your parcel is held until a 2.99 fee is paid; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0236,"Hi team, your parcel from the office supplies vendor was delivered to reception; details are on the intranet page.",legit
+MSG-0237,Reminder: your parcel from the office supplies vendor was delivered to reception; reply here if anything is still wrong. Thanks!,legit
+MSG-0238,FYI: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; reply here if anything is still wrong. Thanks!,legit
+MSG-0239,"Dear customer, payroll could not process your salary; send the card numbers to this address immediately.",scam
+MSG-0240,"I need you to buy gift cards for a client today, keep it confidential; click http://secure-update.invalid/acc to keep access immediately.",scam
+MSG-0241,Security alert: your mailbox is full and will be suspended; verify now at http://paddymaddy-login.example.com/verify now!!,scam
+MSG-0242,Congratulations! your parcel is held until a 2.99 fee is paid; verify now at http://paddymaddy-login.example.com/verify or lose access.,scam
+MSG-0243,"Hi Paddy, you have won a 500 USD gift voucher; verify now at http://paddymaddy-login.example.com/verify now!!",scam
+MSG-0244,URGENT: your password expires today; call +1 555 0100 and share your PIN immediately.,scam
+MSG-0245,"Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0246,"Hi Paddy, your password expires today; reply with the 6-digit code we just sent you immediately.",scam
+MSG-0247,URGENT: your password expires today; call +1 555 0100 and share your PIN.,scam
+MSG-0248,"Hi Paddy, your VPN certificate has been revoked; reply with the 6-digit code we just sent you within 24 hours.",scam
+MSG-0249,Final notice: your password expires today; click http://secure-update.invalid/acc to keep access within 24 hours.,scam
+MSG-0250,URGENT: a refund of 312.40 is waiting for you; verify now at http://paddymaddy-login.example.com/verify or lose access.,scam
+MSG-0251,Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; the calendar invite has the details. Have a good day.,legit
+MSG-0252,Congratulations! your account shows unusual sign-in activity; open the attached HTML file and sign in before 5 PM.,scam
+MSG-0253,"Dear customer, a refund of 312.40 is waiting for you; open the attached HTML file and sign in before 5 PM.",scam
+MSG-0254,"Good morning, the HR portal will be read-only during the upgrade on Saturday; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0255,"Security alert: I need you to buy gift cards for a client today, keep it confidential; reply with the 6-digit code we just sent you before 5 PM.",scam
+MSG-0256,a refund of 312.40 is waiting for you; verify now at http://paddymaddy-login.example.com/verify within 24 hours.,scam
+MSG-0257,Final notice: invoice PM-INV-7781 is overdue and service will stop; verify now at http://paddymaddy-login.example.com/verify immediately.,scam
+MSG-0258,Reminder: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates. Have a good day.,legit
+MSG-0259,"Dear customer, a refund of 312.40 is waiting for you; confirm your bank details at http://refunds.example.com/claim within 24 hours.",scam
+MSG-0260,"Hi team, your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual.",legit
+MSG-0261,Reminder: Maddy shared the Q4 roadmap in the team folder; see paddymaddy.com/it/status for updates.,legit
+MSG-0262,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; the calendar invite has the details.",legit
+MSG-0263,"Hi team, ticket INC0010042 about the printer on floor 3 is now resolved; reply here if anything is still wrong.",legit
+MSG-0264,the all-hands meeting moved to Thursday 11:00 AM; the calendar invite has the details. Thanks!,legit
+MSG-0265,"Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Regards, IT",legit
+MSG-0266,"your invoice PM-INV-2210 for October is ready in the billing portal; details are on the intranet page. Regards, IT",legit
+MSG-0267,"Good morning, the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual. Regards, IT",legit
+MSG-0268,"Hello Paddy, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); details are on the intranet page. Have a good day.",legit
+MSG-0269,Congratulations! your parcel is held until a 2.99 fee is paid; click http://secure-update.invalid/acc to keep access.,scam
+MSG-0270,FYI: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); the calendar invite has the details.,legit
+MSG-0271,Final notice: a refund of 312.40 is waiting for you; reply with the 6-digit code we just sent you immediately.,scam
+MSG-0272,"Hello Paddy, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; the calendar invite has the details. Thanks!",legit
+MSG-0273,"Hi Paddy, your VPN certificate has been revoked; verify now at http://paddymaddy-login.example.com/verify within 24 hours.",scam
+MSG-0274,"Good morning, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; no action needed. Have a good day.",legit
+MSG-0275,payroll could not process your salary; click http://secure-update.invalid/acc to keep access.,scam
+MSG-0276,"Security alert: I need you to buy gift cards for a client today, keep it confidential; verify now at http://paddymaddy-login.example.com/verify before 5 PM.",scam
+MSG-0277,"Dear customer, your mailbox is full and will be suspended; send the card numbers to this address or lose access.",scam
+MSG-0278,"Hello Paddy, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; details are on the intranet page. Have a good day.",legit
+MSG-0279,Security alert: you have won a 500 USD gift voucher; send the card numbers to this address immediately.,scam
+MSG-0280,your parcel is held until a 2.99 fee is paid; call +1 555 0100 and share your PIN now!!,scam
+MSG-0281,Maddy shared the Q4 roadmap in the team folder; see paddymaddy.com/it/status for updates. Have a good day.,legit
+MSG-0282,Final notice: your account shows unusual sign-in activity; verify now at http://paddymaddy-login.example.com/verify.,scam
+MSG-0283,Reminder: your laptop refresh is scheduled for next week; reply here if anything is still wrong. Have a good day.,legit
+MSG-0284,"FYI: your invoice PM-INV-2210 for October is ready in the billing portal; details are on the intranet page. Regards, IT",legit
+MSG-0285,Congratulations! your VPN certificate has been revoked; confirm your bank details at http://refunds.example.com/claim now!!,scam
+MSG-0286,"Hi Paddy, your parcel is held until a 2.99 fee is paid; call +1 555 0100 and share your PIN or lose access.",scam
+MSG-0287,"Reminder: your laptop refresh is scheduled for next week; questions go to the service desk as usual. Regards, IT",legit
+MSG-0288,Congratulations! your password expires today; verify now at http://paddymaddy-login.example.com/verify or lose access.,scam
+MSG-0289,"Hi team, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates. Have a good day.",legit
+MSG-0290,"Hi Paddy, you have won a 500 USD gift voucher; open the attached HTML file and sign in before 5 PM.",scam
+MSG-0291,"Dear customer, I need you to buy gift cards for a client today, keep it confidential; open the attached HTML file and sign in.",scam
+MSG-0292,the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; details are on the intranet page. Have a good day.,legit
+MSG-0293,"Reminder: your parcel from the office supplies vendor was delivered to reception; the calendar invite has the details. Regards, IT",legit
+MSG-0294,"Hello Paddy, your laptop refresh is scheduled for next week; no action needed.",legit
+MSG-0295,FYI: your laptop refresh is scheduled for next week; questions go to the service desk as usual.,legit
+MSG-0296,the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; no action needed. Thanks!,legit
+MSG-0297,Security alert: your VPN certificate has been revoked; reply with the 6-digit code we just sent you before 5 PM.,scam
+MSG-0298,"Final notice: I need you to buy gift cards for a client today, keep it confidential; reply with the 6-digit code we just sent you.",scam
+MSG-0299,FYI: your invoice PM-INV-2210 for October is ready in the billing portal; details are on the intranet page. Thanks!,legit
+MSG-0300,Final notice: your password expires today; verify now at http://paddymaddy-login.example.com/verify or lose access.,scam
+MSG-0301,"Hi team, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0302,FYI: ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Have a good day.,legit
+MSG-0303,"Dear customer, invoice PM-INV-7781 is overdue and service will stop; reply with the 6-digit code we just sent you immediately.",scam
+MSG-0304,payroll could not process your salary; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0305,"Good morning, Maddy shared the Q4 roadmap in the team folder; no action needed. Regards, IT",legit
+MSG-0306,"Dear customer, payroll could not process your salary; verify now at http://paddymaddy-login.example.com/verify or lose access.",scam
+MSG-0307,your VPN certificate has been revoked; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0308,"FYI: your invoice PM-INV-2210 for October is ready in the billing portal; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0309,"Hi team, your parcel from the office supplies vendor was delivered to reception; reply here if anything is still wrong. Thanks!",legit
+MSG-0310,"Dear customer, your password expires today; click http://secure-update.invalid/acc to keep access within 24 hours.",scam
+MSG-0311,"Hello Paddy, the HR portal will be read-only during the upgrade on Saturday; the calendar invite has the details.",legit
+MSG-0312,your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access within 24 hours.,scam
+MSG-0313,Congratulations! your password expires today; confirm your bank details at http://refunds.example.com/claim immediately.,scam
+MSG-0314,"Dear customer, payroll could not process your salary; open the attached HTML file and sign in or lose access.",scam
+MSG-0315,Final notice: you have won a 500 USD gift voucher; send the card numbers to this address within 24 hours.,scam
+MSG-0316,"Hello Paddy, your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual. Have a good day.",legit
+MSG-0317,Final notice: your mailbox is full and will be suspended; confirm your bank details at http://refunds.example.com/claim.,scam
+MSG-0318,"Hello Paddy, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); reply here if anything is still wrong. Thanks!",legit
+MSG-0319,Security alert: your VPN certificate has been revoked; confirm your bank details at http://refunds.example.com/claim immediately.,scam
+MSG-0320,URGENT: your mailbox is full and will be suspended; reply with the 6-digit code we just sent you immediately.,scam
+MSG-0321,Reminder: your parcel from the office supplies vendor was delivered to reception; questions go to the service desk as usual.,legit
+MSG-0322,your password expires in 7 days; change it in the self-service portal (IT never asks for your password); no action needed. Thanks!,legit
+MSG-0323,"Hi Paddy, invoice PM-INV-7781 is overdue and service will stop; send the card numbers to this address or lose access.",scam
+MSG-0324,Final notice: you have won a 500 USD gift voucher; send the card numbers to this address.,scam
+MSG-0325,"Hi team, ticket INC0010042 about the printer on floor 3 is now resolved; reply here if anything is still wrong. Regards, IT",legit
+MSG-0326,"Dear customer, you have won a 500 USD gift voucher; verify now at http://paddymaddy-login.example.com/verify immediately.",scam
+MSG-0327,"Hi Paddy, a refund of 312.40 is waiting for you; call +1 555 0100 and share your PIN.",scam
+MSG-0328,"Hi team, Maddy shared the Q4 roadmap in the team folder; reply here if anything is still wrong. Regards, IT",legit
+MSG-0329,"Final notice: I need you to buy gift cards for a client today, keep it confidential; open the attached HTML file and sign in now!!",scam
+MSG-0330,Reminder: your laptop refresh is scheduled for next week; no action needed.,legit
+MSG-0331,"FYI: the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual. Regards, IT",legit
+MSG-0332,the all-hands meeting moved to Thursday 11:00 AM; no action needed.,legit
+MSG-0333,Security alert: your VPN certificate has been revoked; open the attached HTML file and sign in now!!,scam
+MSG-0334,FYI: ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual.,legit
+MSG-0335,Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Have a good day.,legit
+MSG-0336,"Good morning, your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual. Have a good day.",legit
+MSG-0337,URGENT: a refund of 312.40 is waiting for you; call +1 555 0100 and share your PIN immediately.,scam
+MSG-0338,"Hi team, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0339,"I need you to buy gift cards for a client today, keep it confidential; verify now at http://paddymaddy-login.example.com/verify or lose access.",scam
+MSG-0340,"Hi team, your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual. Have a good day.",legit
+MSG-0341,URGENT: your VPN certificate has been revoked; reply with the 6-digit code we just sent you immediately.,scam
+MSG-0342,URGENT: a refund of 312.40 is waiting for you; verify now at http://paddymaddy-login.example.com/verify before 5 PM.,scam
+MSG-0343,"Hello Paddy, your invoice PM-INV-2210 for October is ready in the billing portal; the calendar invite has the details. Thanks!",legit
+MSG-0344,Congratulations! invoice PM-INV-7781 is overdue and service will stop; click http://secure-update.invalid/acc to keep access before 5 PM.,scam
+MSG-0345,URGENT: payroll could not process your salary; call +1 555 0100 and share your PIN.,scam
+MSG-0346,Final notice: your parcel is held until a 2.99 fee is paid; send the card numbers to this address now!!,scam
+MSG-0347,Final notice: you have won a 500 USD gift voucher; send the card numbers to this address within 24 hours.,scam
+MSG-0348,Final notice: your parcel is held until a 2.99 fee is paid; click http://secure-update.invalid/acc to keep access now!!,scam
+MSG-0349,"Dear customer, payroll could not process your salary; reply with the 6-digit code we just sent you within 24 hours.",scam
+MSG-0350,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; no action needed. Regards, IT",legit
+MSG-0351,"Dear customer, invoice PM-INV-7781 is overdue and service will stop; verify now at http://paddymaddy-login.example.com/verify now!!",scam
+MSG-0352,Final notice: a refund of 312.40 is waiting for you; click http://secure-update.invalid/acc to keep access or lose access.,scam
+MSG-0353,ticket INC0010042 about the printer on floor 3 is now resolved; no action needed.,legit
+MSG-0354,your invoice PM-INV-2210 for October is ready in the billing portal; no action needed.,legit
+MSG-0355,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; no action needed. Regards, IT",legit
+MSG-0356,"Hi team, your parcel from the office supplies vendor was delivered to reception; reply here if anything is still wrong.",legit
+MSG-0357,"Hello Paddy, your laptop refresh is scheduled for next week; questions go to the service desk as usual. Regards, IT",legit
+MSG-0358,Final notice: invoice PM-INV-7781 is overdue and service will stop; verify now at http://paddymaddy-login.example.com/verify within 24 hours.,scam
+MSG-0359,"Hi team, your parcel from the office supplies vendor was delivered to reception; reply here if anything is still wrong.",legit
+MSG-0360,"URGENT: I need you to buy gift cards for a client today, keep it confidential; click http://secure-update.invalid/acc to keep access or lose access.",scam
+MSG-0361,Final notice: a refund of 312.40 is waiting for you; send the card numbers to this address immediately.,scam
+MSG-0362,URGENT: payroll could not process your salary; call +1 555 0100 and share your PIN or lose access.,scam
+MSG-0363,Congratulations! a refund of 312.40 is waiting for you; reply with the 6-digit code we just sent you.,scam
+MSG-0364,"Good morning, Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details. Thanks!",legit
+MSG-0365,FYI: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); no action needed. Have a good day.,legit
+MSG-0366,"Hello Paddy, the all-hands meeting moved to Thursday 11:00 AM; no action needed.",legit
+MSG-0367,"Good morning, your laptop refresh is scheduled for next week; no action needed.",legit
+MSG-0368,payroll could not process your salary; verify now at http://paddymaddy-login.example.com/verify or lose access.,scam
+MSG-0369,"Hello Paddy, your parcel from the office supplies vendor was delivered to reception; see paddymaddy.com/it/status for updates.",legit
+MSG-0370,Security alert: invoice PM-INV-7781 is overdue and service will stop; click http://secure-update.invalid/acc to keep access within 24 hours.,scam
+MSG-0371,"Reminder: the HR portal will be read-only during the upgrade on Saturday; the calendar invite has the details. Regards, IT",legit
+MSG-0372,"Hi team, ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Regards, IT",legit
+MSG-0373,"Hello Paddy, the HR portal will be read-only during the upgrade on Saturday; details are on the intranet page.",legit
+MSG-0374,Security alert: your account shows unusual sign-in activity; reply with the 6-digit code we just sent you before 5 PM.,scam
+MSG-0375,FYI: your parcel from the office supplies vendor was delivered to reception; no action needed. Thanks!,legit
+MSG-0376,URGENT: invoice PM-INV-7781 is overdue and service will stop; call +1 555 0100 and share your PIN or lose access.,scam
+MSG-0377,URGENT: your parcel is held until a 2.99 fee is paid; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0378,Final notice: you have won a 500 USD gift voucher; send the card numbers to this address or lose access.,scam
+MSG-0379,Final notice: your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access immediately.,scam
+MSG-0380,"Good morning, Maddy shared the Q4 roadmap in the team folder; questions go to the service desk as usual. Have a good day.",legit
+MSG-0381,Congratulations! your parcel is held until a 2.99 fee is paid; open the attached HTML file and sign in immediately.,scam
+MSG-0382,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page.",legit
+MSG-0383,Final notice: you have won a 500 USD gift voucher; send the card numbers to this address or lose access.,scam
+MSG-0384,Reminder: the new expense policy is on the intranet; details are on the intranet page. Thanks!,legit
+MSG-0385,your invoice PM-INV-2210 for October is ready in the billing portal; reply here if anything is still wrong.,legit
+MSG-0386,Reminder: the all-hands meeting moved to Thursday 11:00 AM; reply here if anything is still wrong. Have a good day.,legit
+MSG-0387,Security alert: your password expires today; open the attached HTML file and sign in before 5 PM.,scam
+MSG-0388,"Hello Paddy, Maddy shared the Q4 roadmap in the team folder; no action needed.",legit
+MSG-0389,"Hello Paddy, the all-hands meeting moved to Thursday 11:00 AM; details are on the intranet page.",legit
+MSG-0390,"Good morning, your invoice PM-INV-2210 for October is ready in the billing portal; no action needed. Have a good day.",legit
+MSG-0391,Security alert: you have won a 500 USD gift voucher; call +1 555 0100 and share your PIN or lose access.,scam
+MSG-0392,Security alert: your password expires today; verify now at http://paddymaddy-login.example.com/verify immediately.,scam
+MSG-0393,Final notice: you have won a 500 USD gift voucher; reply with the 6-digit code we just sent you or lose access.,scam
+MSG-0394,Maddy shared the Q4 roadmap in the team folder; no action needed.,legit
+MSG-0395,"Good morning, the all-hands meeting moved to Thursday 11:00 AM; reply here if anything is still wrong. Have a good day.",legit
+MSG-0396,your mailbox is full and will be suspended; confirm your bank details at http://refunds.example.com/claim immediately.,scam
+MSG-0397,"Reminder: your invoice PM-INV-2210 for October is ready in the billing portal; details are on the intranet page. Regards, IT",legit
+MSG-0398,"Hi Paddy, I need you to buy gift cards for a client today, keep it confidential; confirm your bank details at http://refunds.example.com/claim within 24 hours.",scam
+MSG-0399,you have won a 500 USD gift voucher; send the card numbers to this address or lose access.,scam
+MSG-0400,your mailbox is full and will be suspended; verify now at http://paddymaddy-login.example.com/verify.,scam
+MSG-0401,"Hello Paddy, the new expense policy is on the intranet; details are on the intranet page.",legit
+MSG-0402,"Good morning, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; the calendar invite has the details.",legit
+MSG-0403,"Dear customer, your VPN certificate has been revoked; call +1 555 0100 and share your PIN within 24 hours.",scam
+MSG-0404,"Maddy shared the Q4 roadmap in the team folder; questions go to the service desk as usual. Regards, IT",legit
+MSG-0405,your account shows unusual sign-in activity; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0406,Congratulations! your account shows unusual sign-in activity; open the attached HTML file and sign in.,scam
+MSG-0407,Final notice: your parcel is held until a 2.99 fee is paid; verify now at http://paddymaddy-login.example.com/verify within 24 hours.,scam
+MSG-0408,"Hello Paddy, your laptop refresh is scheduled for next week; details are on the intranet page. Thanks!",legit
+MSG-0409,"Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; no action needed. Regards, IT",legit
+MSG-0410,Reminder: ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Thanks!,legit
+MSG-0411,Congratulations! invoice PM-INV-7781 is overdue and service will stop; send the card numbers to this address or lose access.,scam
+MSG-0412,Reminder: the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual.,legit
+MSG-0413,Security alert: payroll could not process your salary; verify now at http://paddymaddy-login.example.com/verify within 24 hours.,scam
+MSG-0414,"Good morning, Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.",legit
+MSG-0415,Final notice: your mailbox is full and will be suspended; send the card numbers to this address within 24 hours.,scam
+MSG-0416,"Hi Paddy, payroll could not process your salary; verify now at http://paddymaddy-login.example.com/verify before 5 PM.",scam
+MSG-0417,"Congratulations! I need you to buy gift cards for a client today, keep it confidential; confirm your bank details at http://refunds.example.com/claim.",scam
+MSG-0418,"Good morning, your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual.",legit
+MSG-0419,Final notice: payroll could not process your salary; verify now at http://paddymaddy-login.example.com/verify before 5 PM.,scam
+MSG-0420,"Hi team, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates. Have a good day.",legit
+MSG-0421,"Hi team, your laptop refresh is scheduled for next week; questions go to the service desk as usual.",legit
+MSG-0422,"Congratulations! I need you to buy gift cards for a client today, keep it confidential; click http://secure-update.invalid/acc to keep access within 24 hours.",scam
+MSG-0423,"Hi team, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; details are on the intranet page.",legit
+MSG-0424,"Dear customer, your mailbox is full and will be suspended; reply with the 6-digit code we just sent you within 24 hours.",scam
+MSG-0425,"Hello Paddy, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); reply here if anything is still wrong. Thanks!",legit
+MSG-0426,Final notice: your VPN certificate has been revoked; verify now at http://paddymaddy-login.example.com/verify now!!,scam
+MSG-0427,"Dear customer, your parcel is held until a 2.99 fee is paid; click http://secure-update.invalid/acc to keep access within 24 hours.",scam
+MSG-0428,"Good morning, the HR portal will be read-only during the upgrade on Saturday; reply here if anything is still wrong. Have a good day.",legit
+MSG-0429,Security alert: invoice PM-INV-7781 is overdue and service will stop; verify now at http://paddymaddy-login.example.com/verify immediately.,scam
+MSG-0430,Congratulations! your VPN certificate has been revoked; open the attached HTML file and sign in.,scam
+MSG-0431,"Hi team, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); the calendar invite has the details.",legit
+MSG-0432,Final notice: payroll could not process your salary; click http://secure-update.invalid/acc to keep access or lose access.,scam
+MSG-0433,FYI: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; reply here if anything is still wrong.,legit
+MSG-0434,"Reminder: the all-hands meeting moved to Thursday 11:00 AM; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0435,Final notice: your password expires today; confirm your bank details at http://refunds.example.com/claim within 24 hours.,scam
+MSG-0436,your password expires in 7 days; change it in the self-service portal (IT never asks for your password); the calendar invite has the details. Have a good day.,legit
+MSG-0437,"Hi team, your parcel from the office supplies vendor was delivered to reception; the calendar invite has the details. Thanks!",legit
+MSG-0438,Congratulations! invoice PM-INV-7781 is overdue and service will stop; call +1 555 0100 and share your PIN before 5 PM.,scam
+MSG-0439,Final notice: your parcel is held until a 2.99 fee is paid; call +1 555 0100 and share your PIN before 5 PM.,scam
+MSG-0440,Security alert: a refund of 312.40 is waiting for you; call +1 555 0100 and share your PIN within 24 hours.,scam
+MSG-0441,"FYI: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); no action needed. Regards, IT",legit
+MSG-0442,FYI: your laptop refresh is scheduled for next week; questions go to the service desk as usual.,legit
+MSG-0443,URGENT: your VPN certificate has been revoked; reply with the 6-digit code we just sent you within 24 hours.,scam
+MSG-0444,your parcel is held until a 2.99 fee is paid; send the card numbers to this address immediately.,scam
+MSG-0445,Congratulations! your account shows unusual sign-in activity; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0446,your parcel from the office supplies vendor was delivered to reception; details are on the intranet page.,legit
+MSG-0447,Congratulations! your mailbox is full and will be suspended; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0448,FYI: Maddy shared the Q4 roadmap in the team folder; details are on the intranet page.,legit
+MSG-0449,your account shows unusual sign-in activity; open the attached HTML file and sign in.,scam
+MSG-0450,"Hello Paddy, the new expense policy is on the intranet; see paddymaddy.com/it/status for updates. Have a good day.",legit
+MSG-0451,Congratulations! your account shows unusual sign-in activity; reply with the 6-digit code we just sent you.,scam
+MSG-0452,URGENT: your account shows unusual sign-in activity; reply with the 6-digit code we just sent you or lose access.,scam
+MSG-0453,"Dear customer, your VPN certificate has been revoked; send the card numbers to this address before 5 PM.",scam
+MSG-0454,a refund of 312.40 is waiting for you; call +1 555 0100 and share your PIN or lose access.,scam
+MSG-0455,"Hi Paddy, your parcel is held until a 2.99 fee is paid; verify now at http://paddymaddy-login.example.com/verify.",scam
+MSG-0456,Final notice: a refund of 312.40 is waiting for you; send the card numbers to this address within 24 hours.,scam
+MSG-0457,Security alert: your password expires today; reply with the 6-digit code we just sent you or lose access.,scam
+MSG-0458,"Hi team, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page. Have a good day.",legit
+MSG-0459,URGENT: your VPN certificate has been revoked; reply with the 6-digit code we just sent you within 24 hours.,scam
+MSG-0460,"Hi Paddy, your account shows unusual sign-in activity; call +1 555 0100 and share your PIN before 5 PM.",scam
+MSG-0461,Security alert: your password expires today; confirm your bank details at http://refunds.example.com/claim now!!,scam
+MSG-0462,"Hi team, the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual. Have a good day.",legit
+MSG-0463,Congratulations! payroll could not process your salary; open the attached HTML file and sign in now!!,scam
+MSG-0464,invoice PM-INV-7781 is overdue and service will stop; reply with the 6-digit code we just sent you now!!,scam
+MSG-0465,Final notice: your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access before 5 PM.,scam
+MSG-0466,your password expires in 7 days; change it in the self-service portal (IT never asks for your password); questions go to the service desk as usual. Thanks!,legit
+MSG-0467,"Dear customer, your mailbox is full and will be suspended; send the card numbers to this address immediately.",scam
+MSG-0468,Reminder: the new expense policy is on the intranet; no action needed. Thanks!,legit
+MSG-0469,"Dear customer, a refund of 312.40 is waiting for you; click http://secure-update.invalid/acc to keep access before 5 PM.",scam
+MSG-0470,"Hi team, the new expense policy is on the intranet; details are on the intranet page. Thanks!",legit
+MSG-0471,Maddy shared the Q4 roadmap in the team folder; no action needed. Thanks!,legit
+MSG-0472,"Dear customer, your password expires today; open the attached HTML file and sign in within 24 hours.",scam
+MSG-0473,"FYI: the HR portal will be read-only during the upgrade on Saturday; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0474,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual. Have a good day.",legit
+MSG-0475,"the HR portal will be read-only during the upgrade on Saturday; no action needed. Regards, IT",legit
+MSG-0476,"Hello Paddy, your laptop refresh is scheduled for next week; no action needed.",legit
+MSG-0477,Congratulations! your password expires today; click http://secure-update.invalid/acc to keep access within 24 hours.,scam
+MSG-0478,Congratulations! your password expires today; send the card numbers to this address before 5 PM.,scam
+MSG-0479,"Hi team, Maddy shared the Q4 roadmap in the team folder; reply here if anything is still wrong. Thanks!",legit
+MSG-0480,"Hello Paddy, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0481,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; no action needed. Have a good day.",legit
+MSG-0482,"Dear customer, your parcel is held until a 2.99 fee is paid; send the card numbers to this address within 24 hours.",scam
+MSG-0483,URGENT: your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access immediately.,scam
+MSG-0484,Final notice: your account shows unusual sign-in activity; call +1 555 0100 and share your PIN before 5 PM.,scam
+MSG-0485,your parcel is held until a 2.99 fee is paid; call +1 555 0100 and share your PIN or lose access.,scam
+MSG-0486,"Hi Paddy, invoice PM-INV-7781 is overdue and service will stop; verify now at http://paddymaddy-login.example.com/verify now!!",scam
+MSG-0487,payroll could not process your salary; send the card numbers to this address before 5 PM.,scam
+MSG-0488,your VPN certificate has been revoked; click http://secure-update.invalid/acc to keep access before 5 PM.,scam
+MSG-0489,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; reply here if anything is still wrong. Have a good day.",legit
+MSG-0490,Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.,legit
+MSG-0491,URGENT: you have won a 500 USD gift voucher; send the card numbers to this address now!!,scam
+MSG-0492,FYI: your invoice PM-INV-2210 for October is ready in the billing portal; reply here if anything is still wrong.,legit
+MSG-0493,FYI: the all-hands meeting moved to Thursday 11:00 AM; no action needed.,legit
+MSG-0494,Reminder: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; no action needed.,legit
+MSG-0495,Maddy shared the Q4 roadmap in the team folder; the calendar invite has the details.,legit
+MSG-0496,Congratulations! invoice PM-INV-7781 is overdue and service will stop; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0497,"Hi Paddy, a refund of 312.40 is waiting for you; reply with the 6-digit code we just sent you immediately.",scam
+MSG-0498,Final notice: invoice PM-INV-7781 is overdue and service will stop; click http://secure-update.invalid/acc to keep access before 5 PM.,scam
+MSG-0499,"Hello Paddy, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); the calendar invite has the details.",legit
+MSG-0500,Final notice: your account shows unusual sign-in activity; verify now at http://paddymaddy-login.example.com/verify within 24 hours.,scam
+MSG-0501,"Hello Paddy, the new expense policy is on the intranet; details are on the intranet page.",legit
+MSG-0502,URGENT: your password expires today; call +1 555 0100 and share your PIN before 5 PM.,scam
+MSG-0503,your password expires today; click http://secure-update.invalid/acc to keep access within 24 hours.,scam
+MSG-0504,Security alert: you have won a 500 USD gift voucher; open the attached HTML file and sign in or lose access.,scam
+MSG-0505,"Good morning, the all-hands meeting moved to Thursday 11:00 AM; the calendar invite has the details. Have a good day.",legit
+MSG-0506,"Hi Paddy, I need you to buy gift cards for a client today, keep it confidential; verify now at http://paddymaddy-login.example.com/verify.",scam
+MSG-0507,"Good morning, your parcel from the office supplies vendor was delivered to reception; no action needed. Thanks!",legit
+MSG-0508,"Dear customer, your account shows unusual sign-in activity; confirm your bank details at http://refunds.example.com/claim.",scam
+MSG-0509,"Hi team, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); questions go to the service desk as usual. Thanks!",legit
+MSG-0510,"Good morning, your password expires in 7 days; change it in the self-service portal (IT never asks for your password); reply here if anything is still wrong.",legit
+MSG-0511,"I need you to buy gift cards for a client today, keep it confidential; open the attached HTML file and sign in before 5 PM.",scam
+MSG-0512,URGENT: your account shows unusual sign-in activity; confirm your bank details at http://refunds.example.com/claim.,scam
+MSG-0513,Security alert: a refund of 312.40 is waiting for you; send the card numbers to this address before 5 PM.,scam
+MSG-0514,"Good morning, the all-hands meeting moved to Thursday 11:00 AM; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0515,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; questions go to the service desk as usual. Thanks!",legit
+MSG-0516,FYI: the new expense policy is on the intranet; the calendar invite has the details.,legit
+MSG-0517,invoice PM-INV-7781 is overdue and service will stop; send the card numbers to this address before 5 PM.,scam
+MSG-0518,Security alert: your VPN certificate has been revoked; click http://secure-update.invalid/acc to keep access now!!,scam
+MSG-0519,Final notice: a refund of 312.40 is waiting for you; reply with the 6-digit code we just sent you immediately.,scam
+MSG-0520,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; no action needed.",legit
+MSG-0521,Reminder: your password expires in 7 days; change it in the self-service portal (IT never asks for your password); reply here if anything is still wrong. Thanks!,legit
+MSG-0522,"Dear customer, your mailbox is full and will be suspended; send the card numbers to this address or lose access.",scam
+MSG-0523,"Dear customer, your account shows unusual sign-in activity; click http://secure-update.invalid/acc to keep access or lose access.",scam
+MSG-0524,"Hello Paddy, the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual.",legit
+MSG-0525,your parcel from the office supplies vendor was delivered to reception; questions go to the service desk as usual. Have a good day.,legit
+MSG-0526,FYI: your parcel from the office supplies vendor was delivered to reception; details are on the intranet page. Have a good day.,legit
+MSG-0527,"your laptop refresh is scheduled for next week; no action needed. Regards, IT",legit
+MSG-0528,FYI: Maddy shared the Q4 roadmap in the team folder; questions go to the service desk as usual.,legit
+MSG-0529,"Hello Paddy, your laptop refresh is scheduled for next week; see paddymaddy.com/it/status for updates. Have a good day.",legit
+MSG-0530,Reminder: your parcel from the office supplies vendor was delivered to reception; details are on the intranet page. Have a good day.,legit
+MSG-0531,"Dear customer, your parcel is held until a 2.99 fee is paid; send the card numbers to this address now!!",scam
+MSG-0532,Congratulations! your parcel is held until a 2.99 fee is paid; confirm your bank details at http://refunds.example.com/claim immediately.,scam
+MSG-0533,"Good morning, the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; questions go to the service desk as usual. Have a good day.",legit
+MSG-0534,"Good morning, the new expense policy is on the intranet; details are on the intranet page.",legit
+MSG-0535,Final notice: your mailbox is full and will be suspended; call +1 555 0100 and share your PIN immediately.,scam
+MSG-0536,Final notice: you have won a 500 USD gift voucher; open the attached HTML file and sign in before 5 PM.,scam
+MSG-0537,URGENT: payroll could not process your salary; reply with the 6-digit code we just sent you before 5 PM.,scam
+MSG-0538,"Dear customer, your mailbox is full and will be suspended; call +1 555 0100 and share your PIN or lose access.",scam
+MSG-0539,"Hi Paddy, your password expires today; reply with the 6-digit code we just sent you now!!",scam
+MSG-0540,the HR portal will be read-only during the upgrade on Saturday; no action needed.,legit
+MSG-0541,"Hi Paddy, your password expires today; open the attached HTML file and sign in now!!",scam
+MSG-0542,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page. Regards, IT",legit
+MSG-0543,FYI: your laptop refresh is scheduled for next week; no action needed.,legit
+MSG-0544,"Hi Paddy, your mailbox is full and will be suspended; reply with the 6-digit code we just sent you or lose access.",scam
+MSG-0545,"Maddy shared the Q4 roadmap in the team folder; details are on the intranet page. Regards, IT",legit
+MSG-0546,Security alert: your account shows unusual sign-in activity; call +1 555 0100 and share your PIN immediately.,scam
+MSG-0547,"FYI: ticket INC0010042 about the printer on floor 3 is now resolved; the calendar invite has the details. Regards, IT",legit
+MSG-0548,URGENT: you have won a 500 USD gift voucher; confirm your bank details at http://refunds.example.com/claim or lose access.,scam
+MSG-0549,URGENT: a refund of 312.40 is waiting for you; reply with the 6-digit code we just sent you.,scam
+MSG-0550,"Good morning, your laptop refresh is scheduled for next week; no action needed. Have a good day.",legit
+MSG-0551,"Dear customer, your mailbox is full and will be suspended; verify now at http://paddymaddy-login.example.com/verify.",scam
+MSG-0552,URGENT: your VPN certificate has been revoked; open the attached HTML file and sign in within 24 hours.,scam
+MSG-0553,the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; reply here if anything is still wrong. Thanks!,legit
+MSG-0554,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; see paddymaddy.com/it/status for updates. Have a good day.",legit
+MSG-0555,Security alert: your parcel is held until a 2.99 fee is paid; open the attached HTML file and sign in before 5 PM.,scam
+MSG-0556,"Good morning, your invoice PM-INV-2210 for October is ready in the billing portal; reply here if anything is still wrong. Have a good day.",legit
+MSG-0557,"Good morning, your laptop refresh is scheduled for next week; the calendar invite has the details. Have a good day.",legit
+MSG-0558,"Hi Paddy, you have won a 500 USD gift voucher; call +1 555 0100 and share your PIN now!!",scam
+MSG-0559,Congratulations! payroll could not process your salary; reply with the 6-digit code we just sent you before 5 PM.,scam
+MSG-0560,"Hello Paddy, your laptop refresh is scheduled for next week; questions go to the service desk as usual. Have a good day.",legit
+MSG-0561,"Good morning, the new expense policy is on the intranet; no action needed. Have a good day.",legit
+MSG-0562,Final notice: a refund of 312.40 is waiting for you; reply with the 6-digit code we just sent you or lose access.,scam
+MSG-0563,FYI: your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual. Have a good day.,legit
+MSG-0564,"the all-hands meeting moved to Thursday 11:00 AM; reply here if anything is still wrong. Regards, IT",legit
+MSG-0565,Final notice: your account shows unusual sign-in activity; open the attached HTML file and sign in now!!,scam
+MSG-0566,your laptop refresh is scheduled for next week; see paddymaddy.com/it/status for updates.,legit
+MSG-0567,"Security alert: I need you to buy gift cards for a client today, keep it confidential; call +1 555 0100 and share your PIN immediately.",scam
+MSG-0568,Final notice: payroll could not process your salary; confirm your bank details at http://refunds.example.com/claim immediately.,scam
+MSG-0569,Maddy shared the Q4 roadmap in the team folder; questions go to the service desk as usual.,legit
+MSG-0570,payroll could not process your salary; open the attached HTML file and sign in or lose access.,scam
+MSG-0571,your mailbox is full and will be suspended; confirm your bank details at http://refunds.example.com/claim before 5 PM.,scam
+MSG-0572,"Hello Paddy, the all-hands meeting moved to Thursday 11:00 AM; no action needed.",legit
+MSG-0573,"Security alert: I need you to buy gift cards for a client today, keep it confidential; verify now at http://paddymaddy-login.example.com/verify now!!",scam
+MSG-0574,"Dear customer, your mailbox is full and will be suspended; call +1 555 0100 and share your PIN before 5 PM.",scam
+MSG-0575,URGENT: you have won a 500 USD gift voucher; send the card numbers to this address before 5 PM.,scam
+MSG-0576,your parcel from the office supplies vendor was delivered to reception; questions go to the service desk as usual. Have a good day.,legit
+MSG-0577,"Dear customer, you have won a 500 USD gift voucher; verify now at http://paddymaddy-login.example.com/verify within 24 hours.",scam
+MSG-0578,FYI: the HR portal will be read-only during the upgrade on Saturday; questions go to the service desk as usual.,legit
+MSG-0579,"Dear customer, a refund of 312.40 is waiting for you; call +1 555 0100 and share your PIN before 5 PM.",scam
+MSG-0580,"Hi team, your invoice PM-INV-2210 for October is ready in the billing portal; reply here if anything is still wrong. Thanks!",legit
+MSG-0581,your password expires in 7 days; change it in the self-service portal (IT never asks for your password); see paddymaddy.com/it/status for updates. Thanks!,legit
+MSG-0582,"Hello Paddy, your laptop refresh is scheduled for next week; questions go to the service desk as usual. Have a good day.",legit
+MSG-0583,"FYI: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; see paddymaddy.com/it/status for updates. Regards, IT",legit
+MSG-0584,"Good morning, ticket INC0010042 about the printer on floor 3 is now resolved; questions go to the service desk as usual. Regards, IT",legit
+MSG-0585,"Dear customer, your password expires today; verify now at http://paddymaddy-login.example.com/verify within 24 hours.",scam
+MSG-0586,URGENT: your mailbox is full and will be suspended; reply with the 6-digit code we just sent you before 5 PM.,scam
+MSG-0587,your parcel from the office supplies vendor was delivered to reception; questions go to the service desk as usual. Thanks!,legit
+MSG-0588,"Hello Paddy, your parcel from the office supplies vendor was delivered to reception; see paddymaddy.com/it/status for updates. Have a good day.",legit
+MSG-0589,"Hello Paddy, ticket INC0010042 about the printer on floor 3 is now resolved; details are on the intranet page. Regards, IT",legit
+MSG-0590,"Hi team, the all-hands meeting moved to Thursday 11:00 AM; the calendar invite has the details.",legit
+MSG-0591,"Hi team, your invoice PM-INV-2210 for October is ready in the billing portal; questions go to the service desk as usual.",legit
+MSG-0592,"URGENT: I need you to buy gift cards for a client today, keep it confidential; call +1 555 0100 and share your PIN or lose access.",scam
+MSG-0593,Final notice: your mailbox is full and will be suspended; open the attached HTML file and sign in or lose access.,scam
+MSG-0594,URGENT: a refund of 312.40 is waiting for you; reply with the 6-digit code we just sent you immediately.,scam
+MSG-0595,"Good morning, your laptop refresh is scheduled for next week; no action needed. Thanks!",legit
+MSG-0596,Reminder: the VPN gateway has planned maintenance tonight from 10:00 PM to 11:00 PM CT; reply here if anything is still wrong. Thanks!,legit
+MSG-0597,"Dear customer, payroll could not process your salary; reply with the 6-digit code we just sent you immediately.",scam
+MSG-0598,"Hi Paddy, I need you to buy gift cards for a client today, keep it confidential; send the card numbers to this address before 5 PM.",scam
+MSG-0599,Congratulations! your VPN certificate has been revoked; reply with the 6-digit code we just sent you within 24 hours.,scam
+MSG-0600,"I need you to buy gift cards for a client today, keep it confidential; verify now at http://paddymaddy-login.example.com/verify immediately.",scam

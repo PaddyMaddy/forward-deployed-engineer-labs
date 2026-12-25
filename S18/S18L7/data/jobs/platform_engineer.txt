@@ -1,0 +1,1 @@
+Platform Engineer, AI infrastructure (PaddyMaddy, sample). Kubernetes, Docker, Terraform, CI/CD, Linux, a cloud (AWS, Azure or GCP); deploy and monitor ML and LLM services (MLOps).

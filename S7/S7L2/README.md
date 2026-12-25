@@ -76,5 +76,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 1. Start a database (skip if you have DATABASE_URL)
 2. Load and query (second terminal; use the psql path printed above if psql is not on PATH)
 3. Check
+4. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

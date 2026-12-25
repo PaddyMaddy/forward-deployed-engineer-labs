@@ -20,7 +20,7 @@ pytest -q backend
 
 ```bash
 cd web
-copy .env.example .env.local
+cp .env.example .env.local
 npm install
 npm run dev
 npm run build
@@ -38,3 +38,9 @@ $env:API_BASE_URL="http://127.0.0.1:8000"; python ops_tools/console.py
 $env:API_BASE_URL="http://127.0.0.1:8000"; streamlit run ops_tools/dashboard.py
 pytest -q ops_tools
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `cp .env.example .env.local`: copy .env.example .env.local. Used the cmd copy command on Windows (cp also works as a PowerShell alias).

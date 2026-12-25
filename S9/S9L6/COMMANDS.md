@@ -24,3 +24,10 @@ curl http://127.0.0.1:8000/v1/me -H "Authorization: Bearer $TOKEN"
 ```bash
 pytest -q
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `TOKEN=$(curl -s -X POST http://127.0.0.1:8000/v1/auth/token -d 'username=viewer&password=Viewer 2026 demo' | python -c ...)`: `read -rsp 'Password: ' PW; then the same request with -d username=viewer --data-urlencode "password=$PW"`.
+- Add this step: the response is piped through sed so the new API key prints as pmk_********.

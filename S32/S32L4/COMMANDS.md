@@ -34,3 +34,9 @@ python document_run.py
 ```bash
 pytest -q
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `python get_carddemo.py (every python ... line, inside Ubuntu 24.04)`: same, after sudo apt-get install -y python-is-python3 (or type python3). Ubuntu 24.04 has no python command, only python3; the README says to run everything inside WSL.

@@ -41,7 +41,7 @@ kubectl -n paddymaddy-ai delete pod oom-demo
 
 ```bash
 kubectl -n paddymaddy-ai port-forward svc/triage-api 8080:80
-unchanged
+python load.py --url "http://localhost:8080/work?ms=50" --concurrency 20 --seconds 300
 kubectl -n paddymaddy-ai get hpa triage-api -w
 kubectl -n paddymaddy-ai describe hpa triage-api
 ```
@@ -58,3 +58,10 @@ eksctl create cluster --name paddymaddy --region us-east-1 --enable-auto-mode
 ```bash
 kind delete cluster --name paddymaddy
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `kubectl -n kube-system patch deployment metrics-server --type=json -p '[{"op":"add",...}]'  (and the liveness patch with -p '[{"op":"replace",...}]')`: `kubectl ... -p '[{\"op\":\"add\",\"path\":\"/spec/template/spec/containers/0/args/-\",\"value\":\"--kubelet-insecure-tls\"}]'  and the same with backslash-escaped double quotes for the liveness patch`. Windows PowerShell 5.1 strips the inner double quotes from a single-quoted JSON argument passed to a native program, so kubectl rejects it; escape each inner quote with a backslash.
+- Instead of `kubectl -n paddymaddy-ai describe pod oom-demo (Last State: OOMKilled, exit code 137)`: same command, then scroll up in the terminal. The Last State block sits above Conditions and Events, so the terminal shows only the Events; scroll up to see Terminated, OOMKilled, exit code 137.

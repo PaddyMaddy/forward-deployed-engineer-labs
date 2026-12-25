@@ -54,3 +54,10 @@ pytest -q
 ```
 
 (bash: the same line.)
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `cd web && npm install && npm run build`: `cd web; npm install; npm run build`.
+- Instead of `4. Use the web app. (no command to start it)`: start the claims API (uvicorn claims_api.app:app --port 8000, plus the payments mock on 8083 for approvals), npm run start in web, open http://localhost:3000.

@@ -98,5 +98,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 2. Lint the Dockerfiles (hadolint, pinned by digest)
 3. Production image
 4. Without Docker
+5. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

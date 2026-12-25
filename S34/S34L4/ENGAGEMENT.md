@@ -15,7 +15,7 @@ ones to a person).
 
 | PaddyMaddy | Role |
 |---|---|
-| Paddy (lead-engineer@example.com) | Lead forward deployed engineer: architecture, build, evals |
+| Paddy (paddy@paddymaddy.com) | Lead forward deployed engineer: architecture, build, evals |
 | Maddy (engagement-lead@example.com) | Engagement lead: discovery, scoping, documents, delivery |
 | Lena (sample), Marcus (sample) | FDE and QA engineer on the PaddyMaddy team |
 

@@ -55,5 +55,6 @@ Write fast, reliable tests for code that calls an enterprise API, without needin
 Open a terminal in this folder and follow `COMMANDS.md` in order. The sections are:
 
 1. Run
+2. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

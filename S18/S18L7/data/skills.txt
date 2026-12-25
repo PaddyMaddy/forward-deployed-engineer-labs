@@ -1,0 +1,32 @@
+python
+sql
+fastapi
+docker
+kubernetes
+aws
+azure
+gcp
+terraform
+rag
+llm
+langchain
+llamaindex
+vector database
+pytorch
+scikit-learn
+machine learning
+servicenow
+rest api
+ci/cd
+git
+linux
+power bi
+excel
+customer communication
+project management
+java
+spring boot
+react
+prompt engineering
+evaluation
+mlops

@@ -30,13 +30,13 @@ In a second terminal, ask the hotel question as Paddy with only the compensation
 Windows PowerShell (`curl.exe`, because `curl` is another command in Windows PowerShell; `--%` passes the rest of the line to curl unchanged):
 
 ```powershell
-curl.exe --% -X POST localhost:8000/ask -H "Content-Type: application/json" -H "X-User: lead-engineer@example.com" -H "X-Tenant: paddymaddy" -H "X-Groups: all-staff" -d "{\"question\":\"What is the hotel limit per night?\",\"doc_filter\":[\"POL-HR-004\"]}"
+curl.exe --% -X POST localhost:8000/ask -H "Content-Type: application/json" -H "X-User: paddy@paddymaddy.com" -H "X-Tenant: paddymaddy" -H "X-Groups: all-staff" -d "{\"question\":\"What is the hotel limit per night?\",\"doc_filter\":[\"POL-HR-004\"]}"
 ```
 
 macOS / Linux:
 
 ```bash
-curl -X POST localhost:8000/ask -H "Content-Type: application/json" -H "X-User: lead-engineer@example.com" -H "X-Tenant: paddymaddy" -H "X-Groups: all-staff" -d '{"question":"What is the hotel limit per night?","doc_filter":["POL-HR-004"]}'
+curl -X POST localhost:8000/ask -H "Content-Type: application/json" -H "X-User: paddy@paddymaddy.com" -H "X-Tenant: paddymaddy" -H "X-Groups: all-staff" -d '{"question":"What is the hotel limit per night?","doc_filter":["POL-HR-004"]}'
 ```
 
 ## 2. Frontend (Node.js 22 LTS or later)

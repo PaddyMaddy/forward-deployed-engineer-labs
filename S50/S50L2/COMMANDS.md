@@ -10,7 +10,7 @@ cd final/backend
 $env:REDIS_URL="fakeredis://"
 uvicorn app.main:app --port 8000
 # in a second terminal: start conversation 1 (the stream below posts into it)
-curl.exe --% -s --json "{\"customer_email\":\"lead-engineer@example.com\"}" localhost:8000/conversations
+curl.exe --% -s --json "{\"customer_email\":\"paddy@paddymaddy.com\"}" localhost:8000/conversations
 curl.exe --% -N -X POST localhost:8000/conversations/1/stream -H "Content-Type: application/json" -d "{\"text\":\"How long do refunds take?\"}"
 # bash: REDIS_URL=fakeredis:// uvicorn app.main:app --port 8000
 # bash: curl -N -X POST localhost:8000/conversations/1/stream -H 'Content-Type: application/json' -d '{"text":"How long do refunds take?"}'
@@ -32,8 +32,8 @@ curl.exe --% -N --json "{\"text\":\"When will my order arrive?\"}" localhost:800
 curl.exe --% -N --json "{\"text\":\"Where is it right now?\"}" localhost:8000/conversations/1/stream
 curl.exe --% -N --json "{\"text\":\"Hello?\"}" localhost:8000/conversations/1/stream
 curl.exe -s localhost:8000/agent/queue
-curl.exe --% -s --json "{\"agent\":\"engagement-lead@example.com\"}" localhost:8000/agent/conversations/1/claim
-curl.exe --% -s --json "{\"agent\":\"engagement-lead@example.com\",\"text\":\"Checking with the carrier now.\"}" localhost:8000/agent/conversations/1/reply
+curl.exe --% -s --json "{\"agent\":\"maddy@paddymaddy.com\"}" localhost:8000/agent/conversations/1/claim
+curl.exe --% -s --json "{\"agent\":\"maddy@paddymaddy.com\",\"text\":\"Checking with the carrier now.\"}" localhost:8000/agent/conversations/1/reply
 (curl.exe -s localhost:8000/conversations/1 | ConvertFrom-Json).messages | ft role,text
 ```
 

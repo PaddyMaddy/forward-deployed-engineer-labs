@@ -1,0 +1,1 @@
+Candidate 01 (sample). AI engineer, 4 years. Built RAG assistants with LangChain and LlamaIndex on AWS; vector database (pgvector, Chroma); FastAPI services in Docker on Kubernetes; prompt engineering and evaluation of LLM outputs; Python, SQL, Git, CI/CD.

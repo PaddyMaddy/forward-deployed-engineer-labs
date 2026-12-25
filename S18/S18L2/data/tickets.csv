@@ -1,0 +1,1001 @@
+ticket_id,text,queue
+TCK-00001,"Please help, renewal price was sent although we paid before the client call",billing
+TCK-00002,The browser freezes when saving again today,software
+TCK-00003,"Please help, firewall has high latency for the whole team",network
+TCK-00004,"Hi team, VPN keeps dropping in the Denver office",network
+TCK-00005,"Hello, charger stopped working in the Denver office",hardware
+TCK-00006,"Please help, remote desktop shows error 502 before the client call",network
+TCK-00007,"Hello, headset stopped working in the Austin office after the software update",hardware
+TCK-00008,Urgent: video calls is very slow on my second day,access
+TCK-00009,"Please help, password reset is locked on my second day",access
+TCK-00010,FYI firewall times out in the Austin office,network
+TCK-00011,"Hi team, video calls is very slow in the Denver office",software
+TCK-00012,"Please help, payment failed but money was taken before the client call",billing
+TCK-00013,ServiceNow login was disabled on my second day,access
+TCK-00014,Desk phone is swelling in the Denver office,hardware
+TCK-00015,The calendar app shows an error after the update for the whole team,software
+TCK-00016,"Please help, the PDF editor cannot export to CSV since this morning",software
+TCK-00017,Urgent: my account needs to be granted again today,access
+TCK-00018,"Hi team, Outlook needs the latest version for the whole team",software
+TCK-00019,"Hi team, Teams licence expired before the client call",software
+TCK-00020,"Please help, overdue reminder has not arrived",hardware
+TCK-00021,"Please help, ServiceNow login access is denied again today",access
+TCK-00022,"Please help, internet times out before the client call",network
+TCK-00023,"Hi team, DNS times out",network
+TCK-00024,"Hi team, my account is locked in the Austin office",access
+TCK-00025,"Hi team, MFA needs to be granted again today",access
+TCK-00026,"Hello, the calendar app freezes when saving",software
+TCK-00027,Docking station is broken since this morning,hardware
+TCK-00028,Keyboard overheats again today,hardware
+TCK-00029,Admin rights needs to be granted again today,access
+TCK-00030,"Hello, invoice was sent although we paid",billing
+TCK-00031,Excel shows an error after the update since this morning,software
+TCK-00032,FYI billing statement is missing again today,billing
+TCK-00033,Urgent: office network keeps dropping since this morning,network
+TCK-00034,Urgent: remote desktop is unreachable,network
+TCK-00035,Urgent: Teams freezes when saving again today,software
+TCK-00036,FYI subscription failed but money was taken on my second day,billing
+TCK-00037,"Hi team, password reset was disabled after the update",access
+TCK-00038,Urgent: laptop overheats for the whole team,hardware
+TCK-00039,FYI ServiceNow login was disabled before the client call,access
+TCK-00040,The browser is stuck on loading,software
+TCK-00041,Urgent: desk phone makes a clicking noise,hardware
+TCK-00042,"Hi team, my account access is denied for the whole team",access
+TCK-00043,FYI remote desktop is very slow before the client call,network
+TCK-00044,"Please help, network share times out in the Austin office",software
+TCK-00045,"Hi team, Excel freezes when saving in the Austin office",software
+TCK-00046,"Please help, the database client freezes when saving in the Denver office",software
+TCK-00047,"Please help, payment was sent although we paid in the Denver office",billing
+TCK-00048,"Please help, renewal price needs a correction after the update",billing
+TCK-00049,"Please help, network share times out since this morning",network
+TCK-00050,Urgent: docking station is broken before the client call,hardware
+TCK-00051,"Please help, the analytics tool cannot export to CSV",software
+TCK-00052,"Hello, invoice is wrong after the update",billing
+TCK-00053,"Please help, payment was sent although we paid since this morning",billing
+TCK-00054,"Hello, the ERP report freezes when saving before the client call",software
+TCK-00055,Urgent: battery stopped working for the whole team,hardware
+TCK-00056,"Please help, the browser licence expired before the client call",billing
+TCK-00057,"Hello, office network keeps dropping on my second day",network
+TCK-00058,FYI remote desktop is very slow for the whole team,network
+TCK-00059,"Hi team, card on file shows a fee we did not agree again today",billing
+TCK-00060,Renewal price needs a correction in the Denver office,hardware
+TCK-00061,"Hi team, my account is locked for the whole team",access
+TCK-00062,"Hello, headset stopped working again today",hardware
+TCK-00063,FYI office network shows error 502 in the Denver office,network
+TCK-00064,"Hello, video calls has high latency for the whole team",network
+TCK-00065,"Hello, Teams licence expired for the whole team",software
+TCK-00066,"Hello, keyboard makes a clicking noise after the update",hardware
+TCK-00067,"Hi team, MFA loops back to sign-in for the whole team",access
+TCK-00068,"Hello, video calls has high latency for the whole team",network
+TCK-00069,"Hello, Wi-Fi times out after the update",network
+TCK-00070,"Hello, office network disconnects every few minutes in the Denver office",network
+TCK-00071,"Hi team, VPN is unreachable in the Denver office",network
+TCK-00072,"Hello, the finance drive does not accept my code",access
+TCK-00073,"Please help, Wi-Fi disconnects every few minutes again today",network
+TCK-00074,The HR portal needs to be granted,access
+TCK-00075,"Please help, billing statement needs a correction in the Denver office",billing
+TCK-00076,FYI proxy is very slow on my second day,network
+TCK-00077,Urgent: the PDF editor cannot export to CSV since this morning,software
+TCK-00078,"Hello, payment needs a correction after the update",billing
+TCK-00079,Credit note is wrong after the update,billing
+TCK-00080,"Hi team, desk phone is broken in the Austin office",hardware
+TCK-00081,"Hello, printer is not detected for the whole team",hardware
+TCK-00082,"Please help, credit note has not arrived",billing
+TCK-00083,"Please help, the finance drive asks for a new password every day before the client call",access
+TCK-00084,Urgent: invoice has not arrived in the Austin office,billing
+TCK-00085,"Hello, the database client needs the latest version since this morning",software
+TCK-00086,"Please help, office network keeps dropping for the whole team",network
+TCK-00087,"Please help, renewal price was charged twice again today",billing
+TCK-00088,"Hello, the ERP report is stuck on loading in the Austin office",software
+TCK-00089,Docking station is broken in the Denver office,hardware
+TCK-00090,Urgent: card on file was charged twice on my second day,billing
+TCK-00091,"Please help, monitor stopped working again today",hardware
+TCK-00092,FYI office network is very slow again today,network
+TCK-00093,The HR portal does not accept my code on my second day,access
+TCK-00094,Proxy is not connecting after the update,network
+TCK-00095,FYI overdue reminder shows a fee we did not agree on my second day,billing
+TCK-00096,"Hi team, the finance drive loops back to sign-in again today",access
+TCK-00097,Urgent: the calendar app is stuck on loading in the Austin office,software
+TCK-00098,"Hi team, Teams cannot export to CSV in the Denver office",software
+TCK-00099,My account is locked in the Austin office,network
+TCK-00100,Network share shows error 502 since this morning,network
+TCK-00101,"Please help, admin rights asks for a new password every day after the update",access
+TCK-00102,"Please help, MFA does not accept my code in the Denver office",access
+TCK-00103,"Hi team, payment needs a correction after the update",billing
+TCK-00104,"Hello, ServiceNow login needs to be granted since this morning",access
+TCK-00105,"Hello, the CRM app needs the latest version again today",software
+TCK-00106,"Hi team, Wi-Fi shows error 502 since this morning",network
+TCK-00107,"Hi team, docking station flickers after the update",hardware
+TCK-00108,"Hello, proxy is unreachable in the Austin office",network
+TCK-00109,"Hi team, charger makes a clicking noise on my second day",hardware
+TCK-00110,Urgent: Teams shows an error after the update after the update on my laptop,software
+TCK-00111,FYI the analytics tool licence expired after the update,software
+TCK-00112,"Hi team, the calendar app freezes when saving since this morning",software
+TCK-00113,"Hello, laptop stopped working",hardware
+TCK-00114,"Hello, video calls is very slow before the client call",network
+TCK-00115,FYI monitor is swelling since this morning,hardware
+TCK-00116,"Hi team, MFA was disabled in the Denver office",access
+TCK-00117,Urgent: charger is not detected after the update,hardware
+TCK-00118,"Hello, the sales dashboard asks for a new password every day since this morning",access
+TCK-00119,"Please help, billing statement was charged twice since this morning",billing
+TCK-00120,FYI office network disconnects every few minutes,network
+TCK-00121,FYI payment failed but money was taken for the whole team,billing
+TCK-00122,"Please help, admin rights link expired on my second day",access
+TCK-00123,FYI remote desktop shows error 502 since this morning,network
+TCK-00124,My account asks for a new password every day again today,network
+TCK-00125,"Hi team, SSO login needs to be granted in the Denver office",access
+TCK-00126,"Hi team, Teams will not install in the Austin office",software
+TCK-00127,Urgent: webcam cracked again today,hardware
+TCK-00128,"Please help, webcam overheats in the Denver office",hardware
+TCK-00129,ServiceNow login access is denied in the Denver office,access
+TCK-00130,FYI charger stopped working on my second day,hardware
+TCK-00131,Urgent: admin rights loops back to sign-in before the client call,access
+TCK-00132,"Hi team, the ERP report crashes on start for the whole team on my laptop",software
+TCK-00133,Urgent: SSO login does not accept my code in the Austin office,access
+TCK-00134,FYI tax amount has not arrived before the client call,billing
+TCK-00135,FYI ServiceNow login link expired since this morning,access
+TCK-00136,"Hello, office network has high latency again today",network
+TCK-00137,"Please help, headset is swelling since this morning",hardware
+TCK-00138,FYI proxy is very slow for the whole team,network
+TCK-00139,Refund was sent although we paid on my second day,billing
+TCK-00140,"Please help, desk phone overheats",hardware
+TCK-00141,Urgent: the HR portal loops back to sign-in on my second day,access
+TCK-00142,Urgent: battery overheats in the Denver office,hardware
+TCK-00143,"Hello, docking station is swelling again today",hardware
+TCK-00144,"Hi team, refund has not arrived since this morning",billing
+TCK-00145,"Please help, SSO login link expired",access
+TCK-00146,Wi-Fi times out for the whole team,network
+TCK-00147,"Hello, proxy has high latency for the whole team",network
+TCK-00148,"Please help, tax amount needs a correction",billing
+TCK-00149,Urgent: printer is broken after the update,hardware
+TCK-00150,"Hi team, refund is missing before the client call",billing
+TCK-00151,Urgent: firewall is not connecting before the client call,network
+TCK-00152,"Hello, desk phone flickers in the Denver office",hardware
+TCK-00153,FYI the HR portal is locked in the Denver office,access
+TCK-00154,FYI overdue reminder is missing after the update,billing
+TCK-00155,Docking station cracked again today,hardware
+TCK-00156,"Hello, the database client shows an error after the update in the Austin office",software
+TCK-00157,Desk phone flickers,hardware
+TCK-00158,"Hi team, the HR portal needs to be granted for the whole team",access
+TCK-00159,"Hi team, invoice is missing for the whole team",billing
+TCK-00160,"Hi team, overdue reminder was charged twice in the Denver office",software
+TCK-00161,"Hi team, firewall has high latency after the update",network
+TCK-00162,FYI the PDF editor crashes on start,software
+TCK-00163,"Please help, tax amount has not arrived after the update",billing
+TCK-00164,"Please help, the analytics tool cannot export to CSV again today",software
+TCK-00165,"Hello, card on file has not arrived since this morning",billing
+TCK-00166,"Please help, the database client needs the latest version",software
+TCK-00167,"Hello, the analytics tool needs the latest version after the update",software
+TCK-00168,The CRM app licence expired again today,software
+TCK-00169,"Hello, remote desktop is very slow in the Denver office",network
+TCK-00170,"Hello, MFA needs to be granted on my second day",access
+TCK-00171,Overdue reminder has not arrived since this morning,billing
+TCK-00172,The calendar app will not install in the Austin office,software
+TCK-00173,"Please help, keyboard overheats again today",hardware
+TCK-00174,Desk phone stopped working in the Austin office after the software update,hardware
+TCK-00175,"Hi team, headset cracked again today",hardware
+TCK-00176,Urgent: network share disconnects every few minutes again today on the new laptop,network
+TCK-00177,"Hi team, Teams licence expired",software
+TCK-00178,FYI docking station is not detected for the whole team,hardware
+TCK-00179,"Hi team, card on file has not arrived in the Denver office",billing
+TCK-00180,FYI the finance drive loops back to sign-in in the Denver office,access
+TCK-00181,"Hello, headset overheats before the client call",hardware
+TCK-00182,"Hi team, password reset access is denied since this morning",access
+TCK-00183,The CRM app crashes on start in the Austin office,software
+TCK-00184,Urgent: the CRM app freezes when saving in the Denver office,software
+TCK-00185,"Hi team, Excel freezes when saving",software
+TCK-00186,"Please help, the analytics tool crashes on start",software
+TCK-00187,Headset cracked before the client call,hardware
+TCK-00188,"Hello, the database client freezes when saving for the whole team",software
+TCK-00189,FYI renewal price shows a fee we did not agree in the Denver office,billing
+TCK-00190,Urgent: the calendar app will not install,software
+TCK-00191,"Hi team, firewall is unreachable after the update",software
+TCK-00192,FYI renewal price was sent although we paid in the Austin office,network
+TCK-00193,"Hello, the HR portal link expired for the whole team",access
+TCK-00194,"Hello, desk phone is swelling again today",hardware
+TCK-00195,"Hi team, ServiceNow login access is denied for the whole team",access
+TCK-00196,Urgent: the browser crashes on start on my second day,software
+TCK-00197,"Hello, internet is unreachable for the whole team",network
+TCK-00198,"Please help, VPN times out before the client call",network
+TCK-00199,Charger is not detected,hardware
+TCK-00200,Urgent: Teams cannot export to CSV since this morning,software
+TCK-00201,Urgent: refund failed but money was taken in the Austin office,billing
+TCK-00202,"Hi team, Teams crashes on start on my second day",software
+TCK-00203,"Please help, desk phone flickers on my second day",hardware
+TCK-00204,"Please help, invoice failed but money was taken after the update",billing
+TCK-00205,"Please help, the sales dashboard link expired in the Denver office",access
+TCK-00206,FYI tax amount was sent although we paid for the whole team,billing
+TCK-00207,Card on file has not arrived in the Austin office,billing
+TCK-00208,FYI office network is not connecting in the Austin office,network
+TCK-00209,Urgent: the finance drive does not accept my code,access
+TCK-00210,FYI keyboard stopped working since this morning after the software update,hardware
+TCK-00211,"Please help, tax amount has not arrived after the update",billing
+TCK-00212,"Hello, DNS has high latency in the Denver office",network
+TCK-00213,The calendar app freezes when saving in the Denver office,software
+TCK-00214,Urgent: Outlook cannot export to CSV again today,software
+TCK-00215,"Please help, the finance drive asks for a new password every day for the whole team",access
+TCK-00216,Urgent: MFA access is denied after the update,access
+TCK-00217,FYI remote desktop keeps dropping in the Austin office,network
+TCK-00218,FYI my email account needs to be granted since this morning,access
+TCK-00219,"Please help, the finance drive does not accept my code since this morning",access
+TCK-00220,"Please help, billing statement shows a fee we did not agree in the Austin office",billing
+TCK-00221,Urgent: the sales dashboard loops back to sign-in in the Denver office,access
+TCK-00222,"Hello, payment was sent although we paid in the Austin office",billing
+TCK-00223,Urgent: video calls is very slow since this morning,network
+TCK-00224,"Please help, tax amount shows a fee we did not agree after the update",billing
+TCK-00225,Urgent: proxy disconnects every few minutes in the Austin office,network
+TCK-00226,"Hello, the sales dashboard was disabled after the update",access
+TCK-00227,FYI Teams shows an error after the update,software
+TCK-00228,Refund shows a fee we did not agree again today,billing
+TCK-00229,FYI invoice is wrong before the client call,billing
+TCK-00230,"Hello, invoice is wrong in the Denver office",billing
+TCK-00231,"Hello, password reset is locked on my second day from the VPN",access
+TCK-00232,Urgent: the CRM app is stuck on loading after the update,access
+TCK-00233,"Hi team, payment failed but money was taken for the whole team",billing
+TCK-00234,"Please help, the ERP report is stuck on loading in the Austin office",software
+TCK-00235,Urgent: credit note failed but money was taken after the update,billing
+TCK-00236,MFA does not accept my code in the Austin office,access
+TCK-00237,"Hello, invoice is wrong on my second day",billing
+TCK-00238,Urgent: battery is not detected in the Austin office,hardware
+TCK-00239,"Hello, admin rights link expired for the whole team",access
+TCK-00240,"Hi team, the HR portal access is denied for the whole team",access
+TCK-00241,Printer flickers again today,hardware
+TCK-00242,"Please help, the finance drive access is denied in the Austin office",access
+TCK-00243,FYI my account loops back to sign-in since this morning,access
+TCK-00244,"Please help, webcam overheats after the update",hardware
+TCK-00245,Payment needs a correction in the Austin office,billing
+TCK-00246,FYI printer is not detected on my second day,hardware
+TCK-00247,"Hi team, credit note shows a fee we did not agree again today",billing
+TCK-00248,Charger is not detected for the whole team,access
+TCK-00249,Urgent: battery is swelling in the Denver office,hardware
+TCK-00250,"Hi team, the ERP report crashes on start since this morning on my laptop",software
+TCK-00251,Urgent: VPN is not connecting again today,network
+TCK-00252,"Please help, tax amount was charged twice after the update",billing
+TCK-00253,Urgent: network share shows error 502 in the Denver office,network
+TCK-00254,"Hi team, overdue reminder was charged twice",billing
+TCK-00255,DNS disconnects every few minutes before the client call,network
+TCK-00256,Urgent: network share is very slow,network
+TCK-00257,Urgent: the sales dashboard was disabled before the client call,access
+TCK-00258,FYI remote desktop has high latency on my second day,network
+TCK-00259,"Hi team, VPN is not connecting after the update",network
+TCK-00260,Urgent: headset cracked in the Austin office,hardware
+TCK-00261,Urgent: desk phone overheats after the update,hardware
+TCK-00262,FYI internet shows error 502 in the Denver office,network
+TCK-00263,"Hi team, admin rights needs to be granted on my second day from the VPN",access
+TCK-00264,Urgent: video calls is very slow before the client call,network
+TCK-00265,Internet disconnects every few minutes since this morning,network
+TCK-00266,"Please help, credit note was sent although we paid for the whole team",billing
+TCK-00267,Urgent: billing statement is wrong before the client call,billing
+TCK-00268,"Hello, invoice failed but money was taken after the update",billing
+TCK-00269,Renewal price has not arrived again today,billing
+TCK-00270,"Please help, renewal price failed but money was taken before the client call",billing
+TCK-00271,"Please help, office network is unreachable in the Austin office",network
+TCK-00272,Urgent: keyboard cracked in the Austin office,hardware
+TCK-00273,Renewal price is missing for the whole team,billing
+TCK-00274,FYI network share is not connecting for the whole team,network
+TCK-00275,The ERP report cannot export to CSV for the whole team,software
+TCK-00276,"Please help, webcam makes a clicking noise in the Denver office",hardware
+TCK-00277,FYI the sales dashboard access is denied in the Denver office,access
+TCK-00278,"Please help, credit note has not arrived",billing
+TCK-00279,"Hi team, internet disconnects every few minutes since this morning",network
+TCK-00280,"Please help, the finance drive does not accept my code for the whole team",software
+TCK-00281,FYI refund has not arrived in the Denver office,billing
+TCK-00282,"Please help, my email account was disabled",access
+TCK-00283,FYI desk phone stopped working in the Denver office,hardware
+TCK-00284,"Hi team, the browser crashes on start in the Austin office",software
+TCK-00285,Urgent: the calendar app is stuck on loading in the Denver office on my laptop,software
+TCK-00286,"Please help, admin rights access is denied in the Denver office",access
+TCK-00287,Urgent: billing statement is missing again today,billing
+TCK-00288,"Hi team, proxy has high latency again today",network
+TCK-00289,"Hi team, monitor cracked again today",hardware
+TCK-00290,FYI Teams will not install since this morning,software
+TCK-00291,Urgent: the browser cannot export to CSV,software
+TCK-00292,"Hello, billing statement is wrong in the Austin office",billing
+TCK-00293,"Hello, firewall is very slow since this morning",network
+TCK-00294,Laptop makes a clicking noise after the update,hardware
+TCK-00295,Internet is unreachable after the update,network
+TCK-00296,"Hi team, overdue reminder was charged twice",billing
+TCK-00297,My email account does not accept my code since this morning,access
+TCK-00298,"Please help, my email account link expired after the update",access
+TCK-00299,"Hi team, Wi-Fi keeps dropping in the Austin office",network
+TCK-00300,"Please help, refund is missing for the whole team in the CRM app",billing
+TCK-00301,"Please help, Wi-Fi disconnects every few minutes before the client call",network
+TCK-00302,DNS is very slow in the Denver office,network
+TCK-00303,Urgent: the ERP report cannot export to CSV in the Denver office,software
+TCK-00304,"Hi team, network share is unreachable before the client call",network
+TCK-00305,"Hi team, office network is not connecting before the client call",network
+TCK-00306,"Hi team, video calls keeps dropping for the whole team",network
+TCK-00307,"Hello, payment shows a fee we did not agree",billing
+TCK-00308,"Please help, Excel needs the latest version in the Austin office",software
+TCK-00309,"Please help, video calls disconnects every few minutes in the Denver office",network
+TCK-00310,"Please help, the HR portal does not accept my code in the Austin office",access
+TCK-00311,"Please help, admin rights does not accept my code again today",access
+TCK-00312,Charger overheats in the Austin office,hardware
+TCK-00313,"Please help, the analytics tool is stuck on loading in the Denver office",software
+TCK-00314,"Please help, proxy disconnects every few minutes in the Denver office",network
+TCK-00315,"Hello, proxy has high latency since this morning on the new laptop",network
+TCK-00316,Urgent: admin rights needs to be granted in the Denver office,access
+TCK-00317,Keyboard cracked before the client call,hardware
+TCK-00318,"Hello, network share shows error 502 in the Austin office",network
+TCK-00319,Urgent: battery overheats since this morning,hardware
+TCK-00320,Urgent: headset is broken for the whole team,hardware
+TCK-00321,Laptop cracked on my second day,hardware
+TCK-00322,"Hello, laptop stopped working before the client call after the software update",hardware
+TCK-00323,"Hi team, billing statement has not arrived since this morning",billing
+TCK-00324,Tax amount is missing again today,billing
+TCK-00325,FYI Wi-Fi disconnects every few minutes before the client call,network
+TCK-00326,"Hi team, subscription has not arrived since this morning",billing
+TCK-00327,"Please help, internet shows error 502 on my second day on the new laptop",network
+TCK-00328,"Please help, credit note was sent although we paid on my second day",billing
+TCK-00329,"Hello, refund is wrong after the update",billing
+TCK-00330,"Hello, admin rights was disabled before the client call",access
+TCK-00331,"Hello, the browser is stuck on loading for the whole team",software
+TCK-00332,"Hi team, monitor cracked in the Austin office",hardware
+TCK-00333,Urgent: DNS is very slow on my second day,network
+TCK-00334,"Please help, the CRM app freezes when saving before the client call",software
+TCK-00335,FYI SSO login does not accept my code in the Austin office,access
+TCK-00336,"Hello, desk phone flickers again today",hardware
+TCK-00337,"Hi team, docking station overheats for the whole team",hardware
+TCK-00338,The calendar app is stuck on loading for the whole team,software
+TCK-00339,Headset makes a clicking noise in the Austin office,hardware
+TCK-00340,Urgent: monitor stopped working,hardware
+TCK-00341,"Hello, docking station is swelling for the whole team",hardware
+TCK-00342,"Hello, DNS shows error 502 for the whole team",network
+TCK-00343,"Hello, Outlook shows an error after the update for the whole team",software
+TCK-00344,The ERP report cannot export to CSV on my second day,software
+TCK-00345,"Please help, Teams will not install after the update",software
+TCK-00346,"Hi team, the ERP report is stuck on loading since this morning",software
+TCK-00347,DNS keeps dropping since this morning,network
+TCK-00348,FYI keyboard is broken since this morning,hardware
+TCK-00349,"Please help, my email account does not accept my code before the client call",access
+TCK-00350,"Hi team, desk phone cracked since this morning",hardware
+TCK-00351,"Hello, remote desktop keeps dropping before the client call",network
+TCK-00352,FYI headset stopped working in the Austin office,hardware
+TCK-00353,"Hello, ServiceNow login is locked again today",access
+TCK-00354,"Hi team, the calendar app is stuck on loading since this morning",software
+TCK-00355,Urgent: Wi-Fi is very slow in the Austin office,access
+TCK-00356,SSO login does not accept my code after the update,access
+TCK-00357,Urgent: credit note is missing after the update,billing
+TCK-00358,"Hello, the finance drive is locked after the update",access
+TCK-00359,"Please help, charger stopped working for the whole team",hardware
+TCK-00360,Urgent: tax amount failed but money was taken for the whole team,billing
+TCK-00361,"Hello, desk phone is swelling",hardware
+TCK-00362,FYI webcam makes a clicking noise in the Denver office,hardware
+TCK-00363,FYI the CRM app shows an error after the update before the client call,software
+TCK-00364,Urgent: renewal price is wrong after the update,billing
+TCK-00365,FYI payment is missing in the Denver office,billing
+TCK-00366,"Please help, subscription has not arrived",network
+TCK-00367,Payment is wrong in the Denver office,billing
+TCK-00368,"Hi team, admin rights needs to be granted for the whole team",access
+TCK-00369,"Hi team, network share times out in the Denver office",network
+TCK-00370,FYI billing statement needs a correction since this morning,billing
+TCK-00371,FYI internet disconnects every few minutes,network
+TCK-00372,"Hello, the CRM app cannot export to CSV before the client call",software
+TCK-00373,The ERP report shows an error after the update in the Denver office on my laptop,software
+TCK-00374,Urgent: Outlook freezes when saving since this morning,software
+TCK-00375,"Hello, the browser is stuck on loading again today",software
+TCK-00376,"Hello, invoice was sent although we paid on my second day",billing
+TCK-00377,FYI internet has high latency in the Denver office,software
+TCK-00378,"Please help, overdue reminder has not arrived",hardware
+TCK-00379,"Hello, proxy shows error 502 before the client call",network
+TCK-00380,Urgent: the PDF editor freezes when saving for the whole team,software
+TCK-00381,Urgent: card on file was sent although we paid after the update,billing
+TCK-00382,"Hello, Outlook will not install before the client call",software
+TCK-00383,"Hello, admin rights link expired on my second day",access
+TCK-00384,Urgent: monitor is broken again today,hardware
+TCK-00385,FYI the analytics tool crashes on start again today,software
+TCK-00386,The browser crashes on start after the update,software
+TCK-00387,"Hello, my account access is denied again today",access
+TCK-00388,Network share has high latency in the Austin office,network
+TCK-00389,"Hello, video calls disconnects every few minutes",network
+TCK-00390,Urgent: payment shows a fee we did not agree before the client call,billing
+TCK-00391,FYI the sales dashboard access is denied for the whole team,access
+TCK-00392,Docking station flickers again today,hardware
+TCK-00393,"Please help, office network disconnects every few minutes on my second day",network
+TCK-00394,Urgent: internet is very slow in the Austin office,network
+TCK-00395,FYI the HR portal access is denied for the whole team,access
+TCK-00396,Card on file is missing in the Austin office,billing
+TCK-00397,FYI credit note is missing after the update in the CRM app,billing
+TCK-00398,FYI credit note failed but money was taken since this morning,billing
+TCK-00399,FYI charger is swelling for the whole team after the software update,hardware
+TCK-00400,Proxy disconnects every few minutes,network
+TCK-00401,The ERP report will not install after the update,software
+TCK-00402,Refund was charged twice before the client call,billing
+TCK-00403,"Hi team, Teams cannot export to CSV after the update",software
+TCK-00404,Urgent: proxy keeps dropping in the Austin office,network
+TCK-00405,"Please help, the analytics tool licence expired in the Denver office",software
+TCK-00406,"Please help, Wi-Fi has high latency again today",network
+TCK-00407,"Hello, the database client cannot export to CSV before the client call",network
+TCK-00408,"Hello, SSO login is locked for the whole team",access
+TCK-00409,FYI the PDF editor cannot export to CSV,software
+TCK-00410,"Hi team, refund was sent although we paid in the Austin office",billing
+TCK-00411,"Please help, VPN shows error 502 again today",network
+TCK-00412,"Please help, overdue reminder failed but money was taken in the Denver office",billing
+TCK-00413,"Hi team, Wi-Fi is not connecting",network
+TCK-00414,FYI refund is missing again today,billing
+TCK-00415,FYI the sales dashboard needs to be granted since this morning,software
+TCK-00416,Credit note shows a fee we did not agree since this morning,billing
+TCK-00417,"Please help, battery stopped working on my second day",hardware
+TCK-00418,"Please help, subscription has not arrived again today",billing
+TCK-00419,FYI renewal price is missing since this morning,billing
+TCK-00420,"Please help, the calendar app will not install in the Denver office",software
+TCK-00421,"Hello, office network disconnects every few minutes on my second day on the new laptop",network
+TCK-00422,"Hello, subscription has not arrived on my second day",billing
+TCK-00423,"Please help, ServiceNow login is locked",access
+TCK-00424,FYI refund needs a correction after the update,billing
+TCK-00425,The analytics tool freezes when saving for the whole team,software
+TCK-00426,"Hello, Excel cannot export to CSV after the update",software
+TCK-00427,Urgent: the sales dashboard asks for a new password every day on my second day,access
+TCK-00428,"Hello, remote desktop is unreachable before the client call",network
+TCK-00429,Headset is not detected since this morning after the software update,hardware
+TCK-00430,"Please help, admin rights link expired in the Austin office",access
+TCK-00431,"Please help, Excel is stuck on loading on my second day",software
+TCK-00432,"Hi team, Teams licence expired",software
+TCK-00433,Network share shows error 502 again today,network
+TCK-00434,"Hello, headset stopped working after the update",hardware
+TCK-00435,The sales dashboard needs to be granted again today,access
+TCK-00436,"Hi team, desk phone makes a clicking noise before the client call",hardware
+TCK-00437,"Please help, admin rights asks for a new password every day for the whole team",access
+TCK-00438,"Hello, the sales dashboard needs to be granted after the update",access
+TCK-00439,The sales dashboard needs to be granted in the Denver office,access
+TCK-00440,Office network keeps dropping after the update on the new laptop,network
+TCK-00441,Overdue reminder is missing since this morning,billing
+TCK-00442,Outlook cannot export to CSV for the whole team,software
+TCK-00443,"Hello, subscription failed but money was taken",billing
+TCK-00444,Urgent: the finance drive access is denied from the VPN,access
+TCK-00445,"Hi team, Outlook cannot export to CSV since this morning",software
+TCK-00446,"Hello, Teams cannot export to CSV again today",software
+TCK-00447,"Hello, card on file needs a correction in the Austin office",billing
+TCK-00448,Teams cannot export to CSV in the Austin office,network
+TCK-00449,"Hello, the browser cannot export to CSV in the Denver office",software
+TCK-00450,FYI the browser is stuck on loading again today,software
+TCK-00451,The HR portal link expired since this morning,access
+TCK-00452,The analytics tool cannot export to CSV in the Austin office,software
+TCK-00453,Office network is very slow for the whole team,network
+TCK-00454,"Hello, remote desktop has high latency before the client call",network
+TCK-00455,FYI MFA asks for a new password every day in the Denver office,access
+TCK-00456,"Hello, renewal price needs a correction in the CRM app",billing
+TCK-00457,"Hi team, the HR portal does not accept my code in the Austin office",access
+TCK-00458,FYI the database client shows an error after the update for the whole team,software
+TCK-00459,Urgent: SSO login is locked,access
+TCK-00460,"Please help, my account loops back to sign-in after the update",access
+TCK-00461,"Hello, admin rights does not accept my code",access
+TCK-00462,FYI the ERP report needs the latest version in the Austin office,software
+TCK-00463,"Hi team, tax amount was charged twice in the Austin office",billing
+TCK-00464,"Hi team, Wi-Fi shows error 502 in the Denver office",network
+TCK-00465,"Please help, video calls disconnects every few minutes",network
+TCK-00466,Refund shows a fee we did not agree since this morning in the CRM app,billing
+TCK-00467,"Please help, webcam makes a clicking noise for the whole team",hardware
+TCK-00468,"Hello, Outlook licence expired",software
+TCK-00469,"Hi team, Teams will not install again today",software
+TCK-00470,"Please help, internet times out again today",network
+TCK-00471,FYI payment needs a correction,billing
+TCK-00472,Keyboard is broken in the Denver office,hardware
+TCK-00473,Urgent: VPN is not connecting,network
+TCK-00474,Password reset asks for a new password every day on my second day,access
+TCK-00475,"Hello, MFA loops back to sign-in on my second day",access
+TCK-00476,The CRM app needs the latest version again today,software
+TCK-00477,Network share disconnects every few minutes on my second day,network
+TCK-00478,FYI subscription shows a fee we did not agree for the whole team,billing
+TCK-00479,Urgent: monitor is broken in the Austin office,hardware
+TCK-00480,Urgent: internet has high latency in the Austin office,network
+TCK-00481,"Hi team, billing statement shows a fee we did not agree again today",billing
+TCK-00482,"Please help, the finance drive was disabled since this morning",access
+TCK-00483,"Hi team, video calls shows error 502 after the update",network
+TCK-00484,Urgent: charger is broken for the whole team,hardware
+TCK-00485,"Hi team, my email account access is denied on my second day",access
+TCK-00486,FYI Wi-Fi keeps dropping,network
+TCK-00487,Renewal price was charged twice on my second day,billing
+TCK-00488,"Please help, payment was sent although we paid on my second day",billing
+TCK-00489,"Hello, admin rights asks for a new password every day for the whole team",access
+TCK-00490,FYI SSO login loops back to sign-in,access
+TCK-00491,FYI Teams is stuck on loading,software
+TCK-00492,FYI the sales dashboard access is denied in the Austin office,access
+TCK-00493,FYI monitor is broken,hardware
+TCK-00494,"Hi team, Outlook shows an error after the update before the client call",software
+TCK-00495,FYI monitor makes a clicking noise after the update,hardware
+TCK-00496,FYI Teams crashes on start before the client call,software
+TCK-00497,"Hi team, battery cracked",hardware
+TCK-00498,"Hello, overdue reminder is wrong in the Austin office",billing
+TCK-00499,FYI the PDF editor shows an error after the update in the Austin office,software
+TCK-00500,FYI subscription is missing again today,billing
+TCK-00501,Monitor overheats on my second day,hardware
+TCK-00502,"Hello, the sales dashboard loops back to sign-in on my second day",access
+TCK-00503,Urgent: the sales dashboard access is denied after the update,access
+TCK-00504,"Please help, VPN is not connecting for the whole team",network
+TCK-00505,"Hi team, firewall is not connecting after the update",network
+TCK-00506,Urgent: DNS keeps dropping for the whole team,network
+TCK-00507,"Please help, Excel is stuck on loading on my second day",software
+TCK-00508,"Please help, my account loops back to sign-in again today",access
+TCK-00509,"Hi team, MFA was disabled again today",access
+TCK-00510,"Hi team, invoice failed but money was taken before the client call",billing
+TCK-00511,"Hello, printer flickers before the client call",hardware
+TCK-00512,FYI printer makes a clicking noise on my second day,hardware
+TCK-00513,The sales dashboard does not accept my code before the client call,access
+TCK-00514,Urgent: tax amount was sent although we paid in the Denver office,billing
+TCK-00515,"Hi team, the calendar app licence expired since this morning",software
+TCK-00516,"Please help, the calendar app needs the latest version in the Denver office",software
+TCK-00517,FYI billing statement has not arrived in the Austin office,billing
+TCK-00518,"Please help, keyboard is swelling",hardware
+TCK-00519,"Hello, internet shows error 502 on my second day",network
+TCK-00520,"Please help, the CRM app cannot export to CSV in the Denver office",software
+TCK-00521,"Please help, credit note shows a fee we did not agree in the Austin office",billing
+TCK-00522,"Please help, the HR portal needs to be granted in the Denver office from the VPN",access
+TCK-00523,"Hi team, firewall keeps dropping again today",network
+TCK-00524,"Please help, laptop is not detected after the update",hardware
+TCK-00525,"Hi team, the calendar app shows an error after the update after the update",software
+TCK-00526,"Hi team, the CRM app shows an error after the update on my second day",software
+TCK-00527,Urgent: desk phone is swelling since this morning,hardware
+TCK-00528,FYI payment needs a correction since this morning,billing
+TCK-00529,Renewal price was sent although we paid for the whole team,billing
+TCK-00530,"Hi team, monitor cracked again today",hardware
+TCK-00531,Urgent: the PDF editor shows an error after the update on my second day on my laptop,software
+TCK-00532,Urgent: network share is very slow in the Austin office,network
+TCK-00533,"Hello, ServiceNow login needs to be granted in the Denver office",access
+TCK-00534,"Hello, remote desktop is very slow for the whole team",network
+TCK-00535,The calendar app will not install in the Denver office,software
+TCK-00536,"Hi team, the sales dashboard asks for a new password every day again today",access
+TCK-00537,"Please help, proxy is not connecting in the Denver office",network
+TCK-00538,Urgent: remote desktop is not connecting since this morning,network
+TCK-00539,"Please help, the PDF editor needs the latest version",software
+TCK-00540,"Hello, renewal price needs a correction for the whole team",billing
+TCK-00541,"Hello, the PDF editor crashes on start since this morning",software
+TCK-00542,Admin rights is locked after the update,access
+TCK-00543,Urgent: my account was disabled for the whole team,access
+TCK-00544,FYI credit note is wrong since this morning,billing
+TCK-00545,Refund shows a fee we did not agree again today,billing
+TCK-00546,Urgent: DNS is very slow after the update,network
+TCK-00547,"Hi team, admin rights link expired since this morning",access
+TCK-00548,"Hi team, firewall disconnects every few minutes since this morning",network
+TCK-00549,Urgent: Excel crashes on start in the Austin office,software
+TCK-00550,Refund is missing on my second day,billing
+TCK-00551,"Please help, charger stopped working since this morning",hardware
+TCK-00552,"Please help, webcam is swelling before the client call",network
+TCK-00553,"Please help, desk phone cracked since this morning",hardware
+TCK-00554,Docking station flickers in the Denver office after the software update,hardware
+TCK-00555,VPN disconnects every few minutes again today,network
+TCK-00556,"Hello, refund is missing again today",billing
+TCK-00557,FYI webcam is not detected for the whole team,hardware
+TCK-00558,"Hello, the calendar app crashes on start before the client call",software
+TCK-00559,"Hi team, firewall is unreachable on my second day on the new laptop",network
+TCK-00560,"Please help, the ERP report freezes when saving since this morning",software
+TCK-00561,"Hi team, invoice needs a correction on my second day",billing
+TCK-00562,FYI monitor is not detected again today,hardware
+TCK-00563,"Please help, the CRM app crashes on start again today",software
+TCK-00564,The analytics tool will not install again today,software
+TCK-00565,Urgent: the CRM app freezes when saving on my second day,software
+TCK-00566,Payment shows a fee we did not agree before the client call,billing
+TCK-00567,FYI tax amount needs a correction in the Austin office,network
+TCK-00568,My account link expired in the Denver office,access
+TCK-00569,"Please help, webcam overheats in the Austin office",hardware
+TCK-00570,"Hello, payment needs a correction in the Austin office",billing
+TCK-00571,Urgent: keyboard flickers in the Denver office,hardware
+TCK-00572,FYI VPN has high latency after the update,network
+TCK-00573,VPN has high latency before the client call,network
+TCK-00574,FYI the browser licence expired after the update,software
+TCK-00575,"Please help, video calls has high latency in the Denver office",network
+TCK-00576,The CRM app freezes when saving on my second day,software
+TCK-00577,FYI password reset was disabled for the whole team,hardware
+TCK-00578,Urgent: desk phone flickers since this morning,hardware
+TCK-00579,FYI office network keeps dropping again today,network
+TCK-00580,"Hello, tax amount was charged twice for the whole team",billing
+TCK-00581,FYI laptop is broken after the update,hardware
+TCK-00582,"Hello, Teams crashes on start in the Denver office",software
+TCK-00583,Urgent: invoice needs a correction,billing
+TCK-00584,"Hello, monitor overheats in the Austin office",hardware
+TCK-00585,Urgent: firewall has high latency,network
+TCK-00586,"Hi team, the HR portal access is denied after the update from the VPN",access
+TCK-00587,"Hello, headset cracked in the Austin office",hardware
+TCK-00588,FYI billing statement shows a fee we did not agree for the whole team,billing
+TCK-00589,"Hi team, proxy is not connecting since this morning",network
+TCK-00590,"Hello, Outlook shows an error after the update again today",software
+TCK-00591,Webcam is swelling again today,hardware
+TCK-00592,"Hi team, DNS is very slow for the whole team",network
+TCK-00593,FYI webcam stopped working in the Austin office,hardware
+TCK-00594,"Please help, the calendar app shows an error after the update since this morning",software
+TCK-00595,"Hi team, my email account is locked",access
+TCK-00596,Tax amount was sent although we paid again today,network
+TCK-00597,FYI refund needs a correction for the whole team,billing
+TCK-00598,"Hello, Outlook needs the latest version before the client call",software
+TCK-00599,"Please help, headset overheats after the update",hardware
+TCK-00600,Wi-Fi is unreachable again today,network
+TCK-00601,Urgent: the PDF editor needs the latest version in the Austin office,software
+TCK-00602,"Please help, my account loops back to sign-in on my second day",access
+TCK-00603,"Hello, docking station stopped working on my second day",network
+TCK-00604,Urgent: SSO login link expired in the Denver office,access
+TCK-00605,"Hello, refund failed but money was taken again today",billing
+TCK-00606,Urgent: MFA loops back to sign-in from the VPN,access
+TCK-00607,"Hi team, proxy keeps dropping on my second day",network
+TCK-00608,"Hello, MFA needs to be granted in the Austin office",access
+TCK-00609,"Hi team, charger overheats on my second day",hardware
+TCK-00610,"Hello, the database client needs the latest version in the Denver office",software
+TCK-00611,Credit note failed but money was taken again today,billing
+TCK-00612,"Please help, office network disconnects every few minutes",network
+TCK-00613,"Hi team, card on file failed but money was taken since this morning",billing
+TCK-00614,"Hi team, my account link expired again today",access
+TCK-00615,The browser needs the latest version,software
+TCK-00616,"Hello, the ERP report freezes when saving in the Austin office",software
+TCK-00617,FYI Excel freezes when saving again today,software
+TCK-00618,Urgent: credit note needs a correction in the Denver office,billing
+TCK-00619,Urgent: tax amount is wrong in the Austin office,billing
+TCK-00620,Urgent: printer is swelling before the client call,hardware
+TCK-00621,"Hello, the database client freezes when saving before the client call",software
+TCK-00622,"Hi team, video calls is unreachable since this morning",network
+TCK-00623,"Hello, invoice has not arrived on my second day",billing
+TCK-00624,"Hello, internet is very slow since this morning",network
+TCK-00625,"Please help, Wi-Fi is very slow before the client call",network
+TCK-00626,The calendar app crashes on start in the Denver office,software
+TCK-00627,Urgent: the HR portal does not accept my code for the whole team from the VPN,access
+TCK-00628,"Please help, renewal price failed but money was taken in the Denver office",billing
+TCK-00629,FYI video calls is not connecting,network
+TCK-00630,FYI the HR portal link expired before the client call,access
+TCK-00631,Urgent: docking station stopped working in the Denver office,hardware
+TCK-00632,Urgent: the calendar app crashes on start,software
+TCK-00633,"Hi team, firewall times out since this morning",network
+TCK-00634,"Hi team, the sales dashboard access is denied after the update",hardware
+TCK-00635,"Hello, the calendar app licence expired in the Denver office",software
+TCK-00636,"Hi team, overdue reminder shows a fee we did not agree on my second day",billing
+TCK-00637,Urgent: my account link expired since this morning,access
+TCK-00638,FYI the ERP report crashes on start for the whole team,software
+TCK-00639,"Hello, the finance drive does not accept my code again today",access
+TCK-00640,"Hello, laptop is not detected again today",hardware
+TCK-00641,FYI the CRM app licence expired in the Austin office,network
+TCK-00642,"Hello, my email account loops back to sign-in again today",access
+TCK-00643,Urgent: the browser licence expired since this morning,software
+TCK-00644,Urgent: the ERP report licence expired in the Austin office,software
+TCK-00645,"Hi team, Outlook is stuck on loading before the client call",software
+TCK-00646,"Please help, Outlook needs the latest version since this morning",software
+TCK-00647,FYI Teams needs the latest version again today,software
+TCK-00648,The PDF editor cannot export to CSV before the client call,software
+TCK-00649,"Hello, payment is missing after the update",access
+TCK-00650,"Hello, SSO login loops back to sign-in before the client call",access
+TCK-00651,"Please help, invoice failed but money was taken since this morning",billing
+TCK-00652,"Please help, admin rights needs to be granted in the Austin office",access
+TCK-00653,"Hello, the browser crashes on start on my second day",software
+TCK-00654,"Hello, the ERP report is stuck on loading before the client call",software
+TCK-00655,Urgent: the sales dashboard needs to be granted again today,access
+TCK-00656,Urgent: credit note is missing in the Austin office,billing
+TCK-00657,Urgent: password reset needs to be granted in the Austin office,access
+TCK-00658,"Please help, subscription shows a fee we did not agree again today",billing
+TCK-00659,"Hello, my email account was disabled in the Denver office",access
+TCK-00660,Proxy is very slow before the client call,network
+TCK-00661,"Please help, laptop flickers since this morning",access
+TCK-00662,"Please help, laptop is broken after the update",hardware
+TCK-00663,Teams shows an error after the update in the Denver office,software
+TCK-00664,"Please help, video calls has high latency in the Denver office",network
+TCK-00665,"Hello, subscription failed but money was taken",billing
+TCK-00666,FYI admin rights was disabled since this morning,access
+TCK-00667,Urgent: the ERP report crashes on start in the Denver office,software
+TCK-00668,Outlook cannot export to CSV since this morning,software
+TCK-00669,"Hi team, office network keeps dropping in the Austin office",network
+TCK-00670,FYI keyboard cracked before the client call,hardware
+TCK-00671,"Hello, Teams needs the latest version in the Denver office on my laptop",software
+TCK-00672,"Hi team, MFA link expired before the client call",billing
+TCK-00673,Tax amount shows a fee we did not agree again today,billing
+TCK-00674,Urgent: billing statement is missing since this morning,billing
+TCK-00675,Credit note needs a correction again today,billing
+TCK-00676,"Please help, overdue reminder shows a fee we did not agree",billing
+TCK-00677,"Hello, renewal price is missing after the update",billing
+TCK-00678,Urgent: overdue reminder shows a fee we did not agree on my second day,billing
+TCK-00679,"Please help, keyboard overheats in the Denver office",hardware
+TCK-00680,Urgent: my email account access is denied,access
+TCK-00681,My account asks for a new password every day again today,access
+TCK-00682,"Hello, the sales dashboard is locked for the whole team",access
+TCK-00683,"Hello, network share shows error 502 again today",network
+TCK-00684,"Please help, the calendar app will not install again today",software
+TCK-00685,"Hello, MFA link expired since this morning",access
+TCK-00686,"Hello, Outlook needs the latest version after the update",software
+TCK-00687,Urgent: laptop flickers again today,hardware
+TCK-00688,"Hello, overdue reminder was charged twice on my second day",billing
+TCK-00689,Urgent: headset stopped working on my second day,hardware
+TCK-00690,Billing statement shows a fee we did not agree in the Austin office,billing
+TCK-00691,FYI MFA does not accept my code in the Austin office,access
+TCK-00692,Urgent: MFA access is denied before the client call,access
+TCK-00693,"Please help, my email account does not accept my code in the Denver office",access
+TCK-00694,Urgent: keyboard cracked,hardware
+TCK-00695,"Please help, the analytics tool will not install since this morning",software
+TCK-00696,FYI my email account access is denied before the client call,access
+TCK-00697,Urgent: charger is broken again today,hardware
+TCK-00698,Urgent: Outlook cannot export to CSV again today,software
+TCK-00699,"Hi team, the calendar app needs the latest version in the Austin office",software
+TCK-00700,"Hi team, the browser needs the latest version after the update",software
+TCK-00701,"Please help, printer stopped working on my second day",hardware
+TCK-00702,Urgent: the finance drive was disabled on my second day,access
+TCK-00703,"Please help, SSO login loops back to sign-in since this morning",access
+TCK-00704,"Hi team, keyboard is not detected since this morning",hardware
+TCK-00705,"Hi team, tax amount is missing again today",billing
+TCK-00706,Battery makes a clicking noise again today,hardware
+TCK-00707,"Hi team, invoice has not arrived after the update",billing
+TCK-00708,"Hi team, overdue reminder was sent although we paid in the Austin office",billing
+TCK-00709,"Hi team, headset makes a clicking noise",hardware
+TCK-00710,FYI proxy is unreachable since this morning,network
+TCK-00711,"Hi team, subscription failed but money was taken on my second day",billing
+TCK-00712,FYI office network is not connecting since this morning,network
+TCK-00713,"Hi team, Outlook will not install in the Austin office",software
+TCK-00714,Urgent: the ERP report is stuck on loading,access
+TCK-00715,FYI video calls is not connecting since this morning,network
+TCK-00716,FYI battery flickers in the Austin office,hardware
+TCK-00717,FYI the sales dashboard asks for a new password every day before the client call from the VPN,access
+TCK-00718,Urgent: video calls is unreachable in the Austin office,network
+TCK-00719,"Please help, headset is not detected",hardware
+TCK-00720,"Hello, subscription was charged twice since this morning",billing
+TCK-00721,"Please help, refund needs a correction in the Denver office",billing
+TCK-00722,FYI my email account is locked in the Denver office,access
+TCK-00723,FYI overdue reminder needs a correction before the client call,billing
+TCK-00724,"Please help, card on file is missing",billing
+TCK-00725,"Hello, Outlook shows an error after the update again today",software
+TCK-00726,"Hello, the browser cannot export to CSV",software
+TCK-00727,"Hello, the sales dashboard is locked on my second day",access
+TCK-00728,"Please help, internet is not connecting in the Denver office",network
+TCK-00729,SSO login needs to be granted,access
+TCK-00730,Tax amount is wrong before the client call,billing
+TCK-00731,FYI monitor is swelling since this morning,hardware
+TCK-00732,"Hi team, internet shows error 502",network
+TCK-00733,FYI proxy is very slow,network
+TCK-00734,"Please help, the finance drive does not accept my code in the Denver office",access
+TCK-00735,FYI admin rights is locked for the whole team,access
+TCK-00736,Subscription is wrong again today,billing
+TCK-00737,"Hello, firewall is very slow again today",network
+TCK-00738,"Hi team, card on file was sent although we paid after the update",billing
+TCK-00739,Urgent: charger cracked,hardware
+TCK-00740,"Hi team, the database client licence expired again today",software
+TCK-00741,Urgent: docking station overheats,hardware
+TCK-00742,"Please help, MFA access is denied",access
+TCK-00743,"Please help, my account needs to be granted on my second day",network
+TCK-00744,"Hello, renewal price was sent although we paid since this morning",billing
+TCK-00745,Urgent: the HR portal asks for a new password every day after the update,access
+TCK-00746,Urgent: printer is not detected after the update,hardware
+TCK-00747,FYI the database client needs the latest version before the client call,software
+TCK-00748,Headset makes a clicking noise in the Austin office,hardware
+TCK-00749,"Hello, MFA was disabled before the client call",access
+TCK-00750,"Please help, network share is very slow after the update",billing
+TCK-00751,"Please help, renewal price failed but money was taken since this morning",billing
+TCK-00752,Laptop makes a clicking noise since this morning,hardware
+TCK-00753,Payment needs a correction in the Austin office,billing
+TCK-00754,"Hello, the sales dashboard loops back to sign-in for the whole team",access
+TCK-00755,"Please help, subscription was charged twice since this morning",billing
+TCK-00756,"Hello, credit note failed but money was taken in the Denver office",billing
+TCK-00757,My email account needs to be granted again today,access
+TCK-00758,"Hello, billing statement was charged twice again today",billing
+TCK-00759,Office network disconnects every few minutes after the update,network
+TCK-00760,"Please help, the calendar app licence expired in the Austin office",software
+TCK-00761,"Hi team, overdue reminder was sent although we paid for the whole team",billing
+TCK-00762,"Hi team, Wi-Fi has high latency on my second day",network
+TCK-00763,"Please help, the HR portal loops back to sign-in for the whole team",access
+TCK-00764,The HR portal link expired in the Denver office,hardware
+TCK-00765,FYI printer is swelling before the client call,hardware
+TCK-00766,"Hi team, Teams needs the latest version again today",software
+TCK-00767,FYI the browser shows an error after the update for the whole team,software
+TCK-00768,"Please help, the calendar app crashes on start on my second day",software
+TCK-00769,Network share is unreachable,network
+TCK-00770,"Please help, the sales dashboard link expired again today",access
+TCK-00771,FYI proxy is not connecting for the whole team,network
+TCK-00772,Urgent: card on file has not arrived,billing
+TCK-00773,FYI firewall is very slow after the update,network
+TCK-00774,"Hello, overdue reminder was sent although we paid after the update",billing
+TCK-00775,"Hi team, my account access is denied after the update",hardware
+TCK-00776,"Please help, the HR portal was disabled again today",access
+TCK-00777,"Hello, billing statement has not arrived again today",billing
+TCK-00778,FYI the database client cannot export to CSV on my second day,software
+TCK-00779,Refund failed but money was taken in the Denver office,billing
+TCK-00780,"Hi team, the HR portal asks for a new password every day in the Denver office",access
+TCK-00781,Urgent: Wi-Fi keeps dropping for the whole team,network
+TCK-00782,Urgent: webcam is swelling for the whole team,hardware
+TCK-00783,"Hello, DNS shows error 502 in the Austin office",network
+TCK-00784,Urgent: docking station makes a clicking noise for the whole team,hardware
+TCK-00785,"Hello, credit note has not arrived",billing
+TCK-00786,FYI the CRM app crashes on start before the client call,software
+TCK-00787,"Hello, keyboard cracked",hardware
+TCK-00788,"Please help, my email account link expired",access
+TCK-00789,Excel licence expired after the update,software
+TCK-00790,"Hi team, VPN disconnects every few minutes on my second day",network
+TCK-00791,FYI the CRM app crashes on start since this morning,software
+TCK-00792,"Hi team, my email account needs to be granted for the whole team",access
+TCK-00793,"Hello, credit note has not arrived in the Denver office in the CRM app",billing
+TCK-00794,Video calls is not connecting in the Austin office,network
+TCK-00795,"Hi team, Wi-Fi has high latency since this morning",network
+TCK-00796,FYI charger cracked on my second day,hardware
+TCK-00797,Password reset needs to be granted in the Denver office from the VPN,access
+TCK-00798,"Please help, tax amount failed but money was taken in the Denver office",billing
+TCK-00799,Tax amount shows a fee we did not agree again today,billing
+TCK-00800,"Hi team, proxy keeps dropping after the update",network
+TCK-00801,"Hi team, the finance drive loops back to sign-in",access
+TCK-00802,"Hi team, desk phone is not detected since this morning after the software update",billing
+TCK-00803,ServiceNow login needs to be granted after the update,access
+TCK-00804,Urgent: Teams needs the latest version,software
+TCK-00805,Urgent: DNS is unreachable in the Denver office,network
+TCK-00806,Admin rights needs to be granted in the Denver office,access
+TCK-00807,"Hi team, remote desktop shows error 502 before the client call",network
+TCK-00808,"Hi team, the CRM app crashes on start in the Austin office",hardware
+TCK-00809,"Please help, webcam cracked since this morning",hardware
+TCK-00810,"Hi team, video calls times out after the update",network
+TCK-00811,"Please help, invoice is missing for the whole team",billing
+TCK-00812,"Please help, monitor is not detected for the whole team",hardware
+TCK-00813,Urgent: battery cracked before the client call,hardware
+TCK-00814,"Hello, Outlook is stuck on loading in the Denver office",software
+TCK-00815,FYI charger cracked on my second day,hardware
+TCK-00816,"Hello, printer overheats for the whole team",hardware
+TCK-00817,Urgent: Wi-Fi shows error 502 after the update,network
+TCK-00818,FYI Wi-Fi has high latency on my second day,network
+TCK-00819,"Hi team, remote desktop times out on my second day",network
+TCK-00820,Urgent: the calendar app licence expired on my second day,software
+TCK-00821,Invoice was sent although we paid for the whole team,billing
+TCK-00822,Urgent: VPN times out after the update,network
+TCK-00823,Payment was sent although we paid since this morning,billing
+TCK-00824,"Please help, payment failed but money was taken in the Austin office",billing
+TCK-00825,Urgent: the sales dashboard needs to be granted since this morning,access
+TCK-00826,FYI DNS keeps dropping after the update,network
+TCK-00827,"Hi team, the database client shows an error after the update after the update",software
+TCK-00828,"Hello, invoice is missing in the Austin office",billing
+TCK-00829,MFA does not accept my code again today,access
+TCK-00830,Desk phone is not detected on my second day,hardware
+TCK-00831,Monitor makes a clicking noise in the Denver office,hardware
+TCK-00832,Docking station is broken in the Denver office,hardware
+TCK-00833,Urgent: the sales dashboard loops back to sign-in for the whole team,access
+TCK-00834,Desk phone is broken after the update after the software update,hardware
+TCK-00835,"Please help, webcam overheats before the client call",hardware
+TCK-00836,FYI docking station stopped working after the update,hardware
+TCK-00837,FYI the browser licence expired on my second day,software
+TCK-00838,Office network keeps dropping again today,network
+TCK-00839,"Hello, refund failed but money was taken since this morning in the CRM app",access
+TCK-00840,My email account link expired in the Denver office from the VPN,access
+TCK-00841,Renewal price needs a correction before the client call,billing
+TCK-00842,"Hello, Excel needs the latest version again today",billing
+TCK-00843,"Please help, charger cracked in the Denver office",hardware
+TCK-00844,"Please help, remote desktop is very slow since this morning",billing
+TCK-00845,FYI printer stopped working for the whole team,hardware
+TCK-00846,"Hello, DNS has high latency on my second day",network
+TCK-00847,Urgent: the browser shows an error after the update for the whole team,software
+TCK-00848,Urgent: password reset loops back to sign-in for the whole team,access
+TCK-00849,"Please help, desk phone flickers in the Denver office",hardware
+TCK-00850,FYI Wi-Fi has high latency before the client call,network
+TCK-00851,Card on file failed but money was taken after the update,billing
+TCK-00852,FYI VPN shows error 502,network
+TCK-00853,"Please help, refund was sent although we paid after the update in the CRM app",billing
+TCK-00854,My account loops back to sign-in after the update from the VPN,access
+TCK-00855,"Hi team, overdue reminder has not arrived in the Denver office",billing
+TCK-00856,Card on file has not arrived again today,billing
+TCK-00857,FYI webcam cracked after the update,hardware
+TCK-00858,"Please help, video calls times out for the whole team on the new laptop",network
+TCK-00859,"Please help, overdue reminder was sent although we paid after the update",billing
+TCK-00860,"Hello, the database client freezes when saving in the Denver office",software
+TCK-00861,Urgent: admin rights is locked again today,access
+TCK-00862,"Hi team, SSO login access is denied again today",access
+TCK-00863,"Please help, invoice was sent although we paid on my second day",billing
+TCK-00864,FYI admin rights loops back to sign-in before the client call,access
+TCK-00865,"Hello, renewal price shows a fee we did not agree in the CRM app",billing
+TCK-00866,"Please help, desk phone flickers before the client call",hardware
+TCK-00867,The PDF editor freezes when saving again today,software
+TCK-00868,Excel cannot export to CSV before the client call,software
+TCK-00869,"Please help, DNS is unreachable after the update",network
+TCK-00870,The browser will not install after the update,software
+TCK-00871,Printer makes a clicking noise on my second day,hardware
+TCK-00872,"Hi team, the analytics tool cannot export to CSV since this morning",software
+TCK-00873,"Hello, Teams is stuck on loading on my second day",software
+TCK-00874,"Hello, the sales dashboard needs to be granted in the Austin office",access
+TCK-00875,Urgent: the database client needs the latest version in the Austin office,software
+TCK-00876,"Please help, Wi-Fi shows error 502 since this morning",network
+TCK-00877,"Please help, keyboard is swelling after the update",hardware
+TCK-00878,"Please help, ServiceNow login was disabled since this morning",access
+TCK-00879,FYI Wi-Fi times out for the whole team,network
+TCK-00880,"Hello, keyboard overheats before the client call",hardware
+TCK-00881,FYI the HR portal asks for a new password every day on my second day,access
+TCK-00882,Subscription shows a fee we did not agree again today,billing
+TCK-00883,"Hello, network share shows error 502 again today",network
+TCK-00884,Urgent: SSO login needs to be granted before the client call,access
+TCK-00885,"Hello, the sales dashboard access is denied",access
+TCK-00886,Firewall is very slow before the client call,network
+TCK-00887,"Please help, invoice failed but money was taken on my second day",hardware
+TCK-00888,"Hi team, admin rights was disabled in the Austin office from the VPN",access
+TCK-00889,"Hello, internet disconnects every few minutes since this morning",network
+TCK-00890,"Hi team, remote desktop is very slow since this morning",network
+TCK-00891,FYI payment failed but money was taken in the Austin office,billing
+TCK-00892,"Hi team, MFA was disabled for the whole team",access
+TCK-00893,Refund was sent although we paid in the Austin office,billing
+TCK-00894,Subscription is missing before the client call,billing
+TCK-00895,"Hi team, remote desktop shows error 502 on my second day",network
+TCK-00896,Proxy is unreachable in the Denver office,network
+TCK-00897,"Hello, charger is swelling on my second day",hardware
+TCK-00898,"Hi team, the finance drive needs to be granted again today",access
+TCK-00899,"Hello, subscription has not arrived in the Austin office",billing
+TCK-00900,"Please help, firewall keeps dropping again today",network
+TCK-00901,The finance drive needs to be granted since this morning,access
+TCK-00902,"Hi team, proxy disconnects every few minutes since this morning",network
+TCK-00903,"Hello, the ERP report cannot export to CSV again today",software
+TCK-00904,The sales dashboard access is denied after the update,access
+TCK-00905,SSO login is locked for the whole team from the VPN,access
+TCK-00906,"Hello, my email account access is denied on my second day",access
+TCK-00907,Urgent: overdue reminder was sent although we paid before the client call,billing
+TCK-00908,Internet has high latency on my second day,network
+TCK-00909,"Please help, credit note shows a fee we did not agree before the client call",billing
+TCK-00910,"Please help, Excel is stuck on loading again today on my laptop",software
+TCK-00911,Urgent: monitor is swelling,hardware
+TCK-00912,Urgent: the ERP report is stuck on loading before the client call,software
+TCK-00913,"Hello, DNS is unreachable",network
+TCK-00914,FYI password reset access is denied after the update,access
+TCK-00915,FYI the database client is stuck on loading in the Denver office,software
+TCK-00916,The CRM app licence expired again today,software
+TCK-00917,"Please help, the analytics tool shows an error after the update before the client call",software
+TCK-00918,Urgent: the analytics tool shows an error after the update,access
+TCK-00919,Proxy is not connecting on my second day,network
+TCK-00920,FYI the HR portal link expired on my second day from the VPN,access
+TCK-00921,Admin rights asks for a new password every day on my second day,access
+TCK-00922,Excel shows an error after the update before the client call,software
+TCK-00923,FYI my email account does not accept my code in the Denver office,access
+TCK-00924,"Hi team, billing statement is missing after the update",billing
+TCK-00925,"Please help, charger flickers before the client call after the software update",hardware
+TCK-00926,"Hello, MFA needs to be granted",access
+TCK-00927,"Please help, admin rights loops back to sign-in before the client call",access
+TCK-00928,FYI SSO login was disabled on my second day,access
+TCK-00929,"Please help, the analytics tool cannot export to CSV on my second day",software
+TCK-00930,Teams needs the latest version on my second day,software
+TCK-00931,FYI remote desktop is very slow,network
+TCK-00932,FYI the PDF editor is stuck on loading,software
+TCK-00933,"Please help, the CRM app cannot export to CSV on my second day",software
+TCK-00934,"Hi team, battery is swelling on my second day",hardware
+TCK-00935,"Please help, webcam makes a clicking noise in the Denver office",hardware
+TCK-00936,"Please help, refund shows a fee we did not agree on my second day",billing
+TCK-00937,FYI ServiceNow login was disabled before the client call,access
+TCK-00938,Charger makes a clicking noise,hardware
+TCK-00939,FYI the sales dashboard does not accept my code,access
+TCK-00940,FYI desk phone is swelling for the whole team,hardware
+TCK-00941,"Please help, Wi-Fi is not connecting for the whole team",network
+TCK-00942,FYI office network has high latency in the Denver office,network
+TCK-00943,"Hello, the browser licence expired in the Austin office",software
+TCK-00944,Battery stopped working for the whole team,hardware
+TCK-00945,Urgent: ServiceNow login needs to be granted,access
+TCK-00946,"Hi team, MFA was disabled after the update",access
+TCK-00947,"Hi team, monitor is swelling again today",hardware
+TCK-00948,DNS shows error 502 in the Austin office,network
+TCK-00949,FYI admin rights needs to be granted in the Denver office,access
+TCK-00950,Urgent: my email account loops back to sign-in in the Austin office,access
+TCK-00951,Urgent: ServiceNow login access is denied in the Denver office,access
+TCK-00952,"Hello, webcam makes a clicking noise before the client call",hardware
+TCK-00953,"Hello, the analytics tool will not install after the update",software
+TCK-00954,"Hi team, the database client is stuck on loading in the Denver office",software
+TCK-00955,Firewall is very slow after the update,network
+TCK-00956,Urgent: VPN has high latency after the update,network
+TCK-00957,FYI SSO login is locked before the client call,access
+TCK-00958,Headset cracked for the whole team,hardware
+TCK-00959,"Hello, my email account loops back to sign-in",access
+TCK-00960,"Please help, webcam overheats",network
+TCK-00961,"Hi team, renewal price is missing on my second day",billing
+TCK-00962,Urgent: the PDF editor licence expired before the client call,software
+TCK-00963,"Hi team, Wi-Fi is not connecting since this morning",network
+TCK-00964,Urgent: password reset asks for a new password every day in the Austin office,access
+TCK-00965,FYI the HR portal is locked again today,access
+TCK-00966,"Hello, subscription shows a fee we did not agree again today",billing
+TCK-00967,"Hi team, the analytics tool licence expired for the whole team",software
+TCK-00968,FYI renewal price was charged twice in the Austin office,billing
+TCK-00969,"Hello, MFA access is denied after the update",access
+TCK-00970,"Hi team, renewal price failed but money was taken after the update",billing
+TCK-00971,Payment is missing on my second day,billing
+TCK-00972,"Please help, printer cracked before the client call",hardware
+TCK-00973,"Hello, refund was sent although we paid for the whole team in the CRM app",hardware
+TCK-00974,Urgent: desk phone makes a clicking noise on my second day,hardware
+TCK-00975,Urgent: SSO login was disabled in the Austin office,access
+TCK-00976,"Please help, proxy is very slow on my second day",billing
+TCK-00977,"Hi team, network share keeps dropping",network
+TCK-00978,Network share is not connecting since this morning on the new laptop,network
+TCK-00979,Invoice was charged twice on my second day,billing
+TCK-00980,Printer overheats,hardware
+TCK-00981,The sales dashboard link expired on my second day,access
+TCK-00982,"Hello, the PDF editor shows an error after the update since this morning",software
+TCK-00983,Urgent: the browser freezes when saving again today,software
+TCK-00984,FYI Outlook is stuck on loading in the Austin office,software
+TCK-00985,"Please help, DNS is unreachable",network
+TCK-00986,"Hello, DNS is not connecting",network
+TCK-00987,"Please help, keyboard makes a clicking noise on my second day",hardware
+TCK-00988,Card on file is wrong on my second day,billing
+TCK-00989,FYI Outlook shows an error after the update before the client call,software
+TCK-00990,Urgent: office network shows error 502 since this morning,network
+TCK-00991,The finance drive link expired before the client call,access
+TCK-00992,"Hello, docking station is broken for the whole team",hardware
+TCK-00993,"Hi team, firewall times out since this morning",network
+TCK-00994,"Hi team, Outlook needs the latest version before the client call",software
+TCK-00995,"Hi team, video calls disconnects every few minutes after the update",network
+TCK-00996,"Hi team, docking station makes a clicking noise in the Austin office",hardware
+TCK-00997,"Please help, tax amount needs a correction in the Denver office",billing
+TCK-00998,Urgent: the ERP report cannot export to CSV since this morning,software
+TCK-00999,Firewall keeps dropping for the whole team,network
+TCK-01000,"Hello, payment failed but money was taken in the Denver office",billing

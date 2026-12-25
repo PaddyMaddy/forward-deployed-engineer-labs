@@ -1,0 +1,1 @@
+Candidate 06 (sample). MLOps engineer: trains and deploys PyTorch models, Kubernetes, GCP, Terraform, CI/CD, monitoring, Python, Linux. Some LLM fine-tuning experience.

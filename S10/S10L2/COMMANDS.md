@@ -49,3 +49,10 @@ python sqs_demo.py --aws   # real AWS account, creates two queues
 ```bash
 pytest -q
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `curl -s http://127.0.0.1:8000/admin/stats (and /admin/dlq, POST replay)`: `curl.exe -s ...`. Use curl.exe in PowerShell.
+- Instead of `export WEBHOOK_SECRET=<value>`: `$env:WEBHOOK_SECRET="<value>"`.

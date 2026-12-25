@@ -1,0 +1,121 @@
+review_id,stars,text
+REV-0001,3,Managers love the queue dashboard. The mobile app crashes when I attach a photo.
+REV-0002,3,Per-agent pricing is too expensive for us.
+REV-0003,2,The mobile app crashes when I attach a photo. The new search with filters is excellent.
+REV-0004,4,The mobile app is clean and quick.
+REV-0005,4,"Too many notifications, I cannot mute them per queue. The mobile app is clean and quick."
+REV-0006,4,Ticket search finds the right ticket in seconds. The mobile app crashes when I attach a photo. Fair price for a small team.
+REV-0007,1,The Jira sync creates duplicate tickets.
+REV-0008,1,The dashboard takes a minute to load. The mobile app is clean and quick. Search is slow and misses older tickets.
+REV-0009,1,Dashboard charts do not export to Excel.
+REV-0010,4,Support replied within an hour and fixed it.
+REV-0011,4,Fair price for a small team.
+REV-0012,4,Very helpful onboarding call.
+REV-0013,1,The Android app logs me out every day. The Jira sync creates duplicate tickets. Per-agent pricing is too expensive for us.
+REV-0014,2,Support takes days to answer. The Android app logs me out every day.
+REV-0015,4,Good value compared with bigger tools. The mobile app crashes when I attach a photo.
+REV-0016,1,No integration with our CRM yet. Dashboard charts do not export to Excel.
+REV-0017,4,Slack integration works well.
+REV-0018,3,The dashboard takes a minute to load.
+REV-0019,1,Support closed my request without a fix. The Android app logs me out every day.
+REV-0020,1,The Jira sync creates duplicate tickets. Per-agent pricing is too expensive for us.
+REV-0021,2,Dashboard charts do not export to Excel. Support replied within an hour and fixed it. The price went up 30 percent this year.
+REV-0022,4,The mobile app is clean and quick.
+REV-0023,1,"Too many notifications, I cannot mute them per queue. Dashboard charts do not export to Excel."
+REV-0024,2,No integration with our CRM yet.
+REV-0025,3,Slack integration works well.
+REV-0026,2,Good value compared with bigger tools. Search is slow and misses older tickets.
+REV-0027,2,The Android app logs me out every day. Notifications arrive instantly.
+REV-0028,1,The price went up 30 percent this year.
+REV-0029,2,Search is slow and misses older tickets. Per-agent pricing is too expensive for us.
+REV-0030,2,The price went up 30 percent this year.
+REV-0031,3,"Too many notifications, I cannot mute them per queue."
+REV-0032,1,Support takes days to answer. Search is slow and misses older tickets. The mobile app crashes when I attach a photo.
+REV-0033,3,Slack integration works well.
+REV-0034,1,Push notifications arrive hours late.
+REV-0035,2,Ticket search finds the right ticket in seconds. The price went up 30 percent this year.
+REV-0036,2,Ticket search finds the right ticket in seconds. The Android app logs me out every day. Support takes days to answer.
+REV-0037,4,Very helpful onboarding call. The ServiceNow integration saved us hours.
+REV-0038,3,Push notifications arrive hours late.
+REV-0039,1,"The Android app logs me out every day. Too many notifications, I cannot mute them per queue."
+REV-0040,2,Search is slow and misses older tickets. The mobile app is clean and quick.
+REV-0041,4,Slack integration works well.
+REV-0042,4,Ticket search finds the right ticket in seconds. Good value compared with bigger tools.
+REV-0043,2,The price went up 30 percent this year. Updating tickets from my phone is easy. The dashboard takes a minute to load.
+REV-0044,5,Good value compared with bigger tools. Managers love the queue dashboard.
+REV-0045,3,The SLA dashboard is very clear. Push notifications arrive hours late.
+REV-0046,2,The SLA dashboard is very clear. Searching by customer name returns nothing.
+REV-0047,1,The mobile app crashes when I attach a photo. The dashboard takes a minute to load.
+REV-0048,4,The SLA dashboard is very clear.
+REV-0049,3,"Too many notifications, I cannot mute them per queue."
+REV-0050,5,The SLA dashboard is very clear. Support replied within an hour and fixed it.
+REV-0051,4,I like the daily digest email. Support replied within an hour and fixed it.
+REV-0052,2,The Jira sync creates duplicate tickets. Ticket search finds the right ticket in seconds.
+REV-0053,3,The price went up 30 percent this year. The ServiceNow integration saved us hours.
+REV-0054,2,The price went up 30 percent this year. The mobile app crashes when I attach a photo.
+REV-0055,5,The Jira sync creates duplicate tickets. The new search with filters is excellent. The mobile app is clean and quick.
+REV-0056,3,No integration with our CRM yet.
+REV-0057,5,Good value compared with bigger tools. Very helpful onboarding call.
+REV-0058,3,Managers love the queue dashboard. The Jira sync creates duplicate tickets.
+REV-0059,4,Updating tickets from my phone is easy.
+REV-0060,2,The Android app logs me out every day.
+REV-0061,1,The mobile app crashes when I attach a photo. The Jira sync creates duplicate tickets.
+REV-0062,2,The Android app logs me out every day.
+REV-0063,2,Dashboard charts do not export to Excel. Fair price for a small team.
+REV-0064,4,Managers love the queue dashboard.
+REV-0065,3,The price went up 30 percent this year. Managers love the queue dashboard.
+REV-0066,3,The mobile app crashes when I attach a photo. Push notifications arrive hours late. The ServiceNow integration saved us hours.
+REV-0067,4,I like the daily digest email.
+REV-0068,5,Good value compared with bigger tools.
+REV-0069,3,"The new search with filters is excellent. Too many notifications, I cannot mute them per queue."
+REV-0070,4,Fair price for a small team. The dashboard takes a minute to load.
+REV-0071,5,Fair price for a small team. Slack integration works well.
+REV-0072,5,Slack integration works well. Updating tickets from my phone is easy. I like the daily digest email.
+REV-0073,3,Very helpful onboarding call. Searching by customer name returns nothing. The price went up 30 percent this year.
+REV-0074,3,Dashboard charts do not export to Excel. The ServiceNow integration saved us hours.
+REV-0075,3,The Android app logs me out every day. Very helpful onboarding call.
+REV-0076,3,Updating tickets from my phone is easy. The Jira sync creates duplicate tickets.
+REV-0077,3,The Jira sync creates duplicate tickets.
+REV-0078,3,"The new search with filters is excellent. Too many notifications, I cannot mute them per queue."
+REV-0079,1,Dashboard charts do not export to Excel.
+REV-0080,1,"The Jira sync creates duplicate tickets. Support takes days to answer. Too many notifications, I cannot mute them per queue."
+REV-0081,5,The mobile app is clean and quick.
+REV-0082,1,"Too many notifications, I cannot mute them per queue. The price went up 30 percent this year."
+REV-0083,3,The Jira sync creates duplicate tickets. Good value compared with bigger tools.
+REV-0084,2,Push notifications arrive hours late. Dashboard charts do not export to Excel. Support replied within an hour and fixed it.
+REV-0085,2,Searching by customer name returns nothing.
+REV-0086,5,Fair price for a small team. Managers love the queue dashboard.
+REV-0087,1,"Too many notifications, I cannot mute them per queue. The mobile app crashes when I attach a photo."
+REV-0088,3,The dashboard takes a minute to load. Very helpful onboarding call.
+REV-0089,1,Per-agent pricing is too expensive for us. The dashboard takes a minute to load.
+REV-0090,1,"Too many notifications, I cannot mute them per queue. The Android app logs me out every day."
+REV-0091,2,The mobile app crashes when I attach a photo.
+REV-0092,4,The mobile app is clean and quick. Fair price for a small team.
+REV-0093,5,Fair price for a small team. Ticket search finds the right ticket in seconds.
+REV-0094,4,The SLA dashboard is very clear. Notifications arrive instantly.
+REV-0095,4,The new search with filters is excellent.
+REV-0096,5,Managers love the queue dashboard. The new search with filters is excellent.
+REV-0097,4,Ticket search finds the right ticket in seconds.
+REV-0098,4,The ServiceNow integration saved us hours.
+REV-0099,3,Managers love the queue dashboard.
+REV-0100,5,Updating tickets from my phone is easy. The new search with filters is excellent.
+REV-0101,2,"The mobile app crashes when I attach a photo. Too many notifications, I cannot mute them per queue."
+REV-0102,5,I like the daily digest email.
+REV-0103,1,Per-agent pricing is too expensive for us.
+REV-0104,3,Managers love the queue dashboard. The Android app logs me out every day.
+REV-0105,4,Good value compared with bigger tools. Support replied within an hour and fixed it.
+REV-0106,5,Support replied within an hour and fixed it.
+REV-0107,1,Per-agent pricing is too expensive for us. Dashboard charts do not export to Excel.
+REV-0108,4,Slack integration works well.
+REV-0109,3,Updating tickets from my phone is easy.
+REV-0110,3,Notifications arrive instantly. The mobile app crashes when I attach a photo.
+REV-0111,4,Updating tickets from my phone is easy. Per-agent pricing is too expensive for us.
+REV-0112,2,I like the daily digest email. Dashboard charts do not export to Excel. The price went up 30 percent this year.
+REV-0113,3,Slack integration works well.
+REV-0114,5,Notifications arrive instantly. Good value compared with bigger tools.
+REV-0115,5,The ServiceNow integration saved us hours. Support replied within an hour and fixed it.
+REV-0116,4,The mobile app crashes when I attach a photo. Managers love the queue dashboard.
+REV-0117,3,The dashboard takes a minute to load. Updating tickets from my phone is easy.
+REV-0118,2,Support takes days to answer.
+REV-0119,4,The SLA dashboard is very clear.
+REV-0120,2,Search is slow and misses older tickets.

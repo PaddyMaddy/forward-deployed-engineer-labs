@@ -50,7 +50,7 @@ $ python policy_lint.py paddymaddy-dev-summary-worker
 OK: paddymaddy-dev-summary-worker has no wildcard or sensitive permissions
 $ python worker.py --env dev --once
 summary written: summaries/vpn-incident-review.json
-{"doc": "docs/vpn-incident-review.md", "summary": "Between Monday and Wednesday, 37 users reported that the VPN dropped every few minutes. The cause was an expired VPN profile pushed to laptops on Sunday night.", "requested_by": "lead-engineer@example.com"}
+{"doc": "docs/vpn-incident-review.md", "summary": "Between Monday and Wednesday, 37 users reported that the VPN dropped every few minutes. The cause was an expired VPN profile pushed to laptops on Sunday night.", "requested_by": "paddy@paddymaddy.com"}
 $ aws rds describe-db-instances --query "DBInstances[].[...]" --output table
 ----------------------------------------------------------------------------------
 |                               DescribeDBInstances                              |

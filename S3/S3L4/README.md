@@ -35,7 +35,7 @@ TicketEvent(number='INC0010001', kind='escalated', at=datetime.datetime(2026, 11
 skipped row 'Hi': String should have at least 5 characters
 skipped row 'Invoice approval email missing': value is not a valid email address: An email address must have an @-sign.
 read tickets: 0.7 ms
-3 valid tickets; first: {'title': 'VPN drops every 10 minutes', 'caller_email': 'lead-engineer@example.com', 'priority': <Priority.HIGH: 2>, 'tags': ['network', 'vpn']}
+3 valid tickets; first: {'title': 'VPN drops every 10 minutes', 'caller_email': 'paddy@paddymaddy.com', 'priority': <Priority.HIGH: 2>, 'tags': ['network', 'vpn']}
 ```
 
 ## Troubleshooting

@@ -1,0 +1,7 @@
+Policy number: PM-AUTO-2026-0311
+Vehicle: 1PMSAMPLE0C009012
+Date of loss: 2026-11-23
+Place: South Broadway, Denver, CO
+What happened: Car hit a median late at night. Left side doors and wheel damaged.
+Repair estimate (USD): 4500
+Driver: friend of the policyholder

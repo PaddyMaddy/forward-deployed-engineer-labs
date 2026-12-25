@@ -1,0 +1,13 @@
+# Keep the build context small and secret-free
+.git
+.github
+.venv
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+tests/
+Dockerfile*
+compose*.yaml
+*.md

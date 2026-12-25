@@ -79,6 +79,7 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 5. Call the API through the Service
 6. Gateway API with Envoy Gateway
 7. Clean up
+8. Corrections (use these instead)
 
 ## Note about the video
 In the video, some steps are shown as pre-recorded simulations because they need accounts, paid resources, live services or other people. The commands in `COMMANDS.md` are the same. Simulated in the video:

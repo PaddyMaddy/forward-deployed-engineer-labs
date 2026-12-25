@@ -39,20 +39,20 @@ Make a RAG service enterprise-ready: every answer cites its source, it says 'I d
 
 ## Expected output
 ```
-lead-engineer@example.com asks: How many days of annual leave do I get?
+paddy@paddymaddy.com asks: How many days of annual leave do I get?
     Full-time employees get 24 days of paid annual leave per calendar year, credited monthly (2 days per month). [1]
     [1] KB-HR-001 Leave policy (updated 2026-04-01, KB-HR-001#0, relevance 0.999)
-engagement-lead@example.com asks: What is the salary band for a senior engineer?
+maddy@paddymaddy.com asks: What is the salary band for a senior engineer?
     Band E2 (senior engineer): USD 125,000 to 165,000 per year. [1]
     [1] KB-HR-007 Salary bands 2026 (confidential) (updated 2026-07-01, KB-HR-007#1, relevance 0.992)
-lead-engineer@example.com asks: What is the salary band for a senior engineer?
+paddy@paddymaddy.com asks: What is the salary band for a senior engineer?
     I don't know based on the documents I can access.
 contractor@example.com asks: When is the general ledger locked at month end?
     I don't know based on the documents I can access.
-engagement-lead@example.com asks: When is the general ledger locked at month end?
+maddy@paddymaddy.com asks: When is the general ledger locked at month end?
     Day 3: the general ledger is locked at 6:00 p.m. Central Time; journal entries after the lock need controller approval. [1]
     [1] KB-FIN-010 Month-end close calendar (finance team only) (updated 2026-11-20, KB-FIN-010#1, relevance 0.999)
-lead-engineer@example.com asks: What is the office wifi password?
+paddy@paddymaddy.com asks: What is the office wifi password?
     I don't know based on the documents I can access.
 
 --- python indexer.py (first run, second run, after one edit, after deleting travel-policy.md) ---

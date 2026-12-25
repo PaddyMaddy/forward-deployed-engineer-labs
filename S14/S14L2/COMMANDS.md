@@ -63,3 +63,11 @@ curl -s -X POST localhost:8888/triage -H 'Host: triage.paddymaddy.local' -H "Aut
 ```bash
 kind delete cluster --name paddymaddy
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `kubectl -n paddymaddy-ai create secret generic triage-secrets --from-literal=API_TOKEN=$(python3 -c ...)`: same command with python instead of python3. Python3 is a Store shortcut on Windows; python runs the same code.
+- Instead of `curl -s -X POST localhost:8080/triage -H ... -d '{"text":...}' (also the 8888 call)`: '{"text":"..."}' | curl.exe -s -X POST localhost:8080/triage -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' -d "@-". Curl is Invoke-WebRequest in PowerShell and quotes in JSON are stripped; curl.exe with the body piped in works.
+- Instead of `export ENVOY_SERVICE=$(kubectl get svc -n envoy-gateway-system ... -o jsonpath='{.items[0].metadata.name}')`: `$env:ENVOY_SERVICE = kubectl get svc -n envoy-gateway-system --selector=... -o jsonpath='{.items[0].metadata.name}'`. Export and $( ) are bash; PowerShell sets environment variables with $env:.

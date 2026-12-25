@@ -72,3 +72,13 @@ python tools/smoke_test.py http://<gateway address> --host triage.paddymaddy.loc
 kind delete cluster --name paddymaddy
 az group delete -n paddymaddy-rg --yes --no-wait
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `kubectl kustomize deploy/overlays/aks | head -40`: `kubectl kustomize deploy/overlays/aks | Select-Object -First 40   and   kubectl kustomize deploy/overlays/aks | Select-String 'image:|replicas:|cpu:'`. Head is a bash command; Select-Object -First 40 does the same.
+- Instead of `kubectl -n kube-system patch deployment metrics-server --type=json -p '[{"op":"add",...}]'`: `kubectl -n kube-system patch deployment metrics-server --type=json -p '[{\"op\":\"add\",\"path\":\"/spec/template/spec/containers/0/args/-\",\"value\":\"--kubelet-insecure-tls\"}]'`. Windows PowerShell 5.1 strips the inner double quotes from a single-quoted JSON argument passed to a native program; escape each with a backslash.
+- Instead of `export API_TOKEN=$(python -c "import secrets; print(secrets.token_urlsafe(24))")`: `$env:API_TOKEN = python -c "import secrets; print(secrets.token_urlsafe(24))"   then   --from-literal=API_TOKEN=$env:API_TOKEN`.
+- Instead of `export ENVOY_SERVICE=$(kubectl get svc ... -o jsonpath='{.items[0].metadata.name}')  and  port-forward service/${ENVOY_SERVICE} 8888:80`: `$env:ENVOY_SERVICE = kubectl get svc ... -o jsonpath='{.items[0].metadata.name}'  and  port-forward service/$env:ENVOY_SERVICE 8888:80`. Bash variable syntax; PowerShell uses $env:NAME.
+- Instead of `kubectl apply -f deploy/cluster/gatewayclass.yaml  then  kubectl apply -k deploy/overlays/kind`: add before the second command: install MetalLB v0.15.2 (kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.15.2/config/manifests/metallb-native.yaml) and an IPAddressPool plus L2Advertisement from the kind docker network's IPv4 range. On kind there is no load balancer, so the Gateway stays PROGRAMMED False and has no address; MetalLB gives it one.

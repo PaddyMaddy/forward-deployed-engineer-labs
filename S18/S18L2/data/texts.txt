@@ -1,0 +1,4 @@
+Hi team, Maddy from PaddyMaddy here. Since Monday, November 3, 2026, the VPN in our Austin office drops every few minutes. Ticket INC0010002.
+Paddy approved the refund of $312.40 for invoice PM-INV-1042 on November 12; Acme Retail (sample) will receive it within 5 business days.
+The new laptops from Dell arrive in Denver next week. Please install Microsoft Teams and the PM Desk app before Friday.
+Our ServiceNow instance was upgraded last night; Maddy cannot log in since 9:30 AM and her MFA codes from Microsoft Authenticator fail.

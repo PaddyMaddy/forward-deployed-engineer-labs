@@ -86,5 +86,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 3. Replay (as after a crash before commit; stop the consumer first)
 4. Without a broker
 5. Clean up
+6. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

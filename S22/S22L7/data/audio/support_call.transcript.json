@@ -1,0 +1,6 @@
+{"source": "support_call.wav", "note": "Sample transcript written for this exercise (no real call).",
+ "segments": [
+  {"start": 0.6, "end": 3.4, "speaker": "Caller (sample)", "text": "Hi, the VPN shows error 809 every time I connect from the hotel."},
+  {"start": 4.4, "end": 8.0, "speaker": "Paddy", "text": "That error means the network blocks the VPN port. Switch to the TLS fallback profile in settings."},
+  {"start": 9.0, "end": 11.6, "speaker": "Caller (sample)", "text": "Done, it connects now. Thanks, I'll claim the hotel wifi as an expense."}
+ ]}

@@ -60,3 +60,9 @@ pip install "moto[server]" ; moto_server -p 5000   # in a second terminal
 export AWS_ENDPOINT_URL=http://localhost:5000 AWS_ACCESS_KEY_ID=testing AWS_SECRET_ACCESS_KEY=testing AWS_REGION=us-east-1
 # then run the blocks above in the same terminal; if a bucket or account-id host such as paddymaddy-terraform-state.localhost does not resolve on your PC, add it to your hosts file pointing at 127.0.0.1
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `export AWS_ENDPOINT_URL=http://localhost:5000 ... (bash)`: `$env:AWS_ENDPOINT_URL="http://127.0.0.1:5000"; $env:AWS_REGION="us-east-1"; $env:AWS_ACCESS_KEY_ID="testing"; $env:AWS_SECRET_ACCESS_KEY="testing" ; also $env:AWS_ENDPOINT_URL_S3_CONTROL="http://localhost.localstack.cloud:5000"`. PowerShell syntax; an IP address avoids editing the hosts file, and S3 Control needs a name that accepts the account-id prefix.

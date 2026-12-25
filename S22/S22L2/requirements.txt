@@ -1,0 +1,6 @@
+pillow>=12.0
+pytesseract>=0.3.13
+pydantic>=2.14
+pytest>=9.0
+# the tesseract program itself: https://tesseract-ocr.github.io/tessdoc/Installation.html (5.x)
+# vision providers (optional): openai>=3.60 anthropic>=2.14 google-genai>=2.33

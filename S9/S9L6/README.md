@@ -58,5 +58,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 1. Run
 2. Log in and call
 3. Test
+4. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

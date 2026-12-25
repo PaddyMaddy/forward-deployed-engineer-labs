@@ -56,5 +56,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 
 1. Backend (terminal 1)
 2. Front end (terminal 2)
+3. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

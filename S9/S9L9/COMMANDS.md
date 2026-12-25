@@ -37,3 +37,9 @@ docker run --rm -p 8000:8000 -e JWT_SECRET=$JWT_SECRET paddymaddy/assist-api:1.0
 ```bash
 pytest -q
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `TOKEN=$(curl ... -d 'username=maddy&password=<sample password>' ...) (same for ADMIN with paddy)`: `read -rsp 'Password: ' PW; then curl -d username=... --data-urlencode "password=$PW"; response printed with the access token masked`. Passwords and tokens must stay off screen.

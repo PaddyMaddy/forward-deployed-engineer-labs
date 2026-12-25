@@ -1,0 +1,11 @@
+fastapi>=0.165
+python-multipart>=0.0.20
+httpx>=0.28
+pillow>=12.0
+pytesseract>=0.3.13
+pydantic>=2.14
+pytest>=9.0
+# programs: tesseract 5.x, ffmpeg
+# optional engines: openai>=3.60 anthropic>=2.14 google-genai>=2.33 faster-whisper>=1.2
+uvicorn
+langchain-core

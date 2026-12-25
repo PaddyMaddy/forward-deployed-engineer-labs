@@ -80,5 +80,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 1. One PostgreSQL for every run (second terminal; keep it running)
 2. Run
 3. Publish to Kafka (broker from the Kafka demo)
+4. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

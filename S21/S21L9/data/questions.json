@@ -1,0 +1,10 @@
+[
+ {"q": "How many days of annual leave do employees get?", "expect": "24 days"},
+ {"q": "What is the meal limit per day abroad?", "expect": "USD 60"},
+ {"q": "How fast must a P1 incident be resolved?", "expect": "4 hours"},
+ {"q": "How long are passwords at minimum?", "expect": "14 characters"},
+ {"q": "What does Ticket Copilot cost per seat?", "expect": "USD 45"},
+ {"q": "Which ERPs does Invoice Matcher connect to?", "expect": "SAP S/4HANA"},
+ {"q": "Which port does the PaddyMaddy Connect TLS fallback use?", "expect": "TCP 443"},
+ {"q": "Can a contractor use PaddyMaddy Connect, and for how long is their access valid?", "expect": ["sponsor", "90 days"]}
+]

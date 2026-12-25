@@ -67,7 +67,7 @@ log = Path("audit/session-audit.jsonl")
 log.parent.mkdir(exist_ok=True)
 log.unlink(missing_ok=True)
 api = TestClient(create_app(sap=SapClient(sap), queue=Queue(), inbox=Path("inbox"), audit=AuditLog(log)))
-me = {"X-Reviewer": "engagement-lead@example.com"}
+me = {"X-Reviewer": "maddy@paddymaddy.com"}
 
 def upload(name):
     return api.post("/invoices", files={"file": (name, open(f"data/invoices/{name}", "rb"), "application/pdf")}).json()

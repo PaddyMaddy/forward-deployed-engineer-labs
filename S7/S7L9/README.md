@@ -51,7 +51,7 @@ Redis: Redis at REDIS_URL
   TTL left: 60 s
   after invalidate, key exists: False
   rate limit (5 per minute): [True, True, True, True, True, False, False]
-  session: {'user': 'engagement-lead@example.com', 'role': 'agent'}
+  session: {'user': 'maddy@paddymaddy.com', 'role': 'agent'}
 
 (without MONGO_URL / REDIS_URL the same lines say "mongomock (in-memory emulator)" and "fakeredis (in-memory emulator)")
 ```
@@ -72,5 +72,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 
 1. Real servers (optional)
 2. Run
+3. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

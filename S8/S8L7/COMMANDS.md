@@ -24,3 +24,9 @@ pytest -q
 KAFKA_BOOTSTRAP=localhost:9092 python run.py
 docker exec kafka /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic crm-account-changes --from-beginning --formatter-property print.key=true --max-messages 5
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `docker exec kafka /opt/kafka/bin/kafka-console-consumer.sh ...`: in Git Bash, run export MSYS_NO_PATHCONV=1 first.

@@ -1,5 +1,5 @@
 key,value,unit,source
-claims_per_month,6500,prior authorization requests,Prior auth mini-lab baseline (UM module report)
+claims_per_month,6500,prior authorization requests,Section 35 mini-lab baseline (UM module report)
 aht_baseline_min,11.0,min per request,"Time-and-motion sample, 60 requests"
 stp_rate,0.50,share,Target: half the requests need no coordinator verification
 stp_check_min,1.5,min per request,Spot-check

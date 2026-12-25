@@ -1,0 +1,1 @@
+AI Integration Engineer, ServiceNow (PaddyMaddy, sample). Connect LLM assistants to ServiceNow through REST APIs, write Python automation, gather requirements from IT teams, manage small projects.

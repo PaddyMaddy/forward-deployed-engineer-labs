@@ -34,3 +34,9 @@ cd ../final
 pytest -q tests/test_rules.py
 pytest -q tests/test_agent_configs.py   # the two tests of the settings checker
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `codex`: codex --no-daemon.

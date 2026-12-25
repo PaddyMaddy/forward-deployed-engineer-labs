@@ -53,8 +53,8 @@ Windows PowerShell (`curl` is a different command in Windows PowerShell 5.1: use
 curl.exe -G -u "ap.bot:$env:SAP_PASSWORD" "http://127.0.0.1:8082/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier" --data-urlencode "`$filter=TaxNumber2 eq '84-2718465'"
 curl.exe -F file=@data/invoices/INV-2026-0418.pdf localhost:8000/invoices
 curl.exe -F file=@data/invoices/SCAN-0420.pdf localhost:8000/invoices
-curl.exe --% -X PUT -H "X-Reviewer: engagement-lead@example.com" -H "Content-Type: application/json" -d "{\"fields\":{\"po_number\":\"4500000124\",\"total\":\"1688.70\",\"supplier_ein\":\"84-2718465\"}}" localhost:8000/invoices/2/fields
-curl.exe -X POST -H "X-Reviewer: engagement-lead@example.com" localhost:8000/invoices/2/approve
+curl.exe --% -X PUT -H "X-Reviewer: maddy@paddymaddy.com" -H "Content-Type: application/json" -d "{\"fields\":{\"po_number\":\"4500000124\",\"total\":\"1688.70\",\"supplier_ein\":\"84-2718465\"}}" localhost:8000/invoices/2/fields
+curl.exe -X POST -H "X-Reviewer: maddy@paddymaddy.com" localhost:8000/invoices/2/approve
 ```
 
 macOS / Linux:
@@ -63,8 +63,8 @@ macOS / Linux:
 curl -G -u "ap.bot:$SAP_PASSWORD" "http://127.0.0.1:8082/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier" --data-urlencode "\$filter=TaxNumber2 eq '84-2718465'"
 curl -F file=@data/invoices/INV-2026-0418.pdf localhost:8000/invoices
 curl -F file=@data/invoices/SCAN-0420.pdf localhost:8000/invoices
-curl -X PUT -H "X-Reviewer: engagement-lead@example.com" -H "Content-Type: application/json" -d '{"fields":{"po_number":"4500000124","total":"1688.70","supplier_ein":"84-2718465"}}' localhost:8000/invoices/2/fields
-curl -X POST -H "X-Reviewer: engagement-lead@example.com" localhost:8000/invoices/2/approve
+curl -X PUT -H "X-Reviewer: maddy@paddymaddy.com" -H "Content-Type: application/json" -d '{"fields":{"po_number":"4500000124","total":"1688.70","supplier_ein":"84-2718465"}}' localhost:8000/invoices/2/fields
+curl -X POST -H "X-Reviewer: maddy@paddymaddy.com" localhost:8000/invoices/2/approve
 ```
 
 ## 4. Review UI

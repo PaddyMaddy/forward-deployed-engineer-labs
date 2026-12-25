@@ -25,3 +25,9 @@ psql "$DATABASE_URL"
 ```bash
 pytest -q
 ```
+
+## Corrections (use these instead)
+
+These replace the matching commands above, for Windows PowerShell and for the current tool versions.
+
+- Instead of `psql "$DATABASE_URL" ...`: `set DATABASE_URL to the URL that pgtemp.py prints, and add the bundled pginstall/bin folder to PATH if psql is not installed`. Psql and DATABASE_URL are not set up by the commands as written.
