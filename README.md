@@ -15,17 +15,17 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 ### S2: Building Your FDE Lab
 
 - [S2L2: Demo: Python Language, uv, VS Code, Git, Docker Desktop, WSL, Node.js, Ollama](S2-Building-Your-FDE-Lab/S2L2-Python-Language-uv-VS-Code-Git)
-- [S2L4](S2-Building-Your-FDE-Lab/S2L4)
+- [S2L4: Demo: Budgets and ServiceNow Platform, SAP Software, Salesforce CRM Sandboxes](S2-Building-Your-FDE-Lab/S2L4-Budgets-and-ServiceNow-Platform-SAP)
 - [S2L6: Demo: Storing LLM Keys Safely and Capping API Spend](S2-Building-Your-FDE-Lab/S2L6-Storing-LLM-Keys-Safely-and-Capping)
 - [S2L7: Mini-lab: A Lab Health Check Script for Every Tool, Account and Key](S2-Building-Your-FDE-Lab/S2L7-Mini-lab-A-Lab-Health-Check-Script)
 
-### S3
+### S3: Python Programming for Production
 
-- [S3L2: Demo: Core Python Programming: Data Structures, Functions, Files, JSON, Errors](S3/S3L2-Core-Python-Programming-Data)
-- [S3L4: Demo: Classes, Dataclasses, Pydantic, Generators and Context Managers](S3/S3L4-Classes-Dataclasses-Pydantic)
-- [S3L6: Demo: A Typed, Packaged Python Project with uv, mypy and Logging](S3/S3L6-A-Typed-Packaged-Python-Project)
-- [S3L7: Demo: Async I/O Done Right and a Practical Complexity Refresh](S3/S3L7-Async-IO-Done-Right-and-a-Practical)
-- [S3L8: Mini-lab: A System Utility CLI in the Python Language](S3/S3L8-Mini-lab-A-System-Utility-CLI)
+- [S3L2: Demo: Core Python Programming: Data Structures, Functions, Files, JSON, Errors](S3-Python-Programming-for-Production/S3L2-Core-Python-Programming-Data)
+- [S3L4: Demo: Classes, Dataclasses, Pydantic, Generators and Context Managers](S3-Python-Programming-for-Production/S3L4-Classes-Dataclasses-Pydantic)
+- [S3L6: Demo: A Typed, Packaged Python Project with uv, mypy and Logging](S3-Python-Programming-for-Production/S3L6-A-Typed-Packaged-Python-Project)
+- [S3L7: Demo: Async I/O Done Right and a Practical Complexity Refresh](S3-Python-Programming-for-Production/S3L7-Async-IO-Done-Right-and-a-Practical)
+- [S3L8: Mini-lab: A System Utility CLI in the Python Language](S3-Python-Programming-for-Production/S3L8-Mini-lab-A-System-Utility-CLI)
 
 ### S4: Linux and Networking Essentials
 
@@ -51,12 +51,12 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 
 ### S7: SQL, Databases and Data Modeling
 
-- [S7L2](S7-SQL-Databases-and-Data-Modeling/S7L2)
+- [S7L2: Demo: Joins, Aggregations, CTEs and Window Functions in a PostgreSQL Database](S7-SQL-Databases-and-Data-Modeling/S7L2-Joins-Aggregations-CTEs-and-Window)
 - [S7L3: Demo: Reading Query Plans and Optimizing Slow Queries](S7-SQL-Databases-and-Data-Modeling/S7L3-Reading-Query-Plans-and-Optimizing)
 - [S7L5: Demo: Schemas, Transactions, Indexes: PostgreSQL Database and MySQL Database](S7-SQL-Databases-and-Data-Modeling/S7L5-Schemas-Transactions-Indexes)
 - [S7L7: Demo: SQLAlchemy, Alembic Migrations and Fixing N+1 Queries](S7-SQL-Databases-and-Data-Modeling/S7L7-SQLAlchemy-Alembic-Migrations)
 - [S7L9: Demo: MongoDB Documents and Redis Caching](S7-SQL-Databases-and-Data-Modeling/S7L9-MongoDB-Documents-and-Redis-Caching)
-- [S7L10](S7-SQL-Databases-and-Data-Modeling/S7L10)
+- [S7L10: Mini-lab: An Enterprise Data Analytics API with SQL and Python Code](S7-SQL-Databases-and-Data-Modeling/S7L10-Mini-lab-An-Enterprise-Data)
 
 ### S8: Data Engineering for Customer Environments
 
@@ -101,18 +101,18 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 ### S13: Containers, CI/CD and Infrastructure as Code
 
 - [S13L2: Demo: Dockerfiles, Multi-Stage Builds and Runtime Security](S13-Containers-CI-CD-and-Infrastructure/S13L2-Dockerfiles-Multi-Stage-Builds)
-- [S13L3](S13-Containers-CI-CD-and-Infrastructure/S13L3)
+- [S13L3: Demo: Volumes, Networks, Registries and Docker Compose](S13-Containers-CI-CD-and-Infrastructure/S13L3-Volumes-Networks-Registries)
 - [S13L5: Demo: A GitHub Actions Workflow to Build, Test, Scan and Deploy](S13-Containers-CI-CD-and-Infrastructure/S13L5-A-GitHub-Actions-Workflow-to-Build)
 - [S13L6: Demo: Migrations in Deployments, Canary, Blue-Green and Rollback](S13-Containers-CI-CD-and-Infrastructure/S13L6-Migrations-in-Deployments-Canary)
 - [S13L8: Demo: Terraform Tool Modules, Variables, State and Environments](S13-Containers-CI-CD-and-Infrastructure/S13L8-Terraform-Tool-Modules-Variables)
 - [S13L10: Demo: Deploying an AI App to Render, Railway, Replit and HF Spaces](S13-Containers-CI-CD-and-Infrastructure/S13L10-Deploying-an-AI-App-to-Render)
 - [S13L11: Mini-lab: A Containerized AI App with a CI/CD Deployment Pipeline](S13-Containers-CI-CD-and-Infrastructure/S13L11-Mini-lab-A-Containerized-AI-App)
 
-### S14
+### S14: Kubernetes Fundamentals
 
-- [S14L2: Demo: Pods, Deployments, Services, Ingress and Secrets on kind](S14/S14L2-Pods-Deployments-Services-Ingress)
-- [S14L4: Demo: Health Probes, Resource Limits and Autoscaling](S14/S14L4-Health-Probes-Resource-Limits)
-- [S14L5: Mini-lab: Deploy the AI Service to a Kubernetes Cluster with Autoscaling](S14/S14L5-Mini-lab-Deploy-the-AI-Service)
+- [S14L2: Demo: Pods, Deployments, Services, Ingress and Secrets on kind](S14-Kubernetes-Fundamentals/S14L2-Pods-Deployments-Services-Ingress)
+- [S14L4: Demo: Health Probes, Resource Limits and Autoscaling](S14-Kubernetes-Fundamentals/S14L4-Health-Probes-Resource-Limits)
+- [S14L5: Mini-lab: Deploy the AI Service to a Kubernetes Cluster with Autoscaling](S14-Kubernetes-Fundamentals/S14L5-Mini-lab-Deploy-the-AI-Service)
 
 ### S15: AI, Machine Learning and Deep Learning Foundations
 
@@ -215,7 +215,7 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 
 ### S29: Identity, SSO and Enterprise Security
 
-- [S29L2](S29-Identity-SSO-and-Enterprise-Security/S29L2)
+- [S29L2: Demo: SSO with the Microsoft Entra ID Service and JWT Validation](S29-Identity-SSO-and-Enterprise-Security/S29L2-SSO-with-the-Microsoft-Entra-ID)
 - [S29L4: Demo: Roles, Row-Level Security and Service Accounts](S29-Identity-SSO-and-Enterprise-Security/S29L4-Roles-Row-Level-Security-and-Service)
 - [S29L6: Demo: Permission-Aware AI Access, Key Rotation and Audit Trails](S29-Identity-SSO-and-Enterprise-Security/S29L6-Permission-Aware-AI-Access-Key)
 - [S29L7: Mini-lab: A Secure Enterprise AI Portal with SSO, Roles and Tenants](S29-Identity-SSO-and-Enterprise-Security/S29L7-Mini-lab-A-Secure-Enterprise-AI)
@@ -312,15 +312,15 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 - [S43L1: Engagement Brief and Discovery with the Card-Operations Team](S43-Legacy-Project-L1-Card-Platform/S43L1-Engagement-Brief-and-Discovery)
 - [S43L2: Inventory, Business Rules and the Modernization Strategy](S43-Legacy-Project-L1-Card-Platform/S43L2-Inventory-Business-Rules)
 - [S43L3: Characterization Tests and Rebuilding One Capability as a Service](S43-Legacy-Project-L1-Card-Platform/S43L3-Characterization-Tests)
-- [S43L4](S43-Legacy-Project-L1-Card-Platform/S43L4)
-- [S43L5](S43-Legacy-Project-L1-Card-Platform/S43L5)
+- [S43L4: VSAM-Style Data to a PostgreSQL Database, Strangler Routing and Parallel Run](S43-Legacy-Project-L1-Card-Platform/S43L4-VSAM-Style-Data-to-a-PostgreSQL)
+- [S43L5: The Same Capability Through the AWS Transform Service for Mainframe](S43-Legacy-Project-L1-Card-Platform/S43L5-The-Same-Capability-Through-the-AWS)
 - [S43L6: An AI Assistant for Card-Operations Staff and the Handover Pack](S43-Legacy-Project-L1-Card-Platform/S43L6-An-AI-Assistant-for-Card-Operations)
 
 ### S44: Legacy Project L2: .NET Framework Back Office to Modern .NET on Cloud
 
-- [S44L1](S44-Legacy-Project-L2-NET-Framework-Back/S44L1)
+- [S44L1: Assessing eShop and Upgrading with the GitHub Copilot Modernization Tool](S44-Legacy-Project-L2-NET-Framework-Back/S44L1-Assessing-eShop-and-Upgrading)
 - [S44L2: Fixing Build, Tests and CVEs, Then Containers and a CI/CD Pipeline](S44-Legacy-Project-L2-NET-Framework-Back/S44L2-Fixing-Build-Tests-and-CVEs-Then)
-- [S44L3](S44-Legacy-Project-L2-NET-Framework-Back/S44L3)
+- [S44L3: Deploying to Azure Cloud, Mapping to AWS Cloud, and the Database Cutover](S44-Legacy-Project-L2-NET-Framework-Back/S44L3-Deploying-to-Azure-Cloud-Mapping)
 - [S44L4: A Catalog Assistant with Evals and SSO for Back-Office Users](S44-Legacy-Project-L2-NET-Framework-Back/S44L4-A-Catalog-Assistant-with-Evals)
 
 ### S45: Legacy Project L3: Java Platform Monolith Upgrade and Strangler Microservice
@@ -345,29 +345,29 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 ### S48: Modern Project M2: Invoice Automation with Document AI and ERP
 
 - [S48L1: OCR, Layout Extraction, Confidence Scores and Invoice Validation](S48-Modern-Project-M2-Invoice-Automation/S48L1-OCR-Layout-Extraction-Confidence)
-- [S48L2](S48-Modern-Project-M2-Invoice-Automation/S48L2)
+- [S48L2: A Human Verification Screen, an SAP Software Lookup and a Simulated Posting](S48-Modern-Project-M2-Invoice-Automation/S48L2-A-Human-Verification-Screen-an-SAP)
 - [S48L3: Exception Handling, Audit and Before-vs-After Measurement](S48-Modern-Project-M2-Invoice-Automation/S48L3-Exception-Handling-Audit-and-Before)
 
 ### S49: Modern Project M3: Agentic IT Operations with MCP and A2A
 
-- [S49L1](S49-Modern-Project-M3-Agentic-IT/S49L1)
+- [S49L1: A Supervisor Agent Team with the ServiceNow Platform via MCP and Runbook RAG](S49-Modern-Project-M3-Agentic-IT/S49L1-A-Supervisor-Agent-Team)
 - [S49L2: An A2A Hand-Off to an Agent on Another Framework](S49-Modern-Project-M3-Agentic-IT/S49L2-An-A2A-Hand-Off-to-an-Agent)
 - [S49L3: Allowlists, Approvals, Rollback and an OWASP Agentic Red-Team Run](S49-Modern-Project-M3-Agentic-IT/S49L3-Allowlists-Approvals-Rollback)
 
-### S50
+### S50: Modern Project M4: Customer Support AI Platform on AWS Cloud
 
-- [S50L1: The Platform Stack and RAG over Docs with Workflow Triggers](S50/S50L1-The-Platform-Stack-and-RAG-over-Docs)
-- [S50L2: Streaming Answers and Handoff to Human Agents](S50/S50L2-Streaming-Answers-and-Handoff)
-- [S50L3](S50/S50L3)
-- [S50L4: OpenTelemetry Traces, SLOs and Alerting](S50/S50L4-OpenTelemetry-Traces-SLOs)
+- [S50L1: The Platform Stack and RAG over Docs with Workflow Triggers](S50-Modern-Project-M4-Customer-Support/S50L1-The-Platform-Stack-and-RAG-over-Docs)
+- [S50L2: Streaming Answers and Handoff to Human Agents](S50-Modern-Project-M4-Customer-Support/S50L2-Streaming-Answers-and-Handoff)
+- [S50L3: Terraform Tool on AWS Cloud, Canary Deploys via a GitHub Actions Workflow](S50-Modern-Project-M4-Customer-Support/S50L3-Terraform-Tool-on-AWS-Cloud-Canary)
+- [S50L4: OpenTelemetry Traces, SLOs and Alerting](S50-Modern-Project-M4-Customer-Support/S50L4-OpenTelemetry-Traces-SLOs)
 
 ### S51: Flagship Capstone: Insurance Claims Modernization and AI
 
 - [S51L1: Capstone Discovery and the Design Pack: BRD, TDD, AI Spec, SOW, ADRs](S51-Flagship-Capstone-Insurance-Claims/S51L1-Capstone-Discovery-and-the-Design)
 - [S51L2: Strangling the Legacy Claims-Status Capability](S51-Flagship-Capstone-Insurance-Claims/S51L2-Strangling-the-Legacy-Claims-Status)
 - [S51L3: AI Claims Intake: Documents, Images, Voice Notes and Policy RAG](S51-Flagship-Capstone-Insurance-Claims/S51L3-AI-Claims-Intake-Documents-Images)
-- [S51L4](S51-Flagship-Capstone-Insurance-Claims/S51L4)
-- [S51L5](S51-Flagship-Capstone-Insurance-Claims/S51L5)
+- [S51L4: Full-Stack Claims App: SAP Software, ServiceNow Platform, Legacy Integrations](S51-Flagship-Capstone-Insurance-Claims/S51L4-Full-Stack-Claims-App-SAP-Software)
+- [S51L5: SSO, RBAC, Tenants; Docker Containers, Kubernetes Cluster, Terraform Tool](S51-Flagship-Capstone-Insurance-Claims/S51L5-SSO-RBAC-Tenants-Docker-Containers)
 - [S51L6: Evals, LLMOps, Monitoring and Cost Control](S51-Flagship-Capstone-Insurance-Claims/S51L6-Evals-LLMOps-Monitoring-and-Cost)
 - [S51L7: UAT, Go-Live, Hypercare, Handover and the Executive Demo](S51-Flagship-Capstone-Insurance-Claims/S51L7-UAT-Go-Live-Hypercare-Handover)
 
