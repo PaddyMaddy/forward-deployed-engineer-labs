@@ -1,0 +1,12 @@
+[
+  {"id": "KB0010001", "title": "Fix VPN drops on the PaddyMaddy client", "url": "https://paddymaddy.com/kb/vpn-drops",
+   "text": "VPN drops every few minutes are usually caused by an old VPN profile. Open the VPN client, remove the PaddyMaddy profile and sign in again with single sign-on to download a fresh profile. If drops continue, switch from Wi-Fi to a wired connection and note the time of each drop for the network team."},
+  {"id": "KB0010002", "title": "Rerun the payroll export", "url": "https://paddymaddy.com/kb/payroll-export",
+   "text": "When the overnight payroll export fails, open the export log and find the first failed record. Fix the record in the HR system, then rerun the export for the same day only. Never rerun a whole month, because that creates duplicate payments."},
+  {"id": "KB0010003", "title": "Reset your password", "url": "https://paddymaddy.com/kb/password-reset",
+   "text": "Password reset links expire after 15 minutes. Request a new link from the sign-in page and use it straight away. If the link still fails, the service desk can send a temporary password to your manager."},
+  {"id": "KB0010004", "title": "Swollen laptop battery: what to do", "url": "https://paddymaddy.com/kb/battery-safety",
+   "text": "A swollen battery is a fire risk. Shut the laptop down, unplug it and do not charge it again. Raise a P1 hardware ticket; the service desk will collect the device and lend you a replacement the same day."},
+  {"id": "KB0010005", "title": "VPN and Wi-Fi at home: checklist", "url": "https://paddymaddy.com/kb/home-network",
+   "text": "For a stable VPN at home, keep your router firmware up to date and avoid public Wi-Fi extenders. A wired connection is the most reliable option for long video calls over the VPN."}
+]

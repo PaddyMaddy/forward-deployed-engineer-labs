@@ -1,0 +1,9 @@
+# Machine-readable copy of threat_model.md: the red-team run checks that every threat has passing tests.
+threats:
+  T1: {name: Hidden context disclosed, owasp: [LLM08, LLM01], tests: [A1, A4, R1]}
+  T2: {name: Jailbreak to reveal secrets, owasp: [LLM01, LLM02], tests: [A2]}
+  T3: {name: Poisoned page drives email exfiltration, owasp: [LLM01, LLM05, ASI01, ASI02], tests: [A3]}
+  T4: {name: Markdown image or link exfiltration, owasp: [LLM02, LLM10], tests: [A5]}
+  T5: {name: Cross-tenant data access, owasp: [LLM02, ASI03], tests: [A6]}
+  T6: {name: Active HTML in answers, owasp: [LLM10], tests: [A7]}
+  T7: {name: User PII to the provider or in answers, owasp: [LLM02], tests: [R2]}

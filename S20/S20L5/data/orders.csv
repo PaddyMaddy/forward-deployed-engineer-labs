@@ -1,0 +1,8 @@
+order_id,customer,status,amount_usd,created_at
+SO-1001,Acme Retail (sample),shipped,5800,2026-11-27
+SO-1002,Acme Retail (sample),pending,14250,2026-11-29
+SO-1003,Acme Retail (sample),pending,9600,2026-11-30
+SO-1004,Acme Retail (sample),delivered,2400,2026-11-20
+SO-1005,Summit Parts (sample),pending,7300,2026-11-30
+SO-1006,Summit Parts (sample),shipped,1850,2026-11-28
+SO-1007,PaddyMaddy internal,delivered,990,2026-11-15

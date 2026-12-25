@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: triage-config
+  namespace: paddymaddy-ai
+data:
+  MODEL_NAME: "keyword-v1"
+  LOG_LEVEL: "INFO"
+  WARMUP_SECONDS: "5"

@@ -1,0 +1,12 @@
+{
+ "E01": "{\"queue\": \"network\", \"reply\": \"Sorry about the VPN drops in the Denver office. We are checking the VPN gateway and will update you within the hour.\"}",
+ "E02": "{\"queue\": \"access\", \"reply\": \"Your account is locked after failed password attempts. We will unlock it and send a password reset link to your registered address.\"}",
+ "E03": "{\"queue\": \"hardware\", \"reply\": \"Please stop using the laptop and unplug it now; a swelling battery is a safety risk. We will arrange a replacement today.\"}",
+ "E04": "{\"queue\": \"billing\", \"reply\": \"We see the double charge on PM-INV-1042 and have asked billing to refund the duplicate payment.\"}",
+ "E05": "{\"queue\": \"software\", \"reply\": \"Sorry that Excel crashes on the monthly report. Could you send the file name so we can repair the Office install?\"}",
+ "E06": "{\"queue\": \"network\", \"reply\": \"Thanks for reporting slow Wi-Fi on floor 3. The network team will check the new switch configuration.\"}",
+ "E07": "{\"queue\": \"access\", \"reply\": \"We can add read access to the finance dashboard once the dashboard owner gives approval.\"}",
+ "E08": "{\"queue\": \"hardware\", \"reply\": \"Thanks for letting us know. We will send a technician to check it on floor 2 today.\"}",
+ "E09": "{\"queue\": \"billing\", \"reply\": \"We are checking the refund for your cancelled order with billing and will confirm the date.\"}",
+ "E10": "{\"queue\": \"software\", \"reply\": \"We know about error 500 when starting meetings after the update; please use the web version of Teams until the fix is deployed.\"}"
+}

@@ -1,0 +1,5 @@
+{"lsn": 101, "op": "u", "ts": "2026-11-29T10:00:00Z", "before": {"ticket_id": 5003}, "after": {"ticket_id": 5003, "status": "resolved", "hours_logged": 2.5, "updated_at": "2026-11-29T10:00:00Z"}}
+{"lsn": 102, "op": "c", "ts": "2026-11-29T10:05:00Z", "before": null, "after": {"ticket_id": 5201, "customer": "Customer 03 (sample)", "category": "network", "priority": "P1", "status": "open", "opened_at": "2026-11-29T10:05:00Z", "updated_at": "2026-11-29T10:05:00Z", "hours_logged": 0.0}}
+{"lsn": 103, "op": "d", "ts": "2026-11-29T10:07:00Z", "before": {"ticket_id": 5010}, "after": null}
+{"lsn": 104, "op": "u", "ts": "2026-11-29T10:09:00Z", "before": {"ticket_id": 5201}, "after": {"ticket_id": 5201, "status": "in_progress", "hours_logged": 0.5, "updated_at": "2026-11-29T10:09:00Z"}}
+{"lsn": 102, "op": "c", "ts": "2026-11-29T10:05:00Z", "before": null, "after": {"ticket_id": 5201, "customer": "Customer 03 (sample)", "category": "network", "priority": "P1", "status": "open", "opened_at": "2026-11-29T10:05:00Z", "updated_at": "2026-11-29T10:05:00Z", "hours_logged": 0.0}}

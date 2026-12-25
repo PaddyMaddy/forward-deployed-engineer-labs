@@ -1,0 +1,8 @@
+INTCALC: no account for balance row 00000000199
+INTCALC run date      : 2026-11-30
+balance rows read     : 0000012
+accounts read/updated : 0000008/0000007
+interest transactions : 0000010
+DEFAULT rate used     : 0000001
+orphan balance rows   : 0000001
+total interest posted :         281.58

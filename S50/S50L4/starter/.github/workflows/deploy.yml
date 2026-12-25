@@ -1,0 +1,82 @@
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write          # GitHub OIDC -> AWS IAM role, no long-lived AWS keys in GitHub
+
+env:
+  AWS_REGION: us-east-1
+  ECR_REPOSITORY: support-api
+  ECS_CLUSTER: support
+  ECS_SERVICE: support-api
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      - run: uv venv && uv pip install -r backend/requirements.txt
+      - run: cd backend && uv run pytest -q
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    outputs:
+      image: ${{ steps.image.outputs.image }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - id: image
+        run: |
+          IMAGE="${{ steps.ecr.outputs.registry }}/${ECR_REPOSITORY}:${GITHUB_SHA}"
+          docker build -t "$IMAGE" -f backend/Dockerfile .
+          docker push "$IMAGE"
+          echo "image=$IMAGE" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production          # required reviewers can approve here
+    steps:
+      - uses: actions/checkout@v7
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - run: aws ecs describe-task-definition --task-definition support-api --query taskDefinition > task-definition.json
+      - id: render
+        uses: aws-actions/amazon-ecs-render-task-definition@v1
+        with:
+          task-definition: task-definition.json
+          container-name: api
+          image: ${{ needs.build.outputs.image }}
+      - name: Start the deployment (ECS shifts 10% to the new revision; alarms roll back automatically)
+        uses: aws-actions/amazon-ecs-deploy-task-definition@v2
+        with:
+          task-definition: ${{ steps.render.outputs.task-definition }}
+          cluster: ${{ env.ECS_CLUSTER }}
+          service: ${{ env.ECS_SERVICE }}
+          wait-for-service-stability: false
+      - name: Let the canary take traffic
+        run: sleep 240
+      - name: Canary gate on business metrics (roll back if worse than the current revision)
+        run: |
+          pip install boto3
+          python scripts/fetch_canary_metrics.py > canary.json
+          if ! python scripts/canary_gate.py canary.json; then
+            ARN=$(aws ecs list-service-deployments --cluster "$ECS_CLUSTER" --service "$ECS_SERVICE" --status IN_PROGRESS --query 'serviceDeployments[0].serviceDeploymentArn' --output text)
+            aws ecs stop-service-deployment --service-deployment-arn "$ARN" --stop-type ROLLBACK
+            exit 1
+          fi
+      - name: Wait until the deployment is complete
+        run: aws ecs wait services-stable --cluster "$ECS_CLUSTER" --services "$ECS_SERVICE"

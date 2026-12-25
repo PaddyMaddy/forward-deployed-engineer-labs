@@ -1,0 +1,20 @@
+# ClaimPilot business rules. Version bumps on every change; the engine stores rules_version with each result.
+version: 1.1.0
+owner: Alex Rivera (sample), Head of Claims Operations
+approved: 2027-02-24  # CR-004 adds BR-16
+rules:
+  BR-01: {severity: fail, route: deficiency, reason: missing_documents, description: "Mandatory documents present (medical records above $100,000)", source: Checklist}
+  BR-02: {severity: fail, route: deficiency, reason: estimate_statement, description: "Itemized bill is not an estimate statement", source: TK-1}
+  BR-03: {severity: fail, route: review, reason: rule_failed, description: "Coverage active on the admission date", source: PolicyAdmin}
+  BR-04: {severity: fail, route: review, reason: rule_failed, description: "Member ID and date of birth match the policy", source: TK-4}
+  BR-05: {severity: fail, route: review, reason: rule_failed, description: "Admission date on or before discharge date", source: Data quality}
+  BR-06: {severity: warn, route: review, reason: rule_failed, description: "Received within the 90-day timely filing limit (CMH provider manual, sample)", source: Provider manual (sample)}
+  BR-07: {severity: fail, route: review, reason: rule_failed, description: "Claimed amount within total charges minus non-covered charges plus separately billed pharmacy and lab", source: TK-5}
+  BR-08: {severity: warn, route: none, reason: none, description: "Billing provider in network", source: Provider network file}
+  BR-09: {severity: fail, route: review, reason: duplicate_suspected, description: "No claim with same member, admission date and patient control number", source: TK-6}
+  BR-10: {severity: fail, route: review, reason: amount_threshold, description: "Claimed amount above $200,000 goes to a team lead", source: TK-3}
+  BR-11: {severity: fail, route: review, reason: rule_failed, description: "Group plan has its employer rider loaded", source: TK-2}
+  BR-12: {severity: fail, route: review, reason: low_confidence, description: "Every critical field has confidence at least 0.90", source: FR-07}
+  BR-13: {severity: warn, route: none, reason: none, description: "Billing NPI has 10 digits and a valid check digit", source: CMS NPI standard}
+  BR-14: {severity: fail, route: review, reason: rule_failed, description: "Type of bill is 4 digits starting with 0 (UB-04 FL4) and the federal tax ID is NN-NNNNNNN", source: UB-04}
+  BR-16: {severity: fail, route: review, reason: watchlist_hospital, description: "Hospital not on the compliance watch list", source: CR-004}

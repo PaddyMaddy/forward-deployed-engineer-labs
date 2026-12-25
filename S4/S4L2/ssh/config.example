@@ -1,0 +1,14 @@
+# ~/.ssh/config  (copy the block you need; never share private keys)
+Host paddymaddy-lab
+    HostName bastion.paddymaddy.com   # the bastion: replace with your server's name or IP
+    User paddy
+    IdentityFile ~/.ssh/id_ed25519_lab
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+
+# Jump through a bastion to reach a private app server
+Host paddymaddy-app
+    HostName 10.0.2.15
+    User paddy
+    ProxyJump paddymaddy-lab
+    IdentityFile ~/.ssh/id_ed25519_lab

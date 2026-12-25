@@ -1,0 +1,10 @@
+[
+  {"id": "priority", "agent": "Claude Code (implementer subagent)", "lane": ["triage/rules.py", "tests/test_rules.py"],
+   "goal": "Add prioritize() and triage() as described in TASK.md"},
+  {"id": "export", "agent": "Codex CLI", "lane": ["triage/export.py", "tests/test_export.py"],
+   "goal": "CSV export of tickets with their category"},
+  {"id": "docs", "agent": "Copilot cloud agent", "lane": ["README.md"],
+   "goal": "Usage and development sections in the README"},
+  {"id": "rogue", "agent": "an agent without a lane check", "lane": ["triage/rules.py"], "optional": true,
+   "goal": "Add 'proxy' to the network keywords (it also rewrote README.md, outside its lane)"}
+]

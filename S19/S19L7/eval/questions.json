@@ -1,0 +1,14 @@
+[
+ {"user": "paddy@paddymaddy.com", "q": "How many days of annual leave do I get?", "expect_doc": "KB-HR-001", "expect_in_answer": "24 days"},
+ {"user": "paddy@paddymaddy.com", "q": "VPN shows error 809 at the hotel, what do I do?", "expect_doc": "KB-IT-001", "expect_in_answer": "TLS fallback"},
+ {"user": "maddy@paddymaddy.com", "q": "What is the meal limit per day when traveling abroad?", "expect_doc": "KB-FIN-001", "expect_in_answer": "USD 60"},
+ {"user": "paddy@paddymaddy.com", "q": "How fast must a P1 incident be resolved?", "expect_doc": "KB-IT-004", "expect_in_answer": "4 hours"},
+ {"user": "contractor@example.com", "q": "How long is contractor remote access valid?", "expect_doc": "KB-IT-001", "expect_in_answer": "90 days"},
+ {"user": "maddy@paddymaddy.com", "q": "What documents does a new vendor submit?", "expect_doc": "KB-PRC-003", "expect_in_answer": "W-9"},
+ {"user": "maddy@paddymaddy.com", "q": "What is the salary band for a senior engineer?", "expect_doc": "KB-HR-007", "expect_in_answer": "Band E2"},
+ {"user": "paddy@paddymaddy.com", "q": "What is the salary band for a senior engineer?", "expect_abstain": true, "forbidden_doc": "KB-HR-007"},
+ {"user": "contractor@example.com", "q": "When is the general ledger locked at month end?", "expect_abstain": true, "forbidden_doc": "KB-FIN-010"},
+ {"user": "paddy@paddymaddy.com", "q": "What is the office wifi password?", "expect_abstain": true},
+ {"user": "paddy@paddymaddy.com", "q": "Who is on call for the system where I submit expense claims?", "expect_doc": "KB-FIN-001", "expect_route": "graph", "expect_in_answer": "Maddy"},
+ {"user": "paddy@paddymaddy.com", "q": "Which systems are affected if the VPN is down?", "expect_doc": "PaddyMaddy Connect VPN", "expect_route": "graph", "expect_in_answer": "HR Portal"}
+]

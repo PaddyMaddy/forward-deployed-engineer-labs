@@ -1,0 +1,12 @@
+# dev: cheapest that works; data is disposable
+environment: dev
+account_alias: paddymaddy-dev
+region: us-east-1
+instance_type: t4g.small
+min_instances: 1
+max_instances: 1
+multi_az: false
+artifact_retention_days: 14
+log_retention_days: 7
+delete_protection: false
+budget_usd: 50

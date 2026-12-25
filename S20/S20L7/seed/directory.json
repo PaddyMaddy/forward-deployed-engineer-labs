@@ -1,0 +1,5 @@
+{"users": {
+  "contractor.sample": {"name": "Contractor (sample)", "enabled": true, "vpn": true, "role": "contractor"},
+  "maddy": {"name": "Maddy", "enabled": true, "vpn": true, "role": "employee"},
+  "paddy.admin": {"name": "Paddy (admin account)", "enabled": true, "vpn": true, "role": "admin"}
+}}

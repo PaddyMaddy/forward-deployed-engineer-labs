@@ -1,0 +1,16 @@
+# Render Blueprint: Dashboard > New > Blueprint > pick this repo. Docs: render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: paddymaddy-triage-api
+    runtime: python
+    region: singapore
+    plan: free                          # spins down after 15 minutes without traffic; 750 free hours per workspace per month
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeployTrigger: commit           # replaces the deprecated autoDeploy field
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.18
+      - key: TRIAGE_API_TOKEN
+        sync: false                     # asked for in the Dashboard; never stored in the repo

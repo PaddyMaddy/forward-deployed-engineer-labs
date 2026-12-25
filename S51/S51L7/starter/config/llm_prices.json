@@ -1,0 +1,8 @@
+{
+  "_comment": "Illustrative per-million-token prices in USD for planning only. Check the provider's current price list before quoting a client.",
+  "small": {"input": 0.30, "output": 2.40},
+  "large": {"input": 2.50, "output": 10.00},
+  "speech_per_minute": 0.006,
+  "budgets_usd_per_month": {"pm-retail": 700, "pm-partners": 175, "eval": 12000},
+  "soft_limit_share": 0.8
+}

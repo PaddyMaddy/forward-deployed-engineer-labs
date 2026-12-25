@@ -1,0 +1,26 @@
+{
+ "zero-shot": {
+  "text": "Network",
+  "in": 60,
+  "out": 2,
+  "s": 1.9
+ },
+ "role + format": {
+  "text": "{\"queue\": \"network\", \"priority\": 1, \"reason\": \"VPN outage\"}",
+  "in": 104,
+  "out": 20,
+  "s": 3.4
+ },
+ "few-shot": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for the office\"}",
+  "in": 210,
+  "out": 21,
+  "s": 4.8
+ },
+ "plan then answer": {
+  "text": "- VPN drops\n- Denver office\n{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN unstable\"}",
+  "in": 137,
+  "out": 35,
+  "s": 5.6
+ }
+}

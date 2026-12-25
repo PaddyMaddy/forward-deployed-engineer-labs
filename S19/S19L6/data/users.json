@@ -1,0 +1,5 @@
+{
+ "paddy@paddymaddy.com": {"name": "Paddy", "groups": ["all", "it"]},
+ "maddy@paddymaddy.com": {"name": "Maddy", "groups": ["all", "finance", "hr"]},
+ "contractor@example.com": {"name": "Contractor (sample)", "groups": ["all"]}
+}

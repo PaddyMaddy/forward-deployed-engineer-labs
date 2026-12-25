@@ -1,0 +1,12 @@
+# prod: highly available, protected, longer retention
+environment: prod
+account_alias: paddymaddy-prod
+region: us-east-1
+instance_type: m7g.large
+min_instances: 2
+max_instances: 6
+multi_az: true
+artifact_retention_days: 365
+log_retention_days: 90
+delete_protection: true
+budget_usd: 1200

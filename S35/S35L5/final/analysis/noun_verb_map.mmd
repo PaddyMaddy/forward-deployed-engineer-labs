@@ -1,0 +1,31 @@
+flowchart LR
+  N_Clinical_reviewer(["Clinical reviewer"])
+  N_Intake_coordinator(["Intake coordinator"])
+  N_Requesting_provider(["Requesting provider"])
+  N_PA_request["PA request"]
+  N_PA_request_form["PA request form"]
+  N_Service_codes["Service codes"]
+  N_Clinical_notes["Clinical notes"]
+  N_Policy["Policy"]
+  N_PA_required_list["PA-required list"]
+  N_Gold_card_list["Gold-card list"]
+  N_Request_for_information["Request for information"]
+  N_Determination_letter["Determination letter"]
+  N_Member["Member"]
+  N_Requesting_provider -->|request| N_PA_request
+  N_Requesting_provider -->|request| N_PA_request_form
+  N_Requesting_provider -->|request| N_Service_codes
+  N_Requesting_provider -->|request| N_Clinical_notes
+  N_Intake_coordinator -->|read| N_PA_request_form
+  N_Intake_coordinator -->|read| N_Service_codes
+  N_Intake_coordinator -->|read| N_Clinical_notes
+  N_Intake_coordinator -.->|check eligibility| N_Policy
+  N_Intake_coordinator -.->|check eligibility| N_Member
+  N_Intake_coordinator -.->|check PA list| N_PA_required_list
+  N_Intake_coordinator -.->|check PA list| N_Service_codes
+  N_Intake_coordinator -.->|check gold card| N_Gold_card_list
+  N_Intake_coordinator -.->|check gold card| N_Service_codes
+  N_Intake_coordinator -->|key| N_PA_request
+  N_Intake_coordinator -.->|send request for information| N_Request_for_information
+  N_Clinical_reviewer -->|decide| N_PA_request
+  N_Clinical_reviewer -->|decide| N_Determination_letter

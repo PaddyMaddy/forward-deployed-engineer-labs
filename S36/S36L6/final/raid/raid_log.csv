@@ -1,0 +1,8 @@
+type,id,title,description,owner,raised,due,probability,impact,status,response,linked
+Risk,R-01,Handwritten clinical notes,Extraction accuracy on handwritten notes is low,Paddy,2027-04-20,2027-05-14,4,3,Open,Escalation model; flag for coordinator; measure in PoC,
+Risk,R-02,Reviewers bypass the summary,Nurses keep reading full notes so decision time does not fall,Dr. Morgan Hayes (sample),2027-04-20,2027-06-11,3,3,Open,Co-design the summary; measure reviewer time,
+Risk,R-03,Wrong PA-list rule,A rule error closes a request as not needing PA,Utilization Management (sample),2027-04-20,2027-05-21,2,5,Open,Rules reviewed by Utilization Management; reviewer sees rule result and source clause,
+Assumption,A-01,PA list data,The PA-required list exists as data per plan,Utilization Management (sample),2027-04-20,2027-04-30,,,Open,Confirm export,
+Assumption,A-02,Same SOAP pattern,The UM module exposes a SOAP create service like ClaimRegistration,Casey Nguyen (sample),2027-04-20,2027-04-27,,,Open,Interface spec,D-01
+Dependency,D-01,Prior auth WSDL,Interface spec and test endpoint for the UM module,Casey Nguyen (sample),2027-04-20,2027-04-30,,,Open,,A-02
+Dependency,D-02,Reviewer roster time,Clinical reviewers label 200 requests for the golden set,Dr. Morgan Hayes (sample),2027-04-20,2027-05-07,,,Open,,

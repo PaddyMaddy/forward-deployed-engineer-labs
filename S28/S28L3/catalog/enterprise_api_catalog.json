@@ -1,0 +1,29 @@
+{
+  "_note": "How each enterprise system exposes data to an integration or AI app. Checked against official docs on 2026-11-30.",
+  "systems": [
+    {"system": "SAP S/4HANA Cloud", "catalogue": "SAP Business Accelerator Hub (api.sap.com)",
+     "apis": ["OData V2 / V4 services, e.g. API_BUSINESS_PARTNER, API_SALES_ORDER_SRV", "SOAP services", "BAPI / RFC (on-premise, through SAP Connector or SAP Integration Suite)", "IDoc (asynchronous documents)", "Business events (SAP Integration Suite, advanced event mesh / SAP Event Mesh)"],
+     "auth": "Sandbox: APIKey header. Real tenant: OAuth 2.0 / certificates through a communication arrangement", "try_it": "sandbox.api.sap.com with your hub API key"},
+    {"system": "Salesforce", "catalogue": "REST API Developer Guide, Object Reference; Workbench / Postman collection",
+     "apis": ["REST API (sObjects, SOQL /query, composite)", "Bulk API 2.0 for large loads", "Pub/Sub API (gRPC) for Change Data Capture and Platform Events", "Flow HTTP callouts for outbound webhooks"],
+     "auth": "OAuth 2.0 through an External Client App (client credentials or JWT bearer for server integrations)", "try_it": "Developer Edition org"},
+    {"system": "ServiceNow", "catalogue": "REST API Explorer inside the instance; developer.servicenow.com reference",
+     "apis": ["Table API /api/now/table/<table>", "Import Set API for staged loads", "Scripted REST APIs", "Outbound REST messages / Flow Designer actions for webhooks"],
+     "auth": "Basic auth for labs; OAuth 2.0 or mutual TLS for production integration users", "try_it": "Personal Developer Instance (availability not guaranteed: use the local mock)"},
+    {"system": "Oracle Fusion Cloud ERP", "catalogue": "Oracle Help Center REST API reference per pillar",
+     "apis": ["REST resources under /fscmRestApi/resources/<version>/", "Business events", "BI Publisher / BICC extracts for bulk data"],
+     "auth": "OAuth 2.0 or basic auth over HTTPS", "try_it": "needs a customer or partner environment"},
+    {"system": "Microsoft Dynamics 365 / Dataverse", "catalogue": "Dataverse Web API reference",
+     "apis": ["Dataverse Web API (OData v4) /api/data/v9.2/", "Webhooks and Azure Service Bus plug-ins", "Power Automate connectors"],
+     "auth": "Microsoft Entra ID OAuth 2.0 (app registration + application user)", "try_it": "Power Apps Developer Plan environment"},
+    {"system": "Workday", "catalogue": "Workday Community API documentation",
+     "apis": ["Workday Web Services (SOAP)", "Workday REST API", "Reports-as-a-Service (RaaS) custom report URLs"],
+     "auth": "Integration System User with OAuth 2.0 or WS-Security", "try_it": "needs a customer or partner tenant"},
+    {"system": "QuickBooks Online", "catalogue": "Intuit Developer: QuickBooks Online Accounting API reference",
+     "apis": ["REST resources /v3/company/<realmId>/<entity>", "Query endpoint with SQL-like statements (select * from Invoice)", "Webhooks for entity changes", "Change data capture (CDC) endpoint"],
+     "auth": "OAuth 2.0 (an app in the Intuit Developer portal)", "try_it": "free Intuit Developer account with a sandbox company"},
+    {"system": "Oracle NetSuite", "catalogue": "NetSuite Help Center: SuiteTalk REST Web Services",
+     "apis": ["REST record service /services/rest/record/v1/", "SuiteQL queries /services/rest/query/v1/suiteql", "SOAP web services (SuiteTalk)", "RESTlets (custom SuiteScript endpoints)"],
+     "auth": "OAuth 2.0 (or token-based authentication)", "try_it": "needs a NetSuite account (sandbox or partner)"}
+  ]
+}

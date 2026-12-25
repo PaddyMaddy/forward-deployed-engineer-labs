@@ -1,0 +1,7 @@
+type,id,title,description,owner,raised,due,probability,impact,status,response,linked
+Risk,R-01,BAA late,Signed BAA with US-only processing for the chosen model,Riley Bennett (sample),2026-12-15,2027-01-15,3,5,Closed,Confirmed Jan 12 (DEC-07),D-01
+Risk,R-03,Amount misreads,Smudged amounts and dropped decimal points,Paddy,2026-12-15,2027-02-12,3,5,Open,Cross-checks; amounts below 0.95 always reviewed,
+Risk,R-05,CoreClaims peak load,SOAP service slows at month-end peak,Casey Nguyen (sample),2026-12-15,2027-02-26,3,3,Open,Load test planned Feb 24,D-03
+Risk,R-07,Change resistance,Assistants fear job loss,Chris Walker (sample),2026-12-15,2027-03-01,3,4,Open,COO message on redeployment sent Feb 1,
+Issue,I-03,ServiceNow test instance,No ServiceNow test instance for the incident integration,Casey Nguyen (sample),2027-01-25,2027-02-03,,,Open,Use the mock ServiceNow API meanwhile,
+Dependency,D-04,Security review slot,CISO review before pilot go-live,Sam Carter (sample),2026-12-15,2027-03-10,,,Open,Booked for Mar 8,

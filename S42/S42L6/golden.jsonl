@@ -1,0 +1,10 @@
+{"q": "How do I reset my VPN profile?", "expect": "KB-101"}
+{"q": "The payroll export failed, how do I rerun it?", "expect": "KB-102"}
+{"q": "I did not get the invoice approval email", "expect": "KB-103"}
+{"q": "My laptop battery is swelling", "expect": "KB-104"}
+{"q": "My password reset link expired", "expect": "KB-105"}
+{"q": "How do I get access to a shared mailbox?", "expect": "KB-106"}
+{"q": "VPN profile is broken after the update", "expect": "KB-101"}
+{"q": "Rerun payroll export for yesterday", "expect": "KB-102"}
+{"q": "Who sends invoice approval emails?", "expect": "KB-103"}
+{"q": "How long does a password reset link last?", "expect": "KB-105"}

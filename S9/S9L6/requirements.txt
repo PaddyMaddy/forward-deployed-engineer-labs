@@ -1,0 +1,6 @@
+fastapi[standard]>=0.165
+pytest>=9.2
+pyjwt>=2.15
+pwdlib[argon2]>=0.4
+redis>=8.2
+fakeredis>=2.41

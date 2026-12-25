@@ -1,0 +1,13 @@
+number,title,priority,queue,status,assignee,opened_at
+INC0010001,Payroll export job failed overnight,2,Software,in_progress,Maddy,2026-11-29T22:10:00Z
+INC0010002,VPN drops every 10 minutes (sample),2,Network,new,,2026-11-30T08:05:00Z
+INC0010003,Invoice approval email not received,3,Inquiry,new,,2026-11-30T08:40:00Z
+INC0010004,Laptop battery swelling,1,Hardware,in_progress,Paddy,2026-11-30T07:55:00Z
+INC0010005,Password reset link expired,4,Access,resolved,Maddy,2026-11-28T10:00:00Z
+INC0010006,Warehouse scanner offline (sample),1,Hardware,new,,2026-11-30T09:12:00Z
+INC0010007,Shared drive quota warning,4,Software,on_hold,,2026-11-27T15:30:00Z
+INC0010008,CRM sync duplicates contacts (sample),3,Software,new,,2026-11-30T09:20:00Z
+INC0010009,Cannot join Wi-Fi in meeting room 4,3,Network,new,Paddy,2026-11-29T11:00:00Z
+INC0010010,New starter needs access to finance share,3,Access,new,,2026-11-30T06:30:00Z
+INC0010011,Printer offline on floor 3,4,Hardware,resolved,Paddy,2026-11-26T09:00:00Z
+INC0010012,MFA prompt loops on phone (sample),2,Access,new,,2026-11-30T09:40:00Z

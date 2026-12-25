@@ -1,0 +1,1 @@
+Internal note: do not share. (This file sits outside contracts/ to show that the tool cannot read it.)

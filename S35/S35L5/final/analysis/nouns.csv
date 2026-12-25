@@ -1,0 +1,11 @@
+noun,definition,system_of_record,owner,source
+PA request,A provider's request to approve a service before it is given,CoreClaims UM module,PA intake team,interview 2027-04-12
+PA request form,Standard request form filled by the provider,PA mailbox,PA intake team,shadowing 2027-04-13
+Service codes,CPT or HCPCS procedure codes and ICD-10 diagnosis codes of the request,PA mailbox,PA intake team,shadowing 2027-04-13
+Clinical notes,Treating clinician's notes supporting medical necessity,PA mailbox,Clinical reviewers,medical director note 2027-04-13
+Policy,The member's plan and coverage dates,PolicyAdmin,Underwriting,shadowing 2027-04-13
+PA-required list,CPT codes that need prior authorization under each plan,Printed list (2025) and the policy site,Utilization management,shadowing 2027-04-13
+Gold-card list,Providers exempt from PA for listed services,Excel sheet,Provider network team,shadowing 2027-04-13
+Request for information,Fax to the provider asking for missing or unclear items,PA mailbox,PA intake team,shadowing 2027-04-13
+Determination letter,Approval (full or partial) or denial sent to the provider and member,CoreClaims UM module,Medical directors,interview 2027-04-12
+Member,An insured person (member ID + date of birth),PolicyAdmin,Underwriting,shadowing 2027-04-13

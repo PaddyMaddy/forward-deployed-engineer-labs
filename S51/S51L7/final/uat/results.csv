@@ -1,0 +1,21 @@
+id,tester,date,result,defect
+UAT-01,Maddy,2026-12-08,pass,
+UAT-02,Maddy,2026-12-08,pass,
+UAT-03,Maddy,2026-12-08,pass,
+UAT-04,Adjuster A (sample),2026-12-08,pass,
+UAT-05,Adjuster A (sample),2026-12-08,pass,
+UAT-06,Adjuster A (sample),2026-12-08,pass,
+UAT-07,Contact center lead (sample),2026-12-09,pass,
+UAT-08,Contact center lead (sample),2026-12-09,pass,
+UAT-09,SIU analyst (sample),2026-12-09,pass,
+UAT-10,SIU analyst (sample),2026-12-09,pass,
+UAT-11,Finance (sample),2026-12-09,pass,
+UAT-12,Maddy,2026-12-10,pass,
+UAT-13,Maddy,2026-12-10,pass,
+UAT-14,Maddy,2026-12-10,pass,
+UAT-15,Security (sample),2026-12-10,pass,
+UAT-16,Maddy,2026-12-10,fail,DEF-007
+UAT-17,Adjuster A (sample),2026-12-11,fail,DEF-009
+UAT-18,Contact center lead (sample),2026-12-11,pass,
+UAT-19,Adjuster A (sample),2026-12-11,pass,
+UAT-20,Finance (sample),2026-12-11,pass,

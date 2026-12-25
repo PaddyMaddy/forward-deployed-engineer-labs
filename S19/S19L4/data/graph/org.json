@@ -1,0 +1,31 @@
+{
+ "nodes": [
+  {"id": "Paddy", "label": "Person", "role": "FDE lead"},
+  {"id": "Maddy", "label": "Person", "role": "Finance systems owner"},
+  {"id": "IT Service Desk", "label": "Team"},
+  {"id": "Finance Apps", "label": "Team"},
+  {"id": "Network", "label": "Team"},
+  {"id": "PaddyMaddy Connect VPN", "label": "System"},
+  {"id": "Finance Portal", "label": "System"},
+  {"id": "HR Portal", "label": "System"},
+  {"id": "ServiceNow", "label": "System"},
+  {"id": "KB-IT-001", "label": "Policy", "title": "VPN and remote access"},
+  {"id": "KB-IT-004", "label": "Policy", "title": "Incident priorities and SLAs"},
+  {"id": "KB-IT-009", "label": "Policy", "title": "Laptop refresh"},
+  {"id": "KB-FIN-001", "label": "Policy", "title": "Expense policy"},
+  {"id": "KB-HR-001", "label": "Policy", "title": "Leave policy"},
+  {"id": "KB-SEC-002", "label": "Policy", "title": "Passwords and MFA"}
+ ],
+ "edges": [
+  ["Paddy", "MEMBER_OF", "IT Service Desk"], ["Paddy", "MEMBER_OF", "Network"], ["Maddy", "MEMBER_OF", "Finance Apps"],
+  ["Paddy", "ON_CALL_FOR", "Network"], ["Maddy", "ON_CALL_FOR", "Finance Apps"], ["Paddy", "ON_CALL_FOR", "IT Service Desk"],
+  ["Network", "OWNS", "PaddyMaddy Connect VPN"], ["Finance Apps", "OWNS", "Finance Portal"],
+  ["IT Service Desk", "OWNS", "ServiceNow"], ["IT Service Desk", "OWNS", "HR Portal"],
+  ["Finance Portal", "DEPENDS_ON", "PaddyMaddy Connect VPN"], ["HR Portal", "DEPENDS_ON", "PaddyMaddy Connect VPN"],
+  ["Finance Portal", "DEPENDS_ON", "ServiceNow"],
+  ["KB-FIN-001", "GOVERNS", "Finance Portal"], ["KB-IT-001", "GOVERNS", "PaddyMaddy Connect VPN"],
+  ["KB-HR-001", "GOVERNS", "HR Portal"], ["KB-IT-009", "GOVERNS", "ServiceNow"], ["KB-IT-004", "GOVERNS", "ServiceNow"],
+  ["Paddy", "OWNS_POLICY", "KB-IT-001"], ["Paddy", "OWNS_POLICY", "KB-IT-004"], ["Paddy", "OWNS_POLICY", "KB-IT-009"],
+  ["Paddy", "OWNS_POLICY", "KB-SEC-002"], ["Maddy", "OWNS_POLICY", "KB-FIN-001"], ["Maddy", "OWNS_POLICY", "KB-HR-001"]
+ ]
+}

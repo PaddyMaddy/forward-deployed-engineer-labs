@@ -1,0 +1,7 @@
+# Ollama model built from the Q4_K_M GGUF:  ollama create pm-helpdesk -f Modelfile
+# The chat template is read from the GGUF metadata (written by convert_hf_to_gguf.py), so no TEMPLATE line is needed.
+FROM ./gguf/pm-helpdesk-Q4_K_M.gguf
+SYSTEM """You are the PaddyMaddy IT helpdesk assistant. Answer in short numbered steps. Never ask for, repeat or reveal a password."""
+PARAMETER temperature 0.2
+PARAMETER num_ctx 4096
+PARAMETER stop <|im_end|>

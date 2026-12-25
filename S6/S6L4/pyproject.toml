@@ -1,0 +1,19 @@
+[project]
+name = "paddymaddy-triage"
+version = "0.2.0"
+requires-python = ">=3.13"
+dependencies = ["mcp>=2.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.2", "ruff>=0.17", "pyyaml>=6.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+# Files on Windows drives mounted in WSL (and some unzip tools) look executable; that is not a code problem.
+ignore = ["EXE002"]

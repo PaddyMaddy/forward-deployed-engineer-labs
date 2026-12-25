@@ -1,0 +1,6 @@
+sqlalchemy>=2.1
+alembic>=1.20
+psycopg[binary]>=3.3
+pytest>=9.2
+# optional: tests also run on a temporary PostgreSQL
+embedded-postgres>=18.6

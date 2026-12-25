@@ -1,0 +1,16 @@
+{
+ "title": "PaddyMaddy helpdesk - GenAI",
+ "uid": "pm-helpdesk-genai",
+ "schemaVersion": 41,
+ "time": {"from": "now-1h", "to": "now"},
+ "panels": [
+  {"type": "timeseries", "title": "p95 model latency (s)", "gridPos": {"x": 0, "y": 0, "w": 12, "h": 8},
+   "targets": [{"expr": "histogram_quantile(0.95, sum by (le, gen_ai_request_model) (rate(gen_ai_client_operation_duration_seconds_bucket[5m])))", "legendFormat": "{{gen_ai_request_model}}"}]},
+  {"type": "timeseries", "title": "Tokens per minute", "gridPos": {"x": 12, "y": 0, "w": 12, "h": 8},
+   "targets": [{"expr": "sum by (gen_ai_token_type) (rate(gen_ai_client_token_usage_sum[5m])) * 60", "legendFormat": "{{gen_ai_token_type}}"}]},
+  {"type": "stat", "title": "Model call error rate", "gridPos": {"x": 0, "y": 8, "w": 8, "h": 6}, "fieldConfig": {"defaults": {"unit": "percentunit"}},
+   "targets": [{"expr": "sum(rate(gen_ai_client_operation_duration_seconds_count{error_type!=\"\"}[5m])) / sum(rate(gen_ai_client_operation_duration_seconds_count[5m]))"}]},
+  {"type": "timeseries", "title": "Requests by outcome", "gridPos": {"x": 8, "y": 8, "w": 16, "h": 6},
+   "targets": [{"expr": "sum by (outcome) (rate(helpdesk_requests_total[5m]))", "legendFormat": "{{outcome}}"}]}
+ ]
+}

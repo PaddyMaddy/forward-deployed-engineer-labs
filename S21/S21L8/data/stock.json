@@ -1,0 +1,3 @@
+{"LAP-STD-14": {"name": "Standard laptop 14-inch", "on_hand": 12, "reserved": 3},
+ "LAP-DEV-16": {"name": "Developer laptop 16-inch", "on_hand": 2, "reserved": 2},
+ "MON-27": {"name": "27-inch monitor", "on_hand": 40, "reserved": 5}}

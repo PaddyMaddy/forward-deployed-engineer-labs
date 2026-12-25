@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paddymaddy.com/contracts/partner/customer-page.v2.json",
+  "title": "One page of GET /v2/customers",
+  "type": "object",
+  "required": ["data", "next_cursor"],
+  "properties": {
+    "data": {"type": "array", "maxItems": 50, "items": {"$ref": "customer.v2.json"}},
+    "next_cursor": {"type": ["string", "null"]}
+  }
+}

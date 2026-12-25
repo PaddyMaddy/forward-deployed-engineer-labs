@@ -1,0 +1,28 @@
+key,value,unit,source
+claims_per_month,18000,claims,"Baseline report (CoreClaims 12-month report to confirm: A-01)"
+aht_baseline_min,14.0,min per claim,"Time-and-motion sample, 120 claims, Dec 8-9, 2026"
+stp_rate,0.60,share,"Target agreed at the scoping workshop, Dec 15, 2026"
+stp_check_min,2.0,min per claim,TO-BE notes: sample spot-check of straight-through claims
+review_min,7.0,min per claim,TO-BE notes: review of highlighted fields only
+error_rate_baseline,0.065,share,"QA sample, 400 claims, Nov 2026"
+error_rate_target,0.015,share,Target agreed at the scoping workshop
+rework_min,25,min per errored claim,QA sample
+hourly_cost_usd,36,USD per hour,"Finance (RAID A-05): $64,800 a year / 1,800 hours"
+input_tokens_per_claim,12000,tokens,Estimate: 6 pages of OCR text + prompt and schema; measure in the PoC
+output_tokens_per_claim,1000,tokens,Estimate: 38 fields as JSON with confidence and page
+escalation_rate,0.15,share,Estimate; PoC measures it (alert above 0.30)
+primary_input_usd_per_mtok,0.10,USD per million tokens,"Claude Haiku 5.5 price, platform.claude.com pricing, checked Nov 30, 2026"
+primary_output_usd_per_mtok,0.50,USD per million tokens,"Claude Haiku 5.5 price, checked Nov 30, 2026"
+escalation_input_usd_per_mtok,2.00,USD per million tokens,"Claude Sonnet 5.5 price, checked Nov 30, 2026"
+escalation_output_usd_per_mtok,10.00,USD per million tokens,"Claude Sonnet 5.5 price, checked Nov 30, 2026"
+infra_usd_month,12000,USD per month,"CMH cloud rate card (sample): compute + OCR 7,500; database + storage 2,200; monitoring 1,500; network 800"
+support_usd_month,15000,USD per month,PaddyMaddy support retainer after hypercare (sample)
+paddymaddy_fees_usd,182617,USD,model/estimate.py total (PERT expected effort x day rates)
+client_one_time_usd,150000,USD,"CMH internal (sample): integration 80,000; security review 40,000; training and change 30,000"
+contingency_rate,0.15,share of one-time,PaddyMaddy practice for a first deployment
+one_time_months,5,months,"Fees and one-time costs spread over months 1-5 (build, pilot go-live, hypercare)"
+go_live_month,5,month,"Pilot go-live Mar 22, 2027 = month 5 of the plan"
+support_start_month,6,month,Support retainer starts after hypercare
+discount_rate_annual,0.10,share,"CMH hurdle rate (Finance, sample)"
+horizon_months,36,months,Business case horizon
+adoption_ramp,0;0;0;0;0.2;0.35;0.4;0.6;0.8;0.95,share of claims through ClaimPilot by month,"Pilot at 40% of volume, then scale-out; 5% stays manual (exceptions)"

@@ -1,0 +1,8 @@
+Date,SubscriptionName,ResourceGroup,MeterCategory,CostInBillingCurrency,BillingCurrency,Tags
+2026-11-17,PaddyMaddy-Prod,rg-paddymaddy-prod,Azure OpenAI,4.20,USD,"{""Environment"": ""prod"",""Project"": ""paddymaddy-assistant""}"
+2026-11-18,PaddyMaddy-Prod,rg-paddymaddy-prod,Azure OpenAI,4.35,USD,"{""Environment"": ""prod"",""Project"": ""paddymaddy-assistant""}"
+2026-11-19,PaddyMaddy-Prod,rg-paddymaddy-prod,Storage,0.18,USD,"{""Environment"": ""prod"",""Project"": ""paddymaddy-assistant""}"
+2026-11-24,PaddyMaddy-Prod,rg-paddymaddy-prod,Azure OpenAI,4.40,USD,"{""Environment"": ""prod"",""Project"": ""paddymaddy-assistant""}"
+2026-11-25,PaddyMaddy-Prod,rg-paddymaddy-prod,Azure OpenAI,4.60,USD,"{""Environment"": ""prod"",""Project"": ""paddymaddy-assistant""}"
+2026-11-26,PaddyMaddy-Prod,rg-paddymaddy-prod,Storage,0.19,USD,"{""Environment"": ""prod"",""Project"": ""paddymaddy-assistant""}"
+2026-11-25,PaddyMaddy-Dev,rg-paddymaddy-dev,Virtual Machines,0.62,USD,"{""Environment"": ""dev"",""Project"": ""paddymaddy-assistant""}"

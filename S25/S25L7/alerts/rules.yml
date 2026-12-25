@@ -1,0 +1,26 @@
+# Prometheus alerting rules for the helpdesk service (load with rule_files: [alerts/rules.yml]).
+groups:
+  - name: pm-helpdesk-genai
+    rules:
+      - alert: LLMErrorRateHigh
+        expr: |
+          sum(rate(gen_ai_client_operation_duration_seconds_count{error_type!=""}[5m]))
+            / sum(rate(gen_ai_client_operation_duration_seconds_count[5m])) > 0.05
+        for: 5m
+        labels: {severity: page}
+        annotations: {summary: "More than 5% of model calls fail", runbook: "Check provider status; the router should be on the fallback"}
+      - alert: LLMLatencyP95High
+        expr: histogram_quantile(0.95, sum by (le) (rate(gen_ai_client_operation_duration_seconds_bucket{error_type=""}[5m]))) > 0.5
+        for: 10m
+        labels: {severity: ticket}
+        annotations: {summary: "p95 model latency above 0.5 s"}
+      - alert: LLMSpendBurn
+        expr: sum(increase(helpdesk_cost_USD_total[1h])) * 24 > 50
+        for: 15m
+        labels: {severity: page}
+        annotations: {summary: "Spend rate would exceed the 50 USD daily budget"}
+      - alert: AnswerQualityLow
+        expr: sum(rate(helpdesk_quality_score_sum[30m])) / sum(rate(helpdesk_quality_score_count[30m])) < 0.85
+        for: 30m
+        labels: {severity: ticket}
+        annotations: {summary: "Sampled answer quality below 0.85: check fallbacks, cache and the prompt version"}

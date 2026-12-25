@@ -1,0 +1,574 @@
+openapi: 3.2.0
+info:
+  title: ClaimPilot Intake API
+  version: 1.0.0
+  summary: Claims, review tasks and registration for AI-assisted claim intake (Cascade Mutual Health, sample).
+  description: |
+    Contract between the ingestor, the review workbench, the worker and the integration adapters.
+    All amounts are strings with two decimals in USD. Errors use Problem Details (RFC 9457).
+    Every write needs an `Idempotency-Key` (POST) or an `If-Match` ETag (decisions) so retries are safe.
+  contact:
+    name: PaddyMaddy forward deployed team
+    email: paddy@paddymaddy.com
+servers:
+  - url: https://claimpilot.cascade-mutual.example.com/api/v1
+    description: Production (sample)
+  - url: https://claimpilot-test.cascade-mutual.example.com/api/v1
+    description: Test (sample)
+security:
+  - entra: [claims.read]
+tags:
+  - name: claims
+    description: Claims received by ClaimPilot
+  - name: review
+    description: Human review of doubtful claims
+  - name: registration
+    description: Registration in CoreClaims (internal)
+  - name: health
+    description: Liveness and readiness probes
+paths:
+  /claims:
+    post:
+      operationId: submitClaim
+      tags: [claims]
+      summary: Submit a new claim with its documents
+      description: Called by the ingestor (one call per email thread or mailroom upload). Returns at once; processing is asynchronous.
+      security:
+        - entra: [claims.submit]
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [metadata, documents]
+              properties:
+                metadata:
+                  $ref: '#/components/schemas/SubmissionMetadata'
+                documents:
+                  type: array
+                  minItems: 1
+                  maxItems: 40
+                  items:
+                    type: string
+                    contentMediaType: application/pdf
+            encoding:
+              metadata:
+                contentType: application/json
+      responses:
+        '202':
+          description: Accepted for processing
+          headers:
+            Location:
+              description: URL of the new claim
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ClaimAccepted'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '409':
+          description: The Idempotency-Key was used before with a different request body
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '413':
+          description: More than 40 documents or 50 MB in total
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '429':
+          $ref: '#/components/responses/TooManyRequests'
+    get:
+      operationId: listClaims
+      tags: [claims]
+      summary: List claims, newest first
+      parameters:
+        - name: status
+          in: query
+          schema:
+            $ref: '#/components/schemas/ClaimStatus'
+        - name: received_after
+          in: query
+          schema:
+            type: string
+            format: date-time
+        - name: page_size
+          in: query
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 200
+            default: 50
+        - name: cursor
+          in: query
+          schema:
+            type: string
+      responses:
+        '200':
+          description: A page of claims
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ClaimPage'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+  /claims/{claimId}:
+    get:
+      operationId: getClaim
+      tags: [claims]
+      summary: Get one claim with its status, validations and registration
+      parameters:
+        - $ref: '#/components/parameters/ClaimId'
+      responses:
+        '200':
+          description: The claim
+          headers:
+            ETag:
+              description: Version of the claim, used with If-Match
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Claim'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '404':
+          $ref: '#/components/responses/NotFound'
+  /claims/{claimId}/extraction:
+    get:
+      operationId: getExtraction
+      tags: [claims]
+      summary: The extracted fields with confidence and source page
+      parameters:
+        - $ref: '#/components/parameters/ClaimId'
+      responses:
+        '200':
+          description: Extraction result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Extraction'
+        '404':
+          $ref: '#/components/responses/NotFound'
+  /review-tasks:
+    get:
+      operationId: listReviewTasks
+      tags: [review]
+      summary: Open review tasks for the signed-in reviewer
+      security:
+        - entra: [review.write]
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [open, in_progress, done]
+            default: open
+      responses:
+        '200':
+          description: Review tasks, oldest first
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/ReviewTask'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+  /review-tasks/{taskId}/decision:
+    post:
+      operationId: submitReviewDecision
+      tags: [review]
+      summary: Approve, correct, query or reject a doubtful claim
+      security:
+        - entra: [review.write]
+      parameters:
+        - name: taskId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: If-Match
+          in: header
+          required: true
+          description: ETag of the claim the reviewer looked at; stops two reviewers overwriting each other
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReviewDecision'
+      responses:
+        '200':
+          description: Decision recorded
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReviewTask'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '412':
+          description: The claim changed since the reviewer loaded it (ETag mismatch); reload and decide again
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+  /claims/{claimId}/registration:
+    post:
+      operationId: registerClaim
+      tags: [registration]
+      summary: Register a validated claim in CoreClaims (worker only)
+      security:
+        - entra: [claims.register]
+      parameters:
+        - $ref: '#/components/parameters/ClaimId'
+        - $ref: '#/components/parameters/IdempotencyKey'
+      responses:
+        '202':
+          description: Registration queued
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Registration'
+        '409':
+          description: Claim is not in status validated
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+    get:
+      operationId: getRegistration
+      tags: [registration]
+      summary: Registration result (CoreClaims claim number)
+      parameters:
+        - $ref: '#/components/parameters/ClaimId'
+      responses:
+        '200':
+          description: Registration
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Registration'
+        '404':
+          $ref: '#/components/responses/NotFound'
+  /health/live:
+    get:
+      operationId: liveness
+      tags: [health]
+      security: []
+      responses:
+        '200':
+          description: Process is alive
+  /health/ready:
+    get:
+      operationId: readiness
+      tags: [health]
+      security: []
+      responses:
+        '200':
+          description: Database, queue and Key Vault reachable
+        '503':
+          description: A dependency is not reachable
+components:
+  securitySchemes:
+    entra:
+      type: oauth2
+      description: Microsoft Entra ID. Users sign in with authorization code + PKCE; services use client credentials.
+      flows:
+        authorizationCode:
+          authorizationUrl: https://login.microsoftonline.com/00000000-0000-0000-0000-000000000000/oauth2/v2.0/authorize
+          tokenUrl: https://login.microsoftonline.com/00000000-0000-0000-0000-000000000000/oauth2/v2.0/token
+          scopes:
+            claims.read: Read claims
+            review.write: Decide review tasks
+        clientCredentials:
+          tokenUrl: https://login.microsoftonline.com/00000000-0000-0000-0000-000000000000/oauth2/v2.0/token
+          scopes:
+            claims.submit: Submit claims (ingestor)
+            claims.register: Register claims (worker)
+  parameters:
+    ClaimId:
+      name: claimId
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      description: Unique per logical request (the ingestor uses a hash of the email Message-ID); kept 7 days
+      schema:
+        type: string
+        minLength: 16
+        maxLength: 128
+  responses:
+    BadRequest:
+      description: The request is not valid
+      content:
+        application/problem+json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    Unauthorized:
+      description: Missing or invalid token
+      content:
+        application/problem+json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    NotFound:
+      description: No such claim or task
+      content:
+        application/problem+json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+    TooManyRequests:
+      description: Rate limit reached
+      headers:
+        Retry-After:
+          description: Seconds to wait
+          schema:
+            type: integer
+      content:
+        application/problem+json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+  schemas:
+    ClaimStatus:
+      type: string
+      enum: [received, extracting, needs_review, validated, registering, registered, deficient, rejected, failed]
+    Money:
+      type: object
+      required: [amount, currency]
+      properties:
+        amount:
+          type: string
+          pattern: '^[0-9]{1,10}\.[0-9]{2}$'
+          examples: ['48250.00']
+        currency:
+          type: string
+          const: USD
+    SubmissionMetadata:
+      type: object
+      required: [channel, received_at, source_reference]
+      properties:
+        channel:
+          type: string
+          enum: [email, mailroom_scan, portal]
+        received_at:
+          type: string
+          format: date-time
+        source_reference:
+          type: string
+          description: Email Message-ID or mailroom upload id
+        sender:
+          type: string
+          format: email
+    ClaimAccepted:
+      type: object
+      required: [claim_id, status]
+      properties:
+        claim_id:
+          type: string
+          format: uuid
+        status:
+          $ref: '#/components/schemas/ClaimStatus'
+    ExtractedField:
+      type: object
+      required: [name, value, confidence, critical, source]
+      properties:
+        name:
+          type: string
+          examples: [total_charges]
+        value:
+          type: [string, 'null']
+        confidence:
+          type: number
+          minimum: 0
+          maximum: 1
+        critical:
+          type: boolean
+        source:
+          type: object
+          required: [document_id, page]
+          properties:
+            document_id:
+              type: string
+              format: uuid
+            page:
+              type: integer
+              minimum: 1
+    Extraction:
+      type: object
+      required: [claim_id, model_id, prompt_version, fields]
+      properties:
+        claim_id:
+          type: string
+          format: uuid
+        model_id:
+          type: string
+          examples: [claude-haiku-5-5]
+        prompt_version:
+          type: string
+          examples: [extract_claim@3.2.0]
+        escalated:
+          type: boolean
+        fields:
+          type: array
+          items:
+            $ref: '#/components/schemas/ExtractedField'
+    Validation:
+      type: object
+      required: [rule_id, result]
+      properties:
+        rule_id:
+          type: string
+          examples: [BR-07]
+        result:
+          type: string
+          enum: [pass, fail, warn]
+        message:
+          type: string
+    Registration:
+      type: object
+      required: [claim_id, state]
+      properties:
+        claim_id:
+          type: string
+          format: uuid
+        state:
+          type: string
+          enum: [queued, registered, failed]
+        coreclaims_claim_no:
+          type: [string, 'null']
+          examples: [RC2027000123]
+        registered_at:
+          type: [string, 'null']
+          format: date-time
+    Claim:
+      type: object
+      required: [claim_id, status, channel, received_at]
+      properties:
+        claim_id:
+          type: string
+          format: uuid
+        status:
+          $ref: '#/components/schemas/ClaimStatus'
+        channel:
+          type: string
+          enum: [email, mailroom_scan, portal]
+        received_at:
+          type: string
+          format: date-time
+        policy_no:
+          type: [string, 'null']
+        claimed_amount:
+          $ref: '#/components/schemas/Money'
+        validations:
+          type: array
+          items:
+            $ref: '#/components/schemas/Validation'
+        registration:
+          $ref: '#/components/schemas/Registration'
+    ClaimPage:
+      type: object
+      required: [items]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/Claim'
+        next_cursor:
+          type: [string, 'null']
+    ReviewTask:
+      type: object
+      required: [task_id, claim_id, reason, status]
+      properties:
+        task_id:
+          type: string
+          format: uuid
+        claim_id:
+          type: string
+          format: uuid
+        reason:
+          type: string
+          enum: [low_confidence, rule_failed, schema_failed, duplicate_suspected, amount_threshold]
+        status:
+          type: string
+          enum: [open, in_progress, done, canceled]
+        decision:
+          type: [string, 'null']
+          enum: [approve, correct, query, reject, null]
+    ReviewDecision:
+      type: object
+      required: [decision]
+      properties:
+        decision:
+          type: string
+          enum: [approve, correct, query, reject]
+        corrections:
+          type: array
+          items:
+            type: object
+            required: [name, value]
+            properties:
+              name:
+                type: string
+              value:
+                type: string
+        reason:
+          type: string
+          maxLength: 500
+      allOf:
+        - if:
+            properties:
+              decision:
+                const: correct
+          then:
+            required: [corrections]
+        - if:
+            properties:
+              decision:
+                enum: [query, reject]
+          then:
+            required: [reason]
+    Problem:
+      type: object
+      description: Problem Details for HTTP APIs (RFC 9457)
+      required: [type, title, status]
+      properties:
+        type:
+          type: string
+          format: uri-reference
+        title:
+          type: string
+        status:
+          type: integer
+        detail:
+          type: string
+        instance:
+          type: string
+        errors:
+          type: array
+          items:
+            type: object
+            properties:
+              pointer:
+                type: string
+              detail:
+                type: string

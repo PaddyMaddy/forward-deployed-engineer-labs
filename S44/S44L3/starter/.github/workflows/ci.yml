@@ -1,0 +1,41 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+  id-token: write          # OIDC login to Azure, no stored secrets
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with: { dotnet-version: "11.0.x" }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: dotnet restore eShop.Catalog.slnx
+      - run: dotnet build eShop.Catalog.slnx -c Release --no-restore
+      - run: dotnet test eShop.Catalog.slnx -c Release --no-build
+      - name: Known vulnerabilities gate
+        run: |
+          mkdir -p out
+          dotnet list eShop.Catalog.slnx package --vulnerable --include-transitive --format json > out/vulnerable.json
+          python tools/cve_gate.py out/vulnerable.json --fail-on high
+  image:
+    needs: build-test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: azure/login@v3
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - run: az acr login --name ${{ vars.ACR_NAME }}
+      - uses: docker/build-push-action@v7
+        with:
+          context: .
+          push: true
+          tags: ${{ vars.ACR_NAME }}.azurecr.io/eshop-catalog:${{ github.sha }}

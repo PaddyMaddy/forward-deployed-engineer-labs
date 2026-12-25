@@ -1,0 +1,1 @@
+"""PaddyMaddy ticket API."""

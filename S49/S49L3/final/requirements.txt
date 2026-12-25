@@ -1,0 +1,9 @@
+langgraph>=1.2
+mcp>=2.3,<2.4
+httpx>=0.29
+fastapi>=0.165
+uvicorn>=0.55
+pytest>=9.2
+a2a-sdk[http-server]>=1.4
+agent-framework-core>=1.26
+pyyaml>=6.0

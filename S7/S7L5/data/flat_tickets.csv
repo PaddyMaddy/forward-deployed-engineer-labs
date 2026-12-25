@@ -1,0 +1,7 @@
+ticket_id,opened_on,customer_name,customer_state,customer_tier,contact_name,contact_email,tags,priority,hours_logged
+5001,2026-11-02,Acme Retail (sample),CO,gold,Dana Kim (sample),dana@example.com,vpn;urgent,P1,2.5
+5002,2026-11-02,Acme Retail (sample),CO,gold,Dana Kim (sample),DANA@example.com,email,P3,0.5
+5003,2026-11-03,Lone Star Foods (sample),TX,gold,Chris Walker (sample),chris@example.com,payroll,P2,1.0
+5004,2026-11-04,Great Lakes Parts (sample),IL,silver,Morgan Hayes (sample),morgan@example.com,laptop;hardware,P4,3.0
+5005,2026-11-05,Lone Star Foods (sample),TX,gold,Taylor Brooks (sample),taylor@example.com,vpn,P2,1.5
+5006,2026-11-06,Acme Retail (sample),CO,gold,Sam Ortiz (sample),sam@example.com,vpn;email,P3,0.75

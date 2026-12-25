@@ -1,0 +1,7 @@
+Policy number: PM-AUTO-2026-0077
+Vehicle: 1PMSAMPLE0B005678
+Date of loss: 2026-11-20
+Place: I-35 frontage road, Austin, TX
+What happened: A truck braked suddenly and my car hit it from behind. Front bumper, hood and radiator damaged.
+Repair estimate (USD): 14000
+Driver: Maddy (policyholder)

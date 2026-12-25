@@ -1,0 +1,6 @@
+{"id": "KB-101", "title": "Reset your VPN profile", "text": "Open the VPN client, remove the old profile and sign in again with single sign-on. The new profile is pushed within five minutes."}
+{"id": "KB-102", "title": "Payroll export rerun", "text": "If the nightly payroll export fails, fix the rejected record in the export log and rerun the export for the same business date."}
+{"id": "KB-103", "title": "Invoice approval emails", "text": "Invoice approval emails come from billing@paddymaddy.com. Check the junk folder and add the sender to safe senders."}
+{"id": "KB-104", "title": "Laptop battery swelling", "text": "Stop using a laptop with a swollen battery, power it off and raise a priority 1 hardware ticket for a replacement."}
+{"id": "KB-105", "title": "Password reset links", "text": "Password reset links expire after 30 minutes. Request a new link from the sign-in page and use it straight away."}
+{"id": "KB-106", "title": "Shared mailbox access", "text": "Ask the mailbox owner to approve access in the self-service portal. Access appears in Outlook within one hour."}

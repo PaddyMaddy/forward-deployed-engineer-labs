@@ -1,0 +1,28 @@
+# PaddyMaddy upgrade recipes for the legacy PetClinic (Java 8, Spring Boot 2.7.3).
+# Three steps, one reviewable commit each. Run with upgrade.sh (it passes this file as rewrite.configLocation).
+type: specs.openrewrite.org/v1beta/recipe
+name: com.paddymaddy.petclinic.Step1SpringBoot35
+displayName: "Step 1: Spring Boot 2.7 to 3.5 (Java 17, javax to jakarta, JUnit 4 to 5)"
+description: Community recipe that walks every Spring Boot 3.x minor in order. 3.5 is the last 3.x line.
+recipeList:
+  - org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_5
+---
+type: specs.openrewrite.org/v1beta/recipe
+name: com.paddymaddy.petclinic.Step2Java21
+displayName: "Step 2: Java 17 to 21 (LTS)"
+description: Sets java.version 21 and applies the Java 21 language and API migrations.
+recipeList:
+  - org.openrewrite.java.migrate.UpgradeToJava21
+---
+type: specs.openrewrite.org/v1beta/recipe
+name: com.paddymaddy.petclinic.Step3SpringBoot4
+displayName: "Step 3: Spring Boot 3.5 to 4.0, then the newest 4.x"
+description: >-
+  Spring Boot 3.5 open-source support ended 2026-06-30 and 4.0 ends 2026-12-31, so we do not stop at 4.0.
+  The OpenRewrite recipe (Moderne Source Available License) migrates the code to 4.0; the parent is then raised to the newest 4.x release (4.2 at the time of recording).
+recipeList:
+  - org.openrewrite.java.spring.boot4.UpgradeSpringBoot_4_0
+  - org.openrewrite.maven.UpgradeParentVersion:
+      groupId: org.springframework.boot
+      artifactId: spring-boot-starter-parent
+      newVersion: 4.x

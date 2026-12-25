@@ -1,0 +1,11 @@
+[
+ {"name": "list customer 1000100", "method": "GET", "path": "/api/invoices?customer=1000100"},
+ {"name": "list customer 1000101", "method": "GET", "path": "/api/invoices?customer=1000101"},
+ {"name": "list unknown customer", "method": "GET", "path": "/api/invoices?customer=9999999"},
+ {"name": "one invoice (Texas tax)", "method": "GET", "path": "/api/invoices/INV0091007"},
+ {"name": "one invoice (Washington tax)", "method": "GET", "path": "/api/invoices/INV0090954"},
+ {"name": "missing invoice", "method": "GET", "path": "/api/invoices/INV0000000"},
+ {"name": "missing parameter", "method": "GET", "path": "/api/invoices"},
+ {"name": "create valid invoice", "method": "POST", "path": "/api/invoices", "body": {"number": "INV0091100", "customerId": "1000102", "net": 999.99, "state": "WA", "dueDate": "2026-12-31"}},
+ {"name": "create invalid invoice", "method": "POST", "path": "/api/invoices", "body": {"number": "X1", "customerId": "", "net": -1, "state": "TX"}}
+]

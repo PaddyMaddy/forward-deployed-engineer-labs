@@ -1,0 +1,10 @@
+[
+ {"policy_no": "CMH-IND-2025-018842", "status": "active", "start": "2025-06-01", "end": "2027-05-31",
+  "members": [{"member_id": "M-018842-01", "dob": "1965-09-30"}, {"member_id": "M-018842-02", "dob": "1968-04-12"}]},
+ {"policy_no": "CMH-IND-2024-002211", "status": "active", "start": "2024-04-01", "end": "2027-03-31",
+  "members": [{"member_id": "M-002211-01", "dob": "1958-01-05"}, {"member_id": "M-002211-02", "dob": "1961-07-17"}]},
+ {"policy_no": "CMH-GRP-2026-000731", "status": "active", "start": "2026-04-01", "end": "2027-03-31", "rider_loaded": false,
+  "members": [{"member_id": "M-000731-14", "dob": "1990-11-23"}]},
+ {"policy_no": "CMH-IND-2023-104455", "status": "active", "start": "2023-10-15", "end": "2027-10-14",
+  "members": [{"member_id": "M-104455-01", "dob": "1985-02-02"}, {"member_id": "M-104455-02", "dob": "1983-06-14"}]}
+]

@@ -1,0 +1,39 @@
+{
+ "id": "as_is_priorauth",
+ "name": "Prior authorization intake, AS-IS (Cascade Mutual Health, sample)",
+ "lanes": [
+  {"id": "Lane_Provider", "name": "Requesting provider"},
+  {"id": "Lane_Coord", "name": "Intake coordinator"},
+  {"id": "Lane_Reviewer", "name": "Clinical reviewer / medical director"},
+  {"id": "Lane_Core", "name": "CoreClaims UM module"}
+ ],
+ "nodes": [
+  {"id": "Start_Request", "type": "startEvent", "name": "PA request faxed or sent via portal", "lane": "Lane_Provider", "col": 0},
+  {"id": "Task_Read", "type": "userTask", "name": "Read form, codes and notes (2.5 min)", "lane": "Lane_Coord", "col": 1},
+  {"id": "Gw_Complete", "type": "exclusiveGateway", "name": "Request complete?", "lane": "Lane_Coord", "col": 2},
+  {"id": "Task_Query", "type": "sendTask", "name": "Fax request for information (3.0 min)", "lane": "Lane_Coord", "col": 3, "dy": 45},
+  {"id": "Evt_Reply", "type": "intermediateCatchEvent", "event": "message", "name": "Provider replies (2-6 h)", "lane": "Lane_Provider", "col": 3},
+  {"id": "Task_Checks", "type": "userTask", "name": "Eligibility, PA-list and gold-card checks (3.5 min)", "lane": "Lane_Coord", "col": 3, "dy": -45},
+  {"id": "Task_Key", "type": "userTask", "name": "Key request in the UM module (3.5 min)", "lane": "Lane_Coord", "col": 4},
+  {"id": "Task_Number", "type": "serviceTask", "name": "Case number and nurse queue", "lane": "Lane_Core", "col": 5},
+  {"id": "Task_Review", "type": "userTask", "name": "Review notes against criteria (10-20 min)", "lane": "Lane_Reviewer", "col": 6},
+  {"id": "Gw_Decision", "type": "exclusiveGateway", "name": "Determination", "lane": "Lane_Reviewer", "col": 7},
+  {"id": "Task_Letter", "type": "sendTask", "name": "Send determination letter", "lane": "Lane_Coord", "col": 8},
+  {"id": "End_Decided", "type": "endEvent", "name": "Provider and member informed", "lane": "Lane_Provider", "col": 9}
+ ],
+ "flows": [
+  {"id": "F01", "from": "Start_Request", "to": "Task_Read"},
+  {"id": "F02", "from": "Task_Read", "to": "Gw_Complete"},
+  {"id": "F03", "from": "Gw_Complete", "to": "Task_Query", "name": "No (35%)"},
+  {"id": "F04", "from": "Task_Query", "to": "Evt_Reply"},
+  {"id": "F05", "from": "Evt_Reply", "to": "Task_Read"},
+  {"id": "F06", "from": "Gw_Complete", "to": "Task_Checks", "name": "Yes"},
+  {"id": "F07", "from": "Task_Checks", "to": "Task_Key"},
+  {"id": "F08", "from": "Task_Key", "to": "Task_Number"},
+  {"id": "F09", "from": "Task_Number", "to": "Task_Review"},
+  {"id": "F10", "from": "Gw_Decision", "to": "Task_Query", "name": "More information needed"},
+  {"id": "F11", "from": "Task_Review", "to": "Gw_Decision"},
+  {"id": "F12", "from": "Gw_Decision", "to": "Task_Letter", "name": "Approve, partial or deny (physician)"},
+  {"id": "F13", "from": "Task_Letter", "to": "End_Decided"}
+ ]
+}

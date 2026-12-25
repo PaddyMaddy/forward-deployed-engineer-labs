@@ -1,0 +1,5 @@
+id,title,scenario,severity,priority,status,found_on,closed_on,owner,triage_decision,root_cause
+PD-01,Summary contains a recommendation,PA-UAT-07,S1,P1,Closed,2027-06-07,2027-06-10,Paddy,Fix before cycle 2,Prompt allowed 'next steps'; output check added
+PD-02,PA-required list missing for 2 plans,PA-UAT-03,S2,P1,Closed,2027-06-07,2027-06-11,Lena (sample),Fix before cycle 2,Plan export incomplete
+PD-03,Intake-lead alert at 24 hours,PA-UAT-08,S2,P1,Closed,2027-06-08,2027-06-10,Marcus (sample),Fix before cycle 2,Threshold read from the wrong setting
+PD-04,Coordinator queue column order,PA-UAT-05,S4,P3,Deferred,2027-06-08,,Lena (sample),Defer: cosmetic,UI

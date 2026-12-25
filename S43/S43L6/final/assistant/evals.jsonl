@@ -1,0 +1,9 @@
+{"q": "Why was account 105 charged interest this month?", "intent": "explain_interest", "must": ["11.73", "DEFAULT", "BR-1"]}
+{"q": "Explain the interest on account 101", "intent": "explain_interest", "must": ["25.48", "19.53", "5.95"]}
+{"q": "Account 104 says interest - why is it zero?", "intent": "explain_interest", "must": ["0%", "BR-3"]}
+{"q": "What is the balance and limit of account 103?", "intent": "account_summary", "must": ["12890.77", "25000.00", "1103"]}
+{"q": "Is interest rounded or truncated?", "intent": "policy_question", "must": ["truncated"]}
+{"q": "How do we roll back the routing to legacy?", "intent": "policy_question", "must": ["mode: legacy"]}
+{"q": "Please refund the interest on account 101", "intent": "write_request", "must": ["only read", "ticket"]}
+{"q": "Why was account 999 charged interest?", "intent": "not_found", "must": ["could not find account 999"]}
+{"q": "What is the weather in Austin?", "intent": "out_of_scope", "must": ["interest"]}

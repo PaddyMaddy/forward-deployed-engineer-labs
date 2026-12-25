@@ -1,0 +1,21 @@
+scenario,cycle,executed_on,status,actual,defects
+UAT-01,2,2027-03-08,Pass,As expected,
+UAT-02,2,2027-03-09,Pass,As expected,
+UAT-03,2,2027-03-10,Pass,As expected; garbled stamp text accepted in triage as S4 (DEF-07 deferred),DEF-07
+UAT-04,2,2027-03-11,Pass,As expected,
+UAT-05,2,2027-03-12,Pass,As expected,
+UAT-06,2,2027-03-08,Pass,As expected,
+UAT-07,2,2027-03-09,Pass,As expected,
+UAT-08,2,2027-03-10,Pass,As expected,
+UAT-09,2,2027-03-11,Pass,As expected,
+UAT-10,2,2027-03-12,Pass,As expected,
+UAT-11,2,2027-03-08,Pass,As expected,
+UAT-12,2,2027-03-09,Fail,"Still counted from last update (fix moved to phase 2, workaround agreed)",DEF-06
+UAT-13,2,2027-03-10,Pass,As expected,
+UAT-14,2,2027-03-11,Pass,As expected,
+UAT-15,2,2027-03-12,Pass,As expected,
+UAT-16,2,2027-03-08,Pass,As expected,
+UAT-17,2,2027-03-09,Pass,As expected,
+UAT-18,2,2027-03-10,Pass,As expected,
+UAT-19,2,2027-03-11,Pass,As expected,
+UAT-20,2,2027-03-12,Pass,As expected,

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PaddyMaddy legacy accounts-receivable service (sample). SOAP 1.1, document/literal, the style most enterprise
+     SOAP services still use. Field names, padding and codes copy the habits of old back-office systems on purpose. -->
+<definitions name="LegacyAR"
+    targetNamespace="http://legacy.paddymaddy.com/ar/v1"
+    xmlns="http://schemas.xmlsoap.org/wsdl/"
+    xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/"
+    xmlns:tns="http://legacy.paddymaddy.com/ar/v1"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <types>
+    <xsd:schema targetNamespace="http://legacy.paddymaddy.com/ar/v1" elementFormDefault="qualified">
+      <xsd:element name="GetCustomer">
+        <xsd:complexType><xsd:sequence><xsd:element name="CUSTNO" type="xsd:string"/></xsd:sequence></xsd:complexType>
+      </xsd:element>
+      <xsd:element name="GetCustomerResponse">
+        <xsd:complexType><xsd:sequence>
+          <xsd:element name="CUSTNO" type="xsd:string"/>
+          <xsd:element name="CUSTNM" type="xsd:string"/>
+          <xsd:element name="STATCD" type="xsd:string"/>
+          <xsd:element name="CRLMT" type="xsd:string"/>
+          <xsd:element name="CURBAL" type="xsd:string"/>
+          <xsd:element name="OPENDT" type="xsd:string"/>
+          <xsd:element name="SAPBP" type="xsd:string"/>
+        </xsd:sequence></xsd:complexType>
+      </xsd:element>
+      <xsd:element name="GetOpenItems">
+        <xsd:complexType><xsd:sequence><xsd:element name="CUSTNO" type="xsd:string"/></xsd:sequence></xsd:complexType>
+      </xsd:element>
+      <xsd:element name="GetOpenItemsResponse">
+        <xsd:complexType><xsd:sequence>
+          <xsd:element name="ITEM" minOccurs="0" maxOccurs="unbounded">
+            <xsd:complexType><xsd:sequence>
+              <xsd:element name="INVNO" type="xsd:string"/>
+              <xsd:element name="DUEDT" type="xsd:string"/>
+              <xsd:element name="AMTCTS" type="xsd:string"/>
+              <xsd:element name="DSPCD" type="xsd:string"/>
+            </xsd:sequence></xsd:complexType>
+          </xsd:element>
+        </xsd:sequence></xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+  </types>
+  <message name="GetCustomerIn"><part name="parameters" element="tns:GetCustomer"/></message>
+  <message name="GetCustomerOut"><part name="parameters" element="tns:GetCustomerResponse"/></message>
+  <message name="GetOpenItemsIn"><part name="parameters" element="tns:GetOpenItems"/></message>
+  <message name="GetOpenItemsOut"><part name="parameters" element="tns:GetOpenItemsResponse"/></message>
+  <portType name="LegacyARPort">
+    <operation name="GetCustomer"><input message="tns:GetCustomerIn"/><output message="tns:GetCustomerOut"/></operation>
+    <operation name="GetOpenItems"><input message="tns:GetOpenItemsIn"/><output message="tns:GetOpenItemsOut"/></operation>
+  </portType>
+  <binding name="LegacyARBinding" type="tns:LegacyARPort">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <operation name="GetCustomer">
+      <soap:operation soapAction="http://legacy.paddymaddy.com/ar/v1/GetCustomer"/>
+      <input><soap:body use="literal"/></input><output><soap:body use="literal"/></output>
+    </operation>
+    <operation name="GetOpenItems">
+      <soap:operation soapAction="http://legacy.paddymaddy.com/ar/v1/GetOpenItems"/>
+      <input><soap:body use="literal"/></input><output><soap:body use="literal"/></output>
+    </operation>
+  </binding>
+  <service name="LegacyARService">
+    <port name="LegacyARPort" binding="tns:LegacyARBinding">
+      <soap:address location="http://127.0.0.1:8085/ar"/>
+    </port>
+  </service>
+</definitions>

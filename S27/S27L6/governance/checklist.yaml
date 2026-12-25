@@ -1,0 +1,41 @@
+# Governance checklist for the PaddyMaddy support copilot deployed at a customer (Acme Retail (sample), Austin TX, with staff in the EU).
+# status: done | partial | todo | n/a. must: true items block go-live unless done or n/a.
+# Facts checked 2026-11-30; legal text wins over this summary: confirm with the customer's counsel.
+system: "PaddyMaddy support copilot (RAG + tools: ticket lookup, email to staff)"
+items:
+  - {id: EU-1, framework: EU AI Act, must: true, status: done, owner: Paddy,
+     requirement: "Risk classification recorded: IT helpdesk assistant is not an Annex III high-risk use; no Art. 5 prohibited practice",
+     evidence: governance/risk_classification.md}
+  - {id: EU-2, framework: EU AI Act, must: true, status: done, owner: Paddy,
+     requirement: "Art. 50 transparency: users are told they are talking to an AI system (applies from 2 Aug 2026)",
+     evidence: governance/ui_disclosure.md}
+  - {id: EU-3, framework: EU AI Act, must: false, status: partial, owner: Maddy,
+     requirement: "Staff using the copilot have AI literacy training (Art. 4, applies since 2 Feb 2025)",
+     evidence: governance/training_plan.md}
+  - {id: EU-4, framework: EU AI Act, must: false, status: n/a, owner: Paddy,
+     requirement: "High-risk obligations (Annex III) would apply from 2 Dec 2027 after the Digital Omnibus; re-check if the use case changes (for example HR decisions)",
+     evidence: governance/risk_classification.md}
+  - {id: NIST-GOVERN, framework: NIST AI RMF 1.0 + GenAI Profile (AI 600-1), must: true, status: done, owner: Maddy,
+     requirement: "Roles, accountability and an incident process are defined (GOVERN)", evidence: governance/raci.md}
+  - {id: NIST-MAP, framework: NIST AI RMF 1.0 + GenAI Profile (AI 600-1), must: true, status: done, owner: Paddy,
+     requirement: "Context, users and data flows mapped (MAP)", evidence: governance/data_flow_record.yaml}
+  - {id: NIST-MEASURE, framework: NIST AI RMF 1.0 + GenAI Profile (AI 600-1), must: true, status: done, owner: Paddy,
+     requirement: "Quality and security measured before launch: eval gate and red-team run", evidence: evidence/eval_and_redteam.md}
+  - {id: NIST-MANAGE, framework: NIST AI RMF 1.0 + GenAI Profile (AI 600-1), must: true, status: done, owner: Maddy,
+     requirement: "Monitoring, alerts and rollback in production (MANAGE)", evidence: evidence/monitoring.md}
+  - {id: ISO-1, framework: ISO/IEC 42001:2023, must: false, status: partial, owner: Maddy,
+     requirement: "AI policy, AI risk assessment and AI system impact assessment documented in the AI management system", evidence: governance/raci.md}
+  - {id: DATA-1, framework: "Data protection (CCPA/CPRA, GDPR)", must: true, status: done, owner: Paddy,
+     requirement: "PII redacted before storage and logging; user ids pseudonymized", evidence: evidence/controls_check.json}
+  - {id: DATA-2, framework: "Data protection (CCPA/CPRA, GDPR)", must: true, status: done, owner: Paddy,
+     requirement: "Retention schedule enforced by a nightly job; legal hold respected", evidence: evidence/controls_check.json}
+  - {id: DATA-3, framework: "Data protection (CCPA/CPRA, GDPR)", must: true, status: done, owner: Paddy,
+     requirement: "Audit log is append-only and tamper-evident (hash chain verified)", evidence: evidence/controls_check.json}
+  - {id: SEC-1, framework: SOC 2 (customer requirement), must: true, status: done, owner: Maddy,
+     requirement: "Model provider's SOC 2 Type II report reviewed and zero data retention confirmed in the contract", evidence: vendor/provider_soc2_review.md}
+  - {id: RES-1, framework: Data residency, must: true, status: done, owner: Paddy,
+     requirement: "Model calls and storage stay in the customer's home region (US, us-east-1)", evidence: governance/data_flow_record.yaml}
+  - {id: HIPAA-1, framework: HIPAA, must: true, status: n/a, owner: Paddy,
+     requirement: "No PHI is processed (helpdesk only); a BAA would be needed before any PHI use", evidence: governance/risk_classification.md}
+  - {id: HUM-1, framework: Human oversight, must: true, status: done, owner: Maddy,
+     requirement: "Human approval for high-risk tool calls (refunds above 100 USD) by a different person", evidence: evidence/controls_check.json}

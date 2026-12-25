@@ -1,0 +1,5 @@
+id,date,from,feedback,type,decision,link
+FB-11,2027-02-19,Casey Nguyen (sample),Show the CoreClaims external reference on the claim screen,change,accepted,CP-33
+FB-12,2027-02-19,Chris Walker (sample),Kill switch should need a reason and notify the team leads,change,accepted,CP-34
+FB-13,2027-02-19,Dana Kim (sample),Review queue should show the reason in words,change,backlog,CP-35
+FB-14,2027-02-19,Alex Rivera (sample),When will reviewers see the page beside the field,question,answered: sprint 4 after the split,CP-21

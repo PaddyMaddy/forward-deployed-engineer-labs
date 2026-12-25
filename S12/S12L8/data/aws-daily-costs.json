@@ -1,0 +1,6 @@
+{
+  "dev":  {"Amazon Elastic Compute Cloud - Compute": [0.40, 0.41], "Amazon Relational Database Service": [0.55, 0.55], "Amazon Simple Storage Service": [0.03, 0.04]},
+  "test": {"Amazon Elastic Compute Cloud - Compute": [0.90, 2.10], "Amazon Relational Database Service": [0.55, 0.55], "Amazon Bedrock": [0.20, 1.80]},
+  "prod": {"Amazon Elastic Compute Cloud - Compute": [9.80, 9.90], "Amazon Relational Database Service": [12.40, 12.40], "Amazon Bedrock": [6.10, 16.80], "Amazon Simple Storage Service": [0.35, 0.38]},
+  "":     {"Amazon Elastic Compute Cloud - Compute": [0.00, 1.25]}
+}

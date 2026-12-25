@@ -1,0 +1,3 @@
+[
+ {"id": "vets-json", "path": "/vets", "accept": "application/json", "headers": {"X-Route-To": "vets-service"}}
+]

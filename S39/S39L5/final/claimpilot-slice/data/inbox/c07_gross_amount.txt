@@ -1,0 +1,20 @@
+=== document: claim_form page 1 ===
+CASCADE MUTUAL HEALTH (SAMPLE) - CLAIM SUBMISSION COVER SHEET
+Policy No: CMH-IND-2023-104455     Member ID: M-104455-01
+Patient Name: Diana Lopez (sample)   Birth Date: 02/02/1985
+Claimed Amount: $31,500.00
+Signature on file: yes
+=== document: itemized_bill page 2 ===
+UB-04 (CMS-1450) - SAMPLE
+LAKESIDE GENERAL HOSPITAL (SAMPLE)
+Austin, TX 78701   NPI: 1908372653
+Federal Tax No: 74-5550188   Type of Bill: 0111
+Patient Control No: LGH-IP-27-7781
+Admission Date: 02/12/2027   Discharge Date: 02/14/2027
+Rev 0120 room and board, 0250 pharmacy, 0300 laboratory, 0360 operating room (sample lines)
+Total Charges: $31,500.00
+Non-Covered Charges: $1,400.00
+=== document: discharge_summary page 3 ===
+Diagnosis and treatment as per attached summary (sample text).
+=== document: assignment_of_benefits page 4 ===
+ASSIGNMENT OF BENEFITS - signed by the patient (sample)

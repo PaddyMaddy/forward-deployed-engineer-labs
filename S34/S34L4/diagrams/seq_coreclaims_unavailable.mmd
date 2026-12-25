@@ -1,0 +1,26 @@
+sequenceDiagram
+    autonumber
+    participant W as Worker
+    participant API as Claims API (AP-03)
+    participant AD as Adapters (AP-05)
+    participant CC as CoreClaims
+    participant PQ as Parking queue
+    participant SN as ServiceNow
+    participant OPS as Ops dashboard (UX-02)
+    W->>API: registerClaim POST /claims/{id}/registration
+    API->>AD: register (status registering)
+    AD->>CC: ClaimRegistration
+    CC--xAD: timeout after 20 s
+    AD->>CC: retry 1 after 2 s, retry 2 after 8 s, retry 3 after 32 s
+    CC--xAD: still failing
+    AD->>AD: circuit breaker opens for 5 min (3 failures in 60 s)
+    AD->>PQ: park message (claim stays registering, no duplicate risk)
+    AD->>SN: create incident (correlation id = adapter + error class, one incident not 500)
+    OPS->>API: listClaims GET /claims?status=registering shows the backlog
+    Note over AD,CC: breaker half-open: one probe call every 5 min
+    AD->>CC: probe ClaimRegistration succeeds
+    AD->>PQ: replay parked messages at 10 per second
+    AD->>CC: ClaimRegistration (same external ref = claim_id, CoreClaims returns the existing number if already created)
+    CC-->>AD: claim number
+    AD->>API: status registered
+    AD->>SN: add work note and resolve incident

@@ -1,0 +1,228 @@
+openapi: 3.2.0
+info:
+  title: Policy Q&A API
+  version: 1.0.0
+  summary: Answers about one policy's plan document, with clause citations (Cascade Mutual Health, sample).
+servers:
+  - url: https://claimpilot.cascade-mutual.example.com/api/policy-qa/v1
+security:
+  - entra: [policyqa.ask]
+paths:
+  /questions:
+    post:
+      operationId: askPolicyQuestion
+      summary: Ask a question about one policy
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [policy_no, question]
+              properties:
+                policy_no:
+                  type: string
+                  examples: [CMH-FHS-2026-004512]
+                question:
+                  type: string
+                  minLength: 5
+                  maxLength: 500
+                claim_id:
+                  type: string
+                  format: uuid
+      responses:
+        '200':
+          description: Answer or not_found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Answer'
+        '400':
+          $ref: '#/components/responses/Problem'
+        '403':
+          $ref: '#/components/responses/Problem'
+  /policies/{policyNo}/clauses/{clauseId}:
+    get:
+      operationId: getClause
+      summary: Read one clause (product or rider) as it applies to the policy
+      parameters:
+        - name: policyNo
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: clauseId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: The clause
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Clause'
+        '404':
+          $ref: '#/components/responses/Problem'
+  /answers/{answerId}/feedback:
+    post:
+      operationId: submitAnswerFeedback
+      summary: Thumbs up or down with an optional comment
+      parameters:
+        - name: answerId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [rating]
+              properties:
+                rating:
+                  type: string
+                  enum: [up, down]
+                comment:
+                  type: string
+                  maxLength: 500
+      responses:
+        '204':
+          description: Saved
+  /index-jobs:
+    post:
+      operationId: startIndexJob
+      summary: Re-index one plan document or rider (admin)
+      security:
+        - entra: [policyqa.admin]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [document_uri]
+              properties:
+                document_uri:
+                  type: string
+      responses:
+        '202':
+          description: Job started
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/IndexJob'
+  /index-jobs/{jobId}:
+    get:
+      operationId: getIndexJob
+      summary: Status of an index job
+      security:
+        - entra: [policyqa.admin]
+      parameters:
+        - name: jobId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Job
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/IndexJob'
+components:
+  securitySchemes:
+    entra:
+      type: oauth2
+      flows:
+        authorizationCode:
+          authorizationUrl: https://login.microsoftonline.com/00000000-0000-0000-0000-000000000000/oauth2/v2.0/authorize
+          tokenUrl: https://login.microsoftonline.com/00000000-0000-0000-0000-000000000000/oauth2/v2.0/token
+          scopes:
+            policyqa.ask: Ask questions
+            policyqa.admin: Manage the index
+  responses:
+    Problem:
+      description: Problem Details (RFC 9457)
+      content:
+        application/problem+json:
+          schema:
+            type: object
+            required: [type, title, status]
+            properties:
+              type:
+                type: string
+              title:
+                type: string
+              status:
+                type: integer
+              detail:
+                type: string
+  schemas:
+    Citation:
+      type: object
+      required: [clause_id, document, page, quote]
+      properties:
+        clause_id:
+          type: string
+          examples: ['3.7']
+        document:
+          type: string
+        page:
+          type: integer
+        quote:
+          type: string
+    Answer:
+      type: object
+      required: [answer_id, status, citations, model_id, prompt_version]
+      properties:
+        answer_id:
+          type: string
+          format: uuid
+        status:
+          type: string
+          enum: [answered, not_found]
+        answer:
+          type: [string, 'null']
+        citations:
+          type: array
+          items:
+            $ref: '#/components/schemas/Citation'
+        model_id:
+          type: string
+        prompt_version:
+          type: string
+    Clause:
+      type: object
+      required: [clause_id, heading, text, source]
+      properties:
+        clause_id:
+          type: string
+        heading:
+          type: string
+        text:
+          type: string
+        source:
+          type: string
+          enum: [product, rider]
+        valid_from:
+          type: string
+          format: date
+    IndexJob:
+      type: object
+      required: [job_id, state]
+      properties:
+        job_id:
+          type: string
+          format: uuid
+        state:
+          type: string
+          enum: [queued, running, done, failed]
+        clauses_indexed:
+          type: integer

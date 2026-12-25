@@ -1,0 +1,8 @@
+{
+  "01": "registered",
+  "03": "under_review",
+  "04": "under_investigation",
+  "05": "payment_pending",
+  "06": "settled",
+  "07": "closed_without_payment"
+}

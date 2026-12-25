@@ -1,0 +1,21 @@
+# The classic Ingress API (networking.k8s.io/v1) is still part of Kubernetes, but it needs an Ingress controller.
+# The Ingress NGINX controller was retired in March 2026; if a cluster still uses Ingress, pick a maintained
+# controller (kubectl get ingressclass) and set its class below. New work in this course uses Gateway API instead.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: triage-ingress
+  namespace: paddymaddy-ai
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: triage.paddymaddy.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: triage-api
+                port:
+                  name: http

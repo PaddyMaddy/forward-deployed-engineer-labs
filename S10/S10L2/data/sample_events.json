@@ -1,0 +1,8 @@
+[
+  {"type": "incident.created", "timestamp": "2026-11-30T09:15:02Z",
+   "data": {"number": "INC0010101", "short_description": "VPN drops every 10 minutes (sample)", "priority": 2, "caller": "paddy@paddymaddy.com"}},
+  {"type": "incident.created", "timestamp": "2026-11-30T09:16:40Z",
+   "data": {"number": "INC0010103", "short_description": "Payroll export failed (sample)", "priority": 1, "caller": "maddy@paddymaddy.com", "simulate": "flaky"}},
+  {"type": "incident.created", "timestamp": "2026-11-30T09:18:11Z",
+   "data": {"number": "INC0010104", "short_description": "Printer offline on floor 3 (sample)", "priority": 4, "caller": "paddy@paddymaddy.com", "simulate": "down"}}
+]

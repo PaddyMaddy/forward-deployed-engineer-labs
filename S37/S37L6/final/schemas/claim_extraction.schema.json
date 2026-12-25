@@ -1,0 +1,180 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://paddymaddy.com/schemas/claim_extraction/3.2.0",
+ "title": "ClaimPilot extraction output",
+ "type": "object",
+ "required": [
+  "fields"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "fields": {
+   "type": "object",
+   "required": [
+    "policy_no",
+    "member_id",
+    "patient_name",
+    "admission_date",
+    "discharge_date",
+    "hospital_name",
+    "billing_npi",
+    "patient_control_no",
+    "total_charges",
+    "claimed_amount",
+    "tax_id",
+    "type_of_bill"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "policy_no": {
+     "$ref": "#/$defs/field"
+    },
+    "member_id": {
+     "$ref": "#/$defs/field"
+    },
+    "patient_name": {
+     "$ref": "#/$defs/field"
+    },
+    "admission_date": {
+     "$ref": "#/$defs/field"
+    },
+    "discharge_date": {
+     "$ref": "#/$defs/field"
+    },
+    "hospital_name": {
+     "$ref": "#/$defs/field"
+    },
+    "billing_npi": {
+     "$ref": "#/$defs/field"
+    },
+    "patient_control_no": {
+     "$ref": "#/$defs/field"
+    },
+    "total_charges": {
+     "$ref": "#/$defs/field"
+    },
+    "claimed_amount": {
+     "$ref": "#/$defs/field"
+    },
+    "tax_id": {
+     "$ref": "#/$defs/field"
+    },
+    "type_of_bill": {
+     "$ref": "#/$defs/field"
+    },
+    "subscriber_name": {
+     "$ref": "#/$defs/field"
+    },
+    "patient_relationship": {
+     "$ref": "#/$defs/field"
+    },
+    "patient_address": {
+     "$ref": "#/$defs/field"
+    },
+    "patient_zip": {
+     "$ref": "#/$defs/field"
+    },
+    "patient_dob": {
+     "$ref": "#/$defs/field"
+    },
+    "patient_sex": {
+     "$ref": "#/$defs/field"
+    },
+    "policy_type": {
+     "$ref": "#/$defs/field"
+    },
+    "employer_name": {
+     "$ref": "#/$defs/field"
+    },
+    "provider_city": {
+     "$ref": "#/$defs/field"
+    },
+    "provider_state": {
+     "$ref": "#/$defs/field"
+    },
+    "provider_zip": {
+     "$ref": "#/$defs/field"
+    },
+    "attending_npi": {
+     "$ref": "#/$defs/field"
+    },
+    "principal_diagnosis_code": {
+     "$ref": "#/$defs/field"
+    },
+    "other_diagnosis_codes": {
+     "$ref": "#/$defs/field"
+    },
+    "principal_procedure_code": {
+     "$ref": "#/$defs/field"
+    },
+    "revenue_codes": {
+     "$ref": "#/$defs/field"
+    },
+    "admission_type": {
+     "$ref": "#/$defs/field"
+    },
+    "admission_source": {
+     "$ref": "#/$defs/field"
+    },
+    "discharge_status": {
+     "$ref": "#/$defs/field"
+    },
+    "prior_auth_number": {
+     "$ref": "#/$defs/field"
+    },
+    "pharmacy_bill_total": {
+     "$ref": "#/$defs/field"
+    },
+    "lab_total": {
+     "$ref": "#/$defs/field"
+    },
+    "non_covered_charges": {
+     "$ref": "#/$defs/field"
+    },
+    "other_payer_name": {
+     "$ref": "#/$defs/field"
+    },
+    "other_payer_paid": {
+     "$ref": "#/$defs/field"
+    },
+    "documents_received": {
+     "$ref": "#/$defs/field"
+    }
+   }
+  },
+  "notes": {
+   "type": "string"
+  }
+ },
+ "$defs": {
+  "field": {
+   "type": "object",
+   "required": [
+    "value",
+    "confidence",
+    "page"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "confidence": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "page": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 1
+    }
+   }
+  }
+ }
+}

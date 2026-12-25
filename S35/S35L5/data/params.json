@@ -1,0 +1,11 @@
+{
+  "client": "Cascade Mutual Health (sample)",
+  "process": "Prior authorization intake",
+  "unit": "requests",
+  "claims_per_month": 6500,
+  "hourly_cost_usd": "40.00",
+  "hourly_cost_note": "$72,000 fully loaded per coordinator per year / 1,800 productive hours",
+  "tat_column": "decision_hours",
+  "tat_unit": "hours",
+  "sla": "24"
+}

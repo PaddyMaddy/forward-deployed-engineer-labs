@@ -1,0 +1,9 @@
+openai>=3.0
+anthropic>=2.0
+google-genai>=3.0
+tiktoken>=0.14
+pyyaml>=6.0
+torch>=2.15
+transformers>=5.0
+httpx>=0.28
+pytest>=9.0

@@ -1,0 +1,11 @@
+id,title,covers,priority,preconditions,steps,test_data,expected,tester
+PA-UAT-01,PA request picked up within 2 minutes at night,AC-01,P1,UAT environment ready,See UAT pack,PA-T-01,PA request picked up within 2 minutes at night,Jesse Ortiz (sample)
+PA-UAT-02,Fields with confidence and page,AC-02,P1,UAT environment ready,See UAT pack,PA-T-02,Fields with confidence and page,Jesse Ortiz (sample)
+PA-UAT-03,Service not on the plan's PA-required list is flagged,AC-03,P1,UAT environment ready,See UAT pack,PA-T-03,Service not on the plan's PA-required list is flagged,Jesse Ortiz (sample)
+PA-UAT-04,Missing clinical notes: request for information within 5 minutes,AC-04,P1,UAT environment ready,See UAT pack,PA-T-04,Missing clinical notes: request for information within 5 minutes,Jesse Ortiz (sample)
+PA-UAT-05,Coordinator sees only flagged requests,AC-05,P2,UAT environment ready,See UAT pack,PA-T-05,Coordinator sees only flagged requests,Jesse Ortiz (sample)
+PA-UAT-06,UM case created in the CoreClaims reviewer queue,AC-06,P1,UAT environment ready,See UAT pack,PA-T-06,UM case created in the CoreClaims reviewer queue,Jesse Ortiz (sample)
+PA-UAT-07,Reviewer summary has page references and no recommendation,AC-07,P1,UAT environment ready,See UAT pack,PA-T-07,Reviewer summary has page references and no recommendation,Jesse Ortiz (sample)
+PA-UAT-08,18-hour alert to the intake lead (expedited),AC-08,P1,UAT environment ready,See UAT pack,PA-T-08,18-hour alert to the intake lead (expedited),Jesse Ortiz (sample)
+PA-UAT-09,Kill switch to manual,AC-09,P1,UAT environment ready,See UAT pack,PA-T-09,Kill switch to manual,Jesse Ortiz (sample)
+PA-UAT-10,Gold-card provider for the service is flagged,PA-04,P2,UAT environment ready,See UAT pack,PA-T-10,Gold-card provider for the service is flagged,Jesse Ortiz (sample)

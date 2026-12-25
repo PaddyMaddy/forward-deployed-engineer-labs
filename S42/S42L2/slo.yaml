@@ -1,0 +1,16 @@
+# SLOs for the Ask PaddyMaddy answer API (service owner: PaddyMaddy FDE team)
+service: ask-paddymaddy
+window_days: 30
+slos:
+  - name: answer-availability
+    description: Answers that do not fail with a 5xx
+    sli: {route: /answer, good: 'code !~ "5.."', total: all}
+    objective: 0.995          # 99.5% -> 0.5% error budget
+  - name: answer-latency
+    description: Answers served in under 2 seconds
+    sli: {route: /answer, le_seconds: 2}
+    objective: 0.95
+alerting:                     # multiwindow, multi-burn-rate (Google SRE Workbook, "Alerting on SLOs")
+  - {severity: page,   long: 1h, short: 5m,  burn_rate: 14.4, budget_spent: 0.02}
+  - {severity: page,   long: 6h, short: 30m, burn_rate: 6,    budget_spent: 0.05}
+  - {severity: ticket, long: 3d, short: 6h,  burn_rate: 1,    budget_spent: 0.10}

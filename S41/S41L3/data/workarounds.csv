@@ -1,0 +1,16 @@
+id,engagement,client,date,area,workaround,hours,owner
+W01,ENG-01,Acme Retail (sample),2026-06-03,integration,"Wrote a script to page through ServiceNow Table API results because the connector stops at 10,000 rows",14,Paddy
+W02,ENG-01,Acme Retail (sample),2026-06-10,auth,"Hand-built SSO login with Entra ID for the internal assistant (OIDC code flow)",10,Maddy
+W03,ENG-01,Acme Retail (sample),2026-06-17,evals,"Built a spreadsheet of 60 golden questions and checked answers by hand before each release",9,Maddy
+W04,ENG-01,Acme Retail (sample),2026-06-24,documents,"Regex to strip headers and footers from scanned PDF policies before chunking",6,Paddy
+W05,ENG-02,Nordic Parts (sample),2026-07-08,integration,"Paged through ServiceNow incidents with sysparm_offset in a cron job; retries added after 429s",12,Paddy
+W06,ENG-02,Nordic Parts (sample),2026-07-15,integration,"SAP OData v2 sales orders: wrote a $skiptoken pager and a date filter by hand",11,Maddy
+W07,ENG-02,Nordic Parts (sample),2026-07-22,evals,"Copied the golden-question spreadsheet from ENG-01 and adapted it; graded answers by hand",8,Maddy
+W08,ENG-02,Nordic Parts (sample),2026-07-29,observability,"Added request ids and token counts to logs to explain a cost spike",5,Paddy
+W09,ENG-02,Nordic Parts (sample),2026-08-05,auth,"Entra ID app registration + group-based access for the back-office assistant",9,Paddy
+W10,ENG-03,Harbor Health (sample),2026-09-02,integration,"ServiceNow pagination again: offset loop plus backoff on 429",10,Maddy
+W11,ENG-03,Harbor Health (sample),2026-09-09,documents,"Header and footer stripping for scanned PDFs, new regex per template",7,Paddy
+W12,ENG-03,Harbor Health (sample),2026-09-16,evals,"Golden questions in a spreadsheet; asked two nurses to grade 40 answers",12,Maddy
+W13,ENG-03,Harbor Health (sample),2026-09-23,custom,"Converted the client's legacy fax-queue export into tickets (one-off format)",16,Paddy
+W14,ENG-03,Harbor Health (sample),2026-09-30,observability,"Token and latency logging per request to answer a CFO cost question",6,Paddy
+W15,ENG-03,Harbor Health (sample),2026-10-07,auth,"OIDC sign-in with Entra ID and role mapping for clinicians",8,Maddy

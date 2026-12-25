@@ -1,0 +1,5 @@
+fastapi>=0.165
+uvicorn>=0.55
+pydantic[email]>=2.14   # EmailStr needs email-validator
+pytest>=9.2
+httpx2>=2.14

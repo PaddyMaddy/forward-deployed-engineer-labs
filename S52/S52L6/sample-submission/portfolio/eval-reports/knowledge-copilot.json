@@ -1,0 +1,1 @@
+{"project": "knowledge-copilot", "kind": "RAG launch gate", "metrics": {"retrieval_recall": 1.0, "citation_accuracy": 1.0, "fact_presence": 1.0, "abstention_accuracy": 1.0, "acl_leaks": 0}, "gate": "PASS", "cases": 18}

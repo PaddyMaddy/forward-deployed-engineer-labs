@@ -1,0 +1,3 @@
+# Only the monolith jar is needed from this folder (monolith/Dockerfile)
+*
+!petclinic/target/spring-petclinic-2.7.3.jar

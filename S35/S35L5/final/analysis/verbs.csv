@@ -1,0 +1,9 @@
+verb,actor,nouns,system,frequency,source,tacit_rule
+request,Requesting provider,PA request; PA request form; Service codes; Clinical notes,PA mailbox,about 215 a day,interview 2027-04-12,
+read,Intake coordinator,PA request form; Service codes; Clinical notes,PA mailbox,every request,shadowing 2027-04-13,
+check eligibility,Intake coordinator,Policy; Member,PolicyAdmin,every request,shadowing 2027-04-13,Name mismatches are matched by member ID and date of birth
+check PA list,Intake coordinator,PA-required list; Service codes,Printed list,every request,shadowing 2027-04-13,CPT codes checked against the printed 2025 list from memory
+check gold card,Intake coordinator,Gold-card list; Service codes,Excel sheet,gold-card providers,shadowing 2027-04-13,Gold-card providers skip PA for listed services; the list is in one coordinator's spreadsheet
+key,Intake coordinator,PA request,CoreClaims UM module,every request,shadowing 2027-04-13,
+send request for information,Intake coordinator,Request for information,PA mailbox,about 35% of requests,shadowing 2027-04-13,Each coordinator words the fax from a personal template
+decide,Clinical reviewer,PA request; Determination letter,CoreClaims UM module,every complete request,medical director note 2027-04-13,

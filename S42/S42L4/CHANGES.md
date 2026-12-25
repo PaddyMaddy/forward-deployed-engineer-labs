@@ -1,0 +1,6 @@
+# Changes to these exercise files
+
+- `COMMANDS.md`: `MAX_CONCURRENCY=8 LARGE_MS=900 uvicorn app:app --port 9941` is now `$env:MAX_CONCURRENCY=8; $env:LARGE_MS=900; uvicorn app:app --port 9941`. Bash inline variables; Windows PowerShell 5.1 sets them with $env: (they stay set in that terminal).
+- `COMMANDS.md`: `MAX_CONCURRENCY=8 MODEL=small CACHE=memory uvicorn app:app --port 9941` is now `$env:MAX_CONCURRENCY=8; $env:MODEL='small'; $env:CACHE='memory'; uvicorn app:app --port 9941`. Bash inline variables; PowerShell syntax (text values need quotes, or PowerShell runs them as commands).
+- `COMMANDS.md`: `MAX_CONCURRENCY=8 MODEL=small CACHE=memory uvicorn app:app --port 9941 --workers 2` is now `$env:MAX_CONCURRENCY=8; $env:MODEL='small'; $env:CACHE='memory'; uvicorn app:app --port 9941 --workers 2`. Bash inline variables; PowerShell syntax.
+- `COMMANDS.md`: `pip install redis && REDIS_URL=redis://localhost:6379/0 CACHE=redis MODEL=small uvicorn app:app --port 9941 --workers 2` is now `pip install redis; $env:REDIS_URL='redis://localhost:6379/0'; $env:CACHE='redis'; $env:MODEL='small'; uvicorn app:app --port 9941 --workers 2`. && does not exist in Windows PowerShell 5.1, and bash inline variables; optional step, not shown in the video.

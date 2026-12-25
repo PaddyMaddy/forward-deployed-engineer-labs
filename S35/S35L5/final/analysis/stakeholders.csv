@@ -1,0 +1,8 @@
+name,role,organization,influence,interest,attitude,needs,concerns,engagement,paddymaddy_owner
+Taylor Brooks (sample),Prior Authorization Intake Lead (process owner),CMH,H,H,champion,Expedited decisions inside 24 hours; fewer chaser calls,Another portal providers will not use,Weekly check-in,Maddy
+Jesse Ortiz (sample),Intake Coordinator,CMH,L,H,supporter,Less retyping; a current PA-required list,Mistakes blamed on new staff,Pilot user,Paddy
+Dr. Morgan Hayes (sample),Medical Director Utilization Management,CMH,M,H,skeptic,Complete files with summaries,AI approving or denying,Review of summary samples,Paddy
+Alex Rivera (sample),Head of Claims Operations (sponsor),CMH,H,M,champion,CMS-0057-F timeframes met,Budget,Monthly steering,Maddy
+Provider office staff (sample),Staff sending PA requests,Network providers,L,H,neutral,Fast decisions; one channel,Changing how they submit,Two provider feedback calls,Maddy
+Casey Nguyen (sample),Head of IT Applications,CMH,H,M,supporter,Use existing CoreClaims interfaces,UM module load,Architecture review,Paddy
+Sam Carter (sample),CISO,CMH,H,M,neutral,Same controls as ClaimPilot,New data flows,Security review,Maddy

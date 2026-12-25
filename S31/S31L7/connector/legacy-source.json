@@ -1,0 +1,21 @@
+{
+  "name": "legacy-custmast",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "plugin.name": "pgoutput",
+    "database.hostname": "legacy-db",
+    "database.port": "5432",
+    "database.user": "postgres",
+    "database.password": "change-me-locally",
+    "database.dbname": "legacy",
+    "topic.prefix": "legacy",
+    "table.include.list": "legacy.custmast",
+    "slot.name": "custmast_slot",
+    "publication.autocreate.mode": "filtered",
+    "snapshot.mode": "initial",
+    "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "key.converter.schemas.enable": "false",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "false"
+  }
+}

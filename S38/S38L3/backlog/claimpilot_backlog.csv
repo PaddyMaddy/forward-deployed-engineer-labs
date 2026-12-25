@@ -1,0 +1,96 @@
+Work item ID,Work type,Summary,Description,Parent,Priority,Labels,Story point estimate
+1,Epic,Ingestion and classification,"Get every claim document in, stored once, classified",,High,claimpilot,
+2,Epic,Extraction and evals,Fields with confidence and page; eval gate in CI,,High,claimpilot,
+3,Epic,Rules and registration,"Business rules, PolicyAdmin, CoreClaims, deficiency emails",,High,claimpilot,
+4,Epic,Review workbench and dashboard,"People see only doubtful fields, beside the page",,High,claimpilot,
+5,Epic,Security and operations,"Sign-in, roles, logs without personal data, kill switch",,High,claimpilot,
+6,Story,Ingest the claims mailbox through Graph delta,"As an intake reviewer, I want every new claim email picked up within 5 minutes, so that no claim waits unseen in the mailbox.
+
+Acceptance criteria:
+- Given a new email with attachments When 5 minutes pass Then one claim exists with all documents (AC-01)",1,High,claimpilot,5
+7,Story,Ingest mailroom uploads,"As a mailroom clerk, I want scans I upload to be picked up like emails, so that mailed claims are not slower.
+
+Acceptance criteria:
+- Given a PDF in the upload folder When the poller runs Then a claim exists with channel mailroom_scan",1,Medium,claimpilot,3
+8,Story,Store PDFs once with sha256,"As an auditor, I want each document stored once with its hash, so that duplicates are visible and storage is clean.
+
+Acceptance criteria:
+- Given the same PDF twice in one claim When stored Then one document row exists",1,High,claimpilot,2
+9,Story,Classify documents,"As an intake reviewer, I want each document labeled by type, so that missing documents are found on day 0.
+
+Acceptance criteria:
+- Given an estimate statement When classified Then its type is estimate_statement (AC-02)",1,High,claimpilot,5
+10,Story,Run OCR in the CMH tenant,"As the CISO, I want OCR to run inside CMH's Azure tenant, so that no document leaves the region.
+
+Acceptance criteria:
+- Given a scanned page When OCR runs Then text with layout is stored and no call leaves East US",2,High,claimpilot,5
+11,Story,Extract fields with prompt v3 and schema validation,"As an intake reviewer, I want 38 fields filled with confidence and page, so that I stop retyping.
+
+Acceptance criteria:
+- Given a claim When extraction finishes Then every field has value or null, confidence and page (AC-03)
+- Given invalid JSON When validated Then one retry then review",2,Highest,claimpilot,8
+12,Story,Escalate low-confidence claims to the second model,"As the process owner, I want doubtful fields re-read by a stronger model once, so that fewer claims need people.
+
+Acceptance criteria:
+- Given a critical field below 0.90 When processed Then one escalation call is made",2,High,claimpilot,3
+13,Story,Run evals in CI with a release gate,"As the lead FDE, I want every prompt or model change scored on the golden set, so that quality cannot drop silently.
+
+Acceptance criteria:
+- Given a prompt change When CI runs Then the gate passes or blocks the merge",2,High,claimpilot,5
+14,Story,Export the golden set from the labelling sheet,"As the lead FDE, I want the 1,000 labeled claims as JSONL, so that evals use the same truth every time.
+
+Acceptance criteria:
+- Given the labelling sheet When exported Then golden.jsonl validates against the schema",2,Medium,claimpilot,3
+15,Story,Rules BR-01 to BR-07,"As the process owner, I want the first seven business rules enforced in code, so that tacit rules are applied the same way every time.
+
+Acceptance criteria:
+- Given the 10 rule cases When the engine runs Then each route matches",3,Highest,claimpilot,5
+16,Story,Rules BR-08 to BR-14,"As the process owner, I want the remaining rules enforced, so that duplicates, thresholds and formats are checked.
+
+Acceptance criteria:
+- Given a duplicate claim When processed Then reason duplicate_suspected",3,High,claimpilot,5
+17,Story,PolicyAdmin adapter,"As the rules engine, I want policy, member and coverage from PolicyAdmin, so that rules use live policy data.
+
+Acceptance criteria:
+- Given a policy number When looked up Then status, members and plan return within 10 s",3,High,claimpilot,3
+18,Story,CoreClaims registration with idempotency,"As an intake reviewer, I want clean claims registered with no duplicates even on retry, so that I never key a claim twice.
+
+Acceptance criteria:
+- Given a timeout and a retry When registration completes Then exactly one CoreClaims claim exists (AC-13)",3,Highest,claimpilot,8
+19,Story,ServiceNow incident when retries are exhausted,"As CMH IT, I want one incident per outage, updated on recovery, so that we are told once, not 500 times.
+
+Acceptance criteria:
+- Given CoreClaims down for 10 minutes When 20 claims fail Then one incident is open",3,Medium,claimpilot,3
+20,Story,Review queue,"As an intake reviewer, I want my open review tasks, oldest first, so that I work in the right order.
+
+Acceptance criteria:
+- Given 10 open tasks When I open the queue Then they are listed oldest first",4,High,claimpilot,3
+21,Story,Field beside the page,"As an intake reviewer, I want each doubtful field shown beside its page with the value highlighted, so that I check in seconds, not minutes.
+
+Acceptance criteria:
+- Given a low-confidence field When I open the claim Then the page is shown with the value highlighted (AC-07)",4,Highest,claimpilot,8
+22,Story,Review decisions with If-Match,"As an intake reviewer, I want to approve, correct, query or reject safely, so that two reviewers never overwrite each other.
+
+Acceptance criteria:
+- Given a stale ETag When I submit Then I get 412 and reload
+- Given reject without reason When I submit Then it is refused (AC-08)",4,High,claimpilot,5
+23,Story,Operations dashboard,"As a team lead, I want volumes, straight-through rate and queue age, so that I move people before the backlog grows.
+
+Acceptance criteria:
+- Given 10 claims in review When I open the dashboard Then the oldest age is shown (AC-12)",4,Medium,claimpilot,5
+24,Story,Entra ID sign-in and app roles,"As the CISO, I want users to sign in with SSO and MFA and act only within their role, so that access is controlled and audited.
+
+Acceptance criteria:
+- Given an ops_viewer When they try to decide Then 403",5,Highest,claimpilot,5
+25,Story,Structured logs with personal data redacted,"As the HIPAA Privacy Officer, I want no PHI in logs, so that we meet DR-07.
+
+Acceptance criteria:
+- Given a processed claim When logs are scanned Then no names, member IDs, SSNs or phone numbers appear",5,High,claimpilot,3
+26,Story,Kill switch to manual intake,"As the process owner, I want to switch intake back to manual with one setting, so that we can roll back in minutes.
+
+Acceptance criteria:
+- Given the switch is manual When a claim arrives Then it goes to the manual queue (AC-15)",5,High,claimpilot,2
+27,Story,Deficiency email from approved templates,"As a billing office (sample), I want to hear on day 0 what is missing, so that my claim is not delayed.
+
+Acceptance criteria:
+- Given a claim without an itemized bill When processed Then template DEF-02 is sent the same day (AC-05)",3,High,claimpilot,3

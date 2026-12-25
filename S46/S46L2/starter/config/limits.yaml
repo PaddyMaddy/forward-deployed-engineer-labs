@@ -1,0 +1,4 @@
+# Token-bucket rate limits per MCP server (calls per second, burst). Keep under the systems' own limits.
+servicenow: {rate: 2.0, burst: 5}
+sap: {rate: 2.0, burst: 5}
+soap_warranty: {rate: 1.0, burst: 3}

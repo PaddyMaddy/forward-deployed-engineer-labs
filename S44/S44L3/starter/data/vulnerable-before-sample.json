@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "parameters": "--vulnerable --include-transitive",
+  "sources": ["https://api.nuget.org/v3/index.json"],
+  "projects": [
+    {
+      "path": "src/eShop.Catalog.Web/eShop.Catalog.Web.csproj",
+      "frameworks": [
+        {
+          "framework": "net11.0",
+          "topLevelPackages": [
+            {"id": "Newtonsoft.Json", "requestedVersion": "12.0.1", "resolvedVersion": "12.0.1",
+             "vulnerabilities": [{"severity": "High", "advisoryurl": "https://github.com/advisories/GHSA-5crp-9r3c-p9vr"}]},
+            {"id": "log4net", "requestedVersion": "2.0.10", "resolvedVersion": "2.0.10",
+             "vulnerabilities": [{"severity": "Moderate", "advisoryurl": "https://github.com/advisories/GHSA-4f7c-pmjv-c25w"}]}
+          ]
+        }
+      ]
+    }
+  ]
+}

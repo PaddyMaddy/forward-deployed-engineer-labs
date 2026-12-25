@@ -1,0 +1,10 @@
+{
+ "intake_extract": {
+  "version": 3,
+  "sha256": "99c4bb37a88c1408"
+ },
+ "damage_assess": {
+  "version": 2,
+  "sha256": "b0b8368009aedcbf"
+ }
+}

@@ -1,0 +1,15 @@
+[project]
+name = "paddymaddy-servicedesk-data"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = ["sqlalchemy>=2.1", "alembic>=1.20", "psycopg[binary]>=3.3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+ignore = ["EXE002"]

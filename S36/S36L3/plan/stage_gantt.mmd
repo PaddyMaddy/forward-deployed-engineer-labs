@@ -1,0 +1,22 @@
+gantt
+    title ClaimPilot: PoC to production (sample)
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    excludes sunday
+    section Contract
+    SOW signed                      :milestone, m0, 2026-12-23, 0d
+    section PoC
+    Golden set and environments     :poc1, 2027-01-11, 10d
+    Extraction and rules offline    :poc2, after poc1, 12d
+    PoC go / no-go                  :milestone, m1, 2027-02-05, 0d
+    section Pilot build
+    Registration, workbench, dashboard :pb1, 2027-02-08, 12d
+    Deployment sprint (on site)     :pb2, 2027-02-22, 5d
+    UAT cycles 1 and 2              :pb3, 2027-03-01, 10d
+    Go / no-go                      :milestone, m2, 2027-03-17, 0d
+    section Pilot live
+    Go-live and hypercare           :pl1, 2027-03-22, 22d
+    KPI tracking (8 weeks)          :pl2, 2027-03-22, 48d
+    Steering decision               :milestone, m3, 2027-05-20, 0d
+    section Production
+    Scale-out to all regions        :pr1, 2027-05-24, 20d

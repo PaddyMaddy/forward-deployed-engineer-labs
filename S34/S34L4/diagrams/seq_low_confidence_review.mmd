@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    participant W as Worker
+    participant LLM1 as claude-haiku-5-5
+    participant LLM2 as claude-sonnet-5-5
+    participant API as Claims API (AP-03)
+    participant UI as Review workbench (UX-01)
+    actor R as Intake reviewer
+    W->>LLM1: extract_claim@3.2.0
+    LLM1-->>W: total_charges confidence 0.62 (smudged scan)
+    W->>LLM2: same prompt, escalation (one call only)
+    LLM2-->>W: total_charges confidence 0.81
+    W->>API: create review task (reason low_confidence), status needs_review
+    R->>UI: open the queue
+    UI->>API: listReviewTasks GET /review-tasks?status=open
+    UI->>API: getClaim GET /claims/{id} (ETag "7")
+    UI->>API: getExtraction GET /claims/{id}/extraction
+    UI-->>R: field beside page 2 of the itemized bill
+    R->>UI: correct total_charges to 48250.00
+    UI->>API: submitReviewDecision POST /review-tasks/{taskId}/decision (If-Match "7")
+    API-->>UI: 200 decision recorded, status validated
+    Note over API: correction stored as an eval case (AI-04)
+    API->>API: registerClaim, as in the happy path

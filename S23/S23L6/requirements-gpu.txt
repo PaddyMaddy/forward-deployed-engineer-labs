@@ -1,0 +1,8 @@
+# GPU pod (CUDA). PyTorch comes from the pod template; versions checked 2026-11-30
+transformers>=5.24
+trl>=1.19
+peft>=0.22
+datasets>=5.2
+accelerate>=1.16
+bitsandbytes>=0.50
+pyyaml>=6.0

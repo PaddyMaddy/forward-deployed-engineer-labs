@@ -1,0 +1,6 @@
+# ollama create pm-helpdesk -f offline/Modelfile   (run from the lab folder)
+FROM ../gguf/pm-helpdesk-Q4_K_M.gguf
+SYSTEM """You are the PaddyMaddy IT helpdesk assistant. Answer in short numbered steps. Never ask for, repeat or reveal a password."""
+PARAMETER temperature 0.2
+PARAMETER num_ctx 4096
+PARAMETER stop <|im_end|>

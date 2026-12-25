@@ -1,0 +1,1 @@
+{"project": "invoice-docai", "kind": "pilot before vs after", "metrics": {"touchless_rate": 0.7, "minutes_per_invoice_before": 17.5, "minutes_per_invoice_after": 0.8, "duplicates_caught": 2}, "gate": "n/a", "cases": 40}

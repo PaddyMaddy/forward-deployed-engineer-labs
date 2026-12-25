@@ -1,0 +1,11 @@
+id,area,finding,severity,recommendation,owner,due,status
+F-01,Agents and tools,Document text could carry instructions (prompt injection) aimed at the extraction model,High,Keep the model tool-less; wrap document text as data; schema validation; amount and date cross-checks; add 10 injection samples to the golden set,Paddy,2027-01-15,Open
+F-02,Model and hosting,BAA and US-only processing for the chosen model not yet signed,High,Obtain the signed BAA and contract clause by Jan 15, 2027; fallback to self-hosting (ADR-0002),Riley Bennett (sample),2027-01-15,Open
+F-03,Evaluation,No threshold defined for when the escalation model may replace the primary model,Medium,Both models must pass the same golden-set thresholds; record in AI specification,Paddy,2027-01-15,Open
+F-04,APIs and integration,A retry after a CoreClaims timeout could register the same claim twice,High,Send claim_id as external reference; CoreClaims returns the existing number for a repeat (confirmed with Casey Nguyen (sample)),Casey Nguyen (sample),2027-01-22,Open
+F-05,Security and privacy,Request logging in the API framework would log claimant names in URLs and bodies,Medium,Redaction filter in logging; no personal data in URLs; CI log-scan rule,Paddy,2027-01-29,Open
+F-06,Operations and cost,Long discharge summaries (80+ pages) could make single calls slow and costly,Medium,Page cap of 30 pages to the model; select pages by document type; token count before the call,Paddy,2027-01-29,Open
+F-07,Model and hosting,No plan for model deprecation,Low,Pin model ids; quarterly deprecation check in the operations review; eval before any switch,Maddy,2027-02-26,Open
+F-08,Operations and cost,Month-end peak not yet tested,Medium,Load test 1,600 sample claims at 400 per hour in the test environment,Paddy,2027-02-26,Open
+F-09,Retrieval (RAG),Phase-2 policy Q&A has no "not found" behavior specified,Low,Specify refusal and citation rules in ADR-0006 and the phase-2 eval set,Riley Bennett (sample),2027-03-31,Open
+F-10,Evaluation,Reviewer overrides are not measured,Medium,Track override rate per field as a KPI; feed corrections into the golden set weekly,Alex Rivera (sample),2027-02-12,Open

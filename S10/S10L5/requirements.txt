@@ -1,0 +1,7 @@
+fastapi>=0.165
+uvicorn>=0.55
+httpx>=0.29
+boto3>=1.44
+# tests
+pytest>=9.2
+moto[sqs]>=5.2

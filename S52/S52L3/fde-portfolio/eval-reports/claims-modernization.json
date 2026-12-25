@@ -1,0 +1,1 @@
+{"project": "claims-modernization", "kind": "AI spec launch thresholds", "metrics": {"route_accuracy": 1.0, "citation_accuracy": 1.0, "extraction_accuracy": 1.0, "fast_track_false_positives": 0}, "gate": "PASS", "cases": 20}

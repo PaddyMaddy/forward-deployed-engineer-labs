@@ -1,0 +1,16 @@
+# A bare Pod: fine for a first look, but nothing recreates it if it dies. Deployments do that (02-deployment.yaml).
+apiVersion: v1
+kind: Pod
+metadata:
+  name: triage-pod
+  namespace: paddymaddy-ai
+  labels:
+    app.kubernetes.io/name: triage-pod
+spec:
+  containers:
+    - name: api
+      image: paddymaddy/triage-api:1.0.0
+      imagePullPolicy: IfNotPresent
+      ports:
+        - name: http
+          containerPort: 8000

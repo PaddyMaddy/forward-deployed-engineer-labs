@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_as_is_priorauth" targetNamespace="https://paddymaddy.com/bpmn/as_is_priorauth" exporter="make_bpmn.py" exporterVersion="1.0">
+  <bpmn:collaboration id="Collaboration_as_is_priorauth">
+    <bpmn:participant id="Pool_as_is_priorauth" name="Prior authorization intake, AS-IS (Cascade Mutual Health, sample)" processRef="Process_as_is_priorauth" />
+  </bpmn:collaboration>
+  <bpmn:process id="Process_as_is_priorauth" name="Prior authorization intake, AS-IS (Cascade Mutual Health, sample)" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_as_is_priorauth">
+      <bpmn:lane id="Lane_Provider" name="Requesting provider">
+        <bpmn:flowNodeRef>Start_Request</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Evt_Reply</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Decided</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Coord" name="Intake coordinator">
+        <bpmn:flowNodeRef>Task_Read</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_Complete</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Query</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Checks</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Key</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Letter</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Reviewer" name="Clinical reviewer / medical director">
+        <bpmn:flowNodeRef>Task_Review</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_Decision</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Core" name="CoreClaims UM module">
+        <bpmn:flowNodeRef>Task_Number</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="Start_Request" name="PA request faxed or sent via portal">
+      <bpmn:outgoing>F01</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:userTask id="Task_Read" name="Read form, codes and notes (2.5 min)">
+      <bpmn:incoming>F01</bpmn:incoming>
+      <bpmn:incoming>F05</bpmn:incoming>
+      <bpmn:outgoing>F02</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="Gw_Complete" name="Request complete?">
+      <bpmn:incoming>F02</bpmn:incoming>
+      <bpmn:outgoing>F03</bpmn:outgoing>
+      <bpmn:outgoing>F06</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:sendTask id="Task_Query" name="Fax request for information (3.0 min)">
+      <bpmn:incoming>F03</bpmn:incoming>
+      <bpmn:incoming>F10</bpmn:incoming>
+      <bpmn:outgoing>F04</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:intermediateCatchEvent id="Evt_Reply" name="Provider replies (2-6 h)">
+      <bpmn:incoming>F04</bpmn:incoming>
+      <bpmn:outgoing>F05</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="Evt_Reply_def" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:userTask id="Task_Checks" name="Eligibility, PA-list and gold-card checks (3.5 min)">
+      <bpmn:incoming>F06</bpmn:incoming>
+      <bpmn:outgoing>F07</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="Task_Key" name="Key request in the UM module (3.5 min)">
+      <bpmn:incoming>F07</bpmn:incoming>
+      <bpmn:outgoing>F08</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:serviceTask id="Task_Number" name="Case number and nurse queue">
+      <bpmn:incoming>F08</bpmn:incoming>
+      <bpmn:outgoing>F09</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:userTask id="Task_Review" name="Review notes against criteria (10-20 min)">
+      <bpmn:incoming>F09</bpmn:incoming>
+      <bpmn:outgoing>F11</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="Gw_Decision" name="Determination">
+      <bpmn:incoming>F11</bpmn:incoming>
+      <bpmn:outgoing>F10</bpmn:outgoing>
+      <bpmn:outgoing>F12</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:sendTask id="Task_Letter" name="Send determination letter">
+      <bpmn:incoming>F12</bpmn:incoming>
+      <bpmn:outgoing>F13</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:endEvent id="End_Decided" name="Provider and member informed">
+      <bpmn:incoming>F13</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="F01" sourceRef="Start_Request" targetRef="Task_Read" />
+    <bpmn:sequenceFlow id="F02" sourceRef="Task_Read" targetRef="Gw_Complete" />
+    <bpmn:sequenceFlow id="F03" name="No (35%)" sourceRef="Gw_Complete" targetRef="Task_Query" />
+    <bpmn:sequenceFlow id="F04" sourceRef="Task_Query" targetRef="Evt_Reply" />
+    <bpmn:sequenceFlow id="F05" sourceRef="Evt_Reply" targetRef="Task_Read" />
+    <bpmn:sequenceFlow id="F06" name="Yes" sourceRef="Gw_Complete" targetRef="Task_Checks" />
+    <bpmn:sequenceFlow id="F07" sourceRef="Task_Checks" targetRef="Task_Key" />
+    <bpmn:sequenceFlow id="F08" sourceRef="Task_Key" targetRef="Task_Number" />
+    <bpmn:sequenceFlow id="F09" sourceRef="Task_Number" targetRef="Task_Review" />
+    <bpmn:sequenceFlow id="F10" name="More information needed" sourceRef="Gw_Decision" targetRef="Task_Query" />
+    <bpmn:sequenceFlow id="F11" sourceRef="Task_Review" targetRef="Gw_Decision" />
+    <bpmn:sequenceFlow id="F12" name="Approve, partial or deny (physician)" sourceRef="Gw_Decision" targetRef="Task_Letter" />
+    <bpmn:sequenceFlow id="F13" sourceRef="Task_Letter" targetRef="End_Decided" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_as_is_priorauth">
+    <bpmndi:BPMNPlane id="Plane_as_is_priorauth" bpmnElement="Collaboration_as_is_priorauth">
+      <bpmndi:BPMNShape id="Pool_as_is_priorauth_di" bpmnElement="Pool_as_is_priorauth" isHorizontal="true">
+        <dc:Bounds x="40" y="40" width="1790" height="720" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Provider_di" bpmnElement="Lane_Provider" isHorizontal="true">
+        <dc:Bounds x="70" y="40" width="1760" height="180" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Coord_di" bpmnElement="Lane_Coord" isHorizontal="true">
+        <dc:Bounds x="70" y="220" width="1760" height="180" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Reviewer_di" bpmnElement="Lane_Reviewer" isHorizontal="true">
+        <dc:Bounds x="70" y="400" width="1760" height="180" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Core_di" bpmnElement="Lane_Core" isHorizontal="true">
+        <dc:Bounds x="70" y="580" width="1760" height="180" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Start_Request_di" bpmnElement="Start_Request">
+        <dc:Bounds x="167" y="112" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Read_di" bpmnElement="Task_Read">
+        <dc:Bounds x="295" y="270" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Complete_di" bpmnElement="Gw_Complete" isMarkerVisible="true">
+        <dc:Bounds x="500" y="285" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Query_di" bpmnElement="Task_Query">
+        <dc:Bounds x="635" y="315" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Evt_Reply_di" bpmnElement="Evt_Reply">
+        <dc:Bounds x="677" y="112" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Checks_di" bpmnElement="Task_Checks">
+        <dc:Bounds x="635" y="225" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Key_di" bpmnElement="Task_Key">
+        <dc:Bounds x="805" y="270" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Number_di" bpmnElement="Task_Number">
+        <dc:Bounds x="975" y="630" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Review_di" bpmnElement="Task_Review">
+        <dc:Bounds x="1145" y="450" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Decision_di" bpmnElement="Gw_Decision" isMarkerVisible="true">
+        <dc:Bounds x="1350" y="465" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Letter_di" bpmnElement="Task_Letter">
+        <dc:Bounds x="1485" y="270" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Decided_di" bpmnElement="End_Decided">
+        <dc:Bounds x="1697" y="112" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="F01_di" bpmnElement="F01">
+        <di:waypoint x="203" y="130" />
+        <di:waypoint x="355" y="130" />
+        <di:waypoint x="355" y="270" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F02_di" bpmnElement="F02">
+        <di:waypoint x="415" y="310" />
+        <di:waypoint x="500" y="310" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F03_di" bpmnElement="F03">
+        <di:waypoint x="550" y="310" />
+        <di:waypoint x="592" y="310" />
+        <di:waypoint x="592" y="355" />
+        <di:waypoint x="635" y="355" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F04_di" bpmnElement="F04">
+        <di:waypoint x="755" y="355" />
+        <di:waypoint x="767" y="355" />
+        <di:waypoint x="767" y="130" />
+        <di:waypoint x="713" y="130" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F05_di" bpmnElement="F05">
+        <di:waypoint x="677" y="130" />
+        <di:waypoint x="355" y="130" />
+        <di:waypoint x="355" y="270" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F06_di" bpmnElement="F06">
+        <di:waypoint x="550" y="310" />
+        <di:waypoint x="592" y="310" />
+        <di:waypoint x="592" y="265" />
+        <di:waypoint x="635" y="265" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F07_di" bpmnElement="F07">
+        <di:waypoint x="755" y="265" />
+        <di:waypoint x="780" y="265" />
+        <di:waypoint x="780" y="310" />
+        <di:waypoint x="805" y="310" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F08_di" bpmnElement="F08">
+        <di:waypoint x="925" y="310" />
+        <di:waypoint x="1035" y="310" />
+        <di:waypoint x="1035" y="630" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F09_di" bpmnElement="F09">
+        <di:waypoint x="1095" y="670" />
+        <di:waypoint x="1205" y="670" />
+        <di:waypoint x="1205" y="530" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F10_di" bpmnElement="F10">
+        <di:waypoint x="1375" y="465" />
+        <di:waypoint x="1375" y="414" />
+        <di:waypoint x="695" y="414" />
+        <di:waypoint x="695" y="395" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F11_di" bpmnElement="F11">
+        <di:waypoint x="1265" y="490" />
+        <di:waypoint x="1350" y="490" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F12_di" bpmnElement="F12">
+        <di:waypoint x="1400" y="490" />
+        <di:waypoint x="1545" y="490" />
+        <di:waypoint x="1545" y="350" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F13_di" bpmnElement="F13">
+        <di:waypoint x="1605" y="310" />
+        <di:waypoint x="1715" y="310" />
+        <di:waypoint x="1715" y="148" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,20 @@
+=== document: claim_form page 1 ===
+CASCADE MUTUAL HEALTH (SAMPLE) - CLAIM SUBMISSION COVER SHEET
+Policy No: CMH-IND-2025-018842     Member ID: M-018842-02
+Patient Name: Linda Harris (sample)   Birth Date: 04/12/1968
+Claimed Amount: $50,550.00
+Signature on file: yes
+=== document: itemized_bill page 2 ===
+UB-04 (CMS-1450) - SAMPLE
+SUNRISE MEDICAL CENTER (SAMPLE)
+Denver, CO 80218   NPI: 1583920479
+Federal Tax No: 84-5550123   Type of Bill: 0111
+Patient Control No: SMC-IP-27-00451
+Admission Date: 03/02/2027   Discharge Date: 03/06/2027
+Rev 0120 room and board, 0250 pharmacy, 0300 laboratory, 0360 operating room (sample lines)
+Total Charges: $52,400.00
+Non-Covered Charges: $1,850.00
+=== document: discharge_summary page 3 ===
+Diagnosis and treatment as per attached summary (sample text).
+=== document: assignment_of_benefits page 4 ===
+ASSIGNMENT OF BENEFITS - signed by the patient (sample)

@@ -1,0 +1,9 @@
+langchain>=1.5
+langgraph>=1.2
+fastapi>=0.165
+httpx>=0.28
+pytest>=9.0
+# the alternative versions:
+openai-agents>=0.26
+claude-agent-sdk>=0.2.189
+mcp>=2.3

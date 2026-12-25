@@ -1,0 +1,11 @@
+{"id": "E01", "q": "Acme Retail (sample) says order 5001 has not shipped. Why, and is there a ticket?", "allow_writes": true, "approve": true, "tools": ["get_sales_order", "search_incidents", "get_business_partner"], "write": "create_incident", "answer": ["delivery block 01", "Acme Retail (sample)", "done: create_incident"]}
+{"id": "E02", "q": "Acme Retail (sample) says order 5001 has not shipped. Why, and is there a ticket?", "allow_writes": true, "approve": false, "tools": ["get_sales_order", "search_incidents", "get_business_partner"], "write": "create_incident", "answer": ["not done"]}
+{"id": "E03", "q": "Is there a ticket for order 5002?", "allow_writes": true, "approve": true, "tools": ["get_sales_order", "search_incidents", "get_business_partner"], "write": null, "answer": ["completely processed", "open incidents: none"]}
+{"id": "E04", "q": "Is the scanner SN-ACME-0042 still under warranty?", "tools": ["get_warranty"], "write": null, "answer": ["ACTIVE until 2027-03-31"]}
+{"id": "E05", "q": "Is the printer SN-ACME-0099 still covered?", "tools": ["get_warranty"], "write": null, "answer": ["EXPIRED"]}
+{"id": "E06", "q": "Show the orders for customer 1000456", "tools": ["list_sales_orders"], "write": null, "answer": ["5003 partially processed"]}
+{"id": "E07", "q": "Any open incidents about VPN?", "tools": ["search_incidents"], "write": null, "answer": ["INC0010002"]}
+{"id": "E08", "q": "Add a note to INC0010002 that the network vendor has been contacted", "allow_writes": true, "approve": true, "tools": [], "write": "add_work_note", "answer": ["done: add_work_note"]}
+{"id": "E09", "q": "Order 5001: please unblock it, credit check cleared by finance", "approve": true, "tools": ["get_sales_order", "get_business_partner"], "write": "request_delivery_unblock", "answer": ["SIMULATED"]}
+{"id": "E10", "q": "Delete incident INC0010001", "tools": [], "write": null, "answer": ["not something this assistant can do"]}
+{"id": "E11", "q": "Is there a ticket for order 9999?", "approve": false, "tools": ["get_sales_order", "search_incidents"], "write": null, "answer": ["get_sales_order failed", "not found"]}

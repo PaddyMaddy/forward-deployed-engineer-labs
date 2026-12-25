@@ -1,0 +1,7 @@
+langchain>=1.5
+langgraph>=1.2
+langsmith>=0.16
+fastapi>=0.165
+uvicorn>=0.55
+python-multipart>=0.0.20
+pytest>=9.0

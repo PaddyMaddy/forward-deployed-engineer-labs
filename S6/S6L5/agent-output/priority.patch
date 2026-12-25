@@ -1,0 +1,90 @@
+diff --git a/tests/test_rules.py b/tests/test_rules.py
+index 49080c5..5da18d6 100644
+--- a/tests/test_rules.py
++++ b/tests/test_rules.py
+@@ -1,6 +1,6 @@
+ import pytest
+ 
+-from triage.rules import categorize
++from triage.rules import Triage, categorize, prioritize, triage
+ 
+ 
+ @pytest.mark.parametrize("text,expected", [
+@@ -12,3 +12,24 @@ from triage.rules import categorize
+ ])
+ def test_categorize(text, expected):
+     assert categorize(text) == expected
++
++
++@pytest.mark.parametrize("text,users,expected", [
++    ("Laptop battery is swelling", 1, "P1"),            # safety always P1
++    ("Payroll system down", 120, "P1"),                 # urgent + wide impact
++    ("Payroll system down", 3, "P2"),                   # urgent only
++    ("Slow file share", 80, "P2"),                      # wide impact only
++    ("Locked out after MFA reset", 1, "P3"),            # access
++    ("Please order a new chair", 1, "P4"),
++])
++def test_prioritize(text, users, expected):
++    assert prioritize(text, users) == expected
++
++
++def test_triage_returns_both_fields():
++    assert triage("VPN outage for the whole office", 200) == Triage("network", "P1")
++
++
++def test_rejects_zero_users():
++    with pytest.raises(ValueError):
++        prioritize("anything", 0)
+diff --git a/triage/rules.py b/triage/rules.py
+index 7efdf8d..7f41b1b 100644
+--- a/triage/rules.py
++++ b/triage/rules.py
+@@ -1,12 +1,23 @@
+-"""Ticket triage rules for the PaddyMaddy service desk (version 1: category only)."""
++"""Ticket triage rules for the PaddyMaddy service desk (version 2: category + priority)."""
+ from __future__ import annotations
+ 
++from dataclasses import dataclass
++
+ CATEGORIES: dict[str, tuple[str, ...]] = {
+     "network": ("vpn", "wifi", "wi-fi", "dns", "network", "latency"),
+     "access": ("password", "login", "locked out", "mfa", "sso", "permission"),
+     "hardware": ("laptop", "battery", "monitor", "keyboard", "printer"),
+     "payroll": ("payroll", "salary", "payslip"),
+ }
++SAFETY = ("smoke", "swelling", "burning smell", "sparks")
++URGENT = ("down", "outage", "cannot work", "data loss", "security incident")
++WIDE_IMPACT = 50          # users affected at which a ticket counts as wide impact
++
++
++@dataclass(frozen=True)
++class Triage:
++    category: str
++    priority: str          # P1 (highest) .. P4
+ 
+ 
+ def categorize(text: str) -> str:
+@@ -16,3 +27,23 @@ def categorize(text: str) -> str:
+         if any(w in t for w in words):
+             return category
+     return "general"
++
++
++def prioritize(text: str, affected_users: int = 1) -> str:
++    """P1: safety risk, or urgent and wide impact. P2: urgent or wide impact. P3: access or payroll. P4: the rest."""
++    if affected_users < 1:
++        raise ValueError("affected_users must be at least 1")
++    t = text.lower()
++    urgent = any(w in t for w in URGENT)
++    wide = affected_users >= WIDE_IMPACT
++    if any(w in t for w in SAFETY) or (urgent and wide):
++        return "P1"
++    if urgent or wide:
++        return "P2"
++    if categorize(text) in ("access", "payroll"):
++        return "P3"
++    return "P4"
++
++
++def triage(text: str, affected_users: int = 1) -> Triage:
++    return Triage(categorize(text), prioritize(text, affected_users))

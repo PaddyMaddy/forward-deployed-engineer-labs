@@ -1,0 +1,6 @@
+# The real run on a GPU pod (Qwen3-1.7B, QLoRA SFT then DPO), about 20-30 minutes on one 24-48 GB GPU
+sft_config: config/sft_qwen3_lora.yaml
+dpo_config: config/dpo_qwen3_lora.yaml
+checks: prompts/behaviour_checks.jsonl
+max_new_tokens: 200
+out: outputs/lab

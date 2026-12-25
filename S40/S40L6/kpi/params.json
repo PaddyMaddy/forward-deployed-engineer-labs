@@ -1,0 +1,6 @@
+{"baseline": {"aht_min": "14.0", "error_rate": "0.065", "tat_p90_days": "5.0"},
+ "targets": {"aht_min": "5.0", "error_rate": "0.015", "tat_p90_days": "1.0", "satisfaction": "4.0"},
+ "hourly_cost_usd": "36", "rework_min": "25",
+ "pilot_run_cost_usd_per_week": "4000",
+ "business_case_weekly_benefit_usd_at_pilot": "11200",
+ "note": "Business case months 5-7 assumed 20-40% of all CMH volume through ClaimPilot; the pilot is 40% of volume. Planned weekly benefit for 7,200 claims a month at 40% adoption in month 7: 18,000 x 0.40 x $6.75 / 4.33 weeks = $11,224, rounded to $11,200 per week."}

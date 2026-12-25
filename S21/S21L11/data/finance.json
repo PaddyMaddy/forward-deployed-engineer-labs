@@ -1,0 +1,4 @@
+{"budgets": {"IT": {"year": 2026, "total_usd": 250000, "spent_usd": 188000}},
+ "catalog": {"LAP-DEV-16": {"name": "Developer laptop 16-inch", "unit_price_usd": 3200, "vendor": "Summit Parts (sample)"},
+             "LAP-STD-14": {"name": "Standard laptop 14-inch", "unit_price_usd": 1450, "vendor": "Acme Retail (sample)"}},
+ "approval_limit_usd": 5000}

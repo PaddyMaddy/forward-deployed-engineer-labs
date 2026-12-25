@@ -1,0 +1,5 @@
+{"id": "KB-101", "title": "VPN reset steps", "groups": ["all-staff"], "text": "To reset the VPN profile, remove it in the client and sign in again with SSO. VPN drops every 10 minutes usually mean an expired profile."}
+{"id": "KB-102", "title": "Payroll export rerun", "groups": ["finance"], "text": "When the payroll export fails, fix the failed record and rerun the export for the same day. Payroll files are confidential."}
+{"id": "HR-201", "title": "Salary bands 2027 (sample)", "groups": ["hr"], "text": "Salary bands for 2027: band B1 to B6. Payroll and salary data is visible to HR only."}
+{"id": "SUP-301", "title": "Support escalation matrix", "groups": ["support", "finance"], "text": "Escalate payroll export failures to Finance Operations within 2 hours. VPN issues go to the Network team."}
+{"id": "FIN-401", "title": "Invoice approval limits (sample)", "groups": ["finance"], "text": "Invoices above 25,000 need two approvers. The approval email is sent by the AP workflow."}

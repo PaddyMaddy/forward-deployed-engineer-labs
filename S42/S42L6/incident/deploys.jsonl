@@ -1,0 +1,3 @@
+{"time_utc": "2026-11-24T08:05:00Z", "release": "v42", "by": "Maddy", "change": "prompt wording only"}
+{"time_utc": "2026-11-30T09:42:00Z", "release": "v43", "by": "Paddy", "change": "retrieval: bigger chunks, stricter score threshold, body-only index"}
+{"time_utc": "2026-11-30T10:03:00Z", "release": "-", "by": "provider status page", "change": "model provider: elevated 429 rate limiting in one region"}

@@ -1,0 +1,15 @@
+# PromQL used by the dashboard (metric names as the OpenTelemetry Prometheus exporter writes them: dots become
+# underscores, the unit "s" becomes _seconds, curly-brace units like {token} are dropped, counters end in _total)
+
+# p95 model-call latency by model, last 5 minutes
+histogram_quantile(0.95, sum by (le, gen_ai_request_model) (rate(gen_ai_client_operation_duration_seconds_bucket[5m])))
+
+# tokens per minute by type (input / output)
+sum by (gen_ai_token_type) (rate(gen_ai_client_token_usage_sum[5m])) * 60
+
+# share of model calls that failed, by error type
+sum by (error_type) (rate(gen_ai_client_operation_duration_seconds_count{error_type!=""}[5m]))
+  / ignoring(error_type) group_left sum(rate(gen_ai_client_operation_duration_seconds_count[5m]))
+
+# requests by outcome
+sum by (outcome) (rate(helpdesk_requests_total[5m]))

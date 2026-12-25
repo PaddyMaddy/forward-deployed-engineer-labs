@@ -1,0 +1,18 @@
+# Service level objectives for the support platform (agreed with the client; reviewed monthly).
+service: support-api
+slos:
+  - name: availability
+    sli: share of API requests that do not end with HTTP 5xx
+    objective: 0.995            # 30-day error budget: 0.5% (about 3.6 hours of full outage)
+    window: 30d
+  - name: first-token-latency
+    sli: share of /stream requests whose first token arrives within 1.5 s
+    objective: 0.95
+    window: 30d
+  - name: workflow-freshness
+    sli: share of workflow events processed within 60 s of being published
+    objective: 0.99
+    window: 30d
+alerting:                       # multi-window, multi-burn-rate (Google SRE workbook)
+  page:   {burn_rate: 14.4, long_window: 1h, short_window: 5m}
+  ticket: {burn_rate: 6,    long_window: 6h, short_window: 30m}

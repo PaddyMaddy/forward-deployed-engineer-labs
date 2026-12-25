@@ -1,0 +1,19 @@
+# Data-flow record (record of processing) for the support copilot
+system: PaddyMaddy support copilot
+controller: Acme Retail (sample), Austin TX
+processor: PaddyMaddy (operates the copilot)
+home_region: us-east-1     # every flow must stay in this cloud region (customer requirement)
+purpose: Answer staff IT questions and route tickets
+legal_basis: internal IT support for staff; CCPA/CPRA notice at collection given to California employees; GDPR legitimate interest for EU staff
+data_subjects: [customer staff in the US and the EU]
+flows:
+  - {id: F1, from: staff browser, to: copilot API, data: [question text, staff email], region: us-east-1, protection: [TLS 1.3, SSO]}
+  - {id: F2, from: copilot API, to: model provider, data: [redacted question, retrieved KB text], region: us-east-1, protection: [PII redaction, zero data retention contract], subprocessor: true}
+  - {id: F3, from: copilot API, to: conversation store, data: [redacted question, answer, pseudonymized user id], region: us-east-1, protection: [encryption at rest, RLS per tenant]}
+  - {id: F4, from: copilot API, to: audit log, data: [actor, action, resource, pseudonymized ids], region: us-east-1, protection: [append-only, hash chain]}
+  - {id: F5, from: copilot API, to: ticket system, data: [ticket id, summary], region: us-east-1, protection: [scoped API token]}
+retention:            # must match config/retention.yaml (build_record.py checks it)
+  chat: 30
+  ticket_link: 365
+  audit: 400
+dpia_needed: false    # no high-risk processing; re-assess if the copilot starts using HR or health data

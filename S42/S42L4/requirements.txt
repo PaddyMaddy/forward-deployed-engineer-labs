@@ -1,0 +1,7 @@
+fastapi>=0.165
+uvicorn>=0.55
+pydantic>=2.14
+httpx>=0.28
+prometheus-client>=0.26
+pytest>=9.0
+# optional, only with REDIS_URL: redis>=7.0

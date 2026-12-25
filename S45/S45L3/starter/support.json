@@ -1,0 +1,17 @@
+{
+ "checked": "2026-12-01",
+ "sources": {
+  "spring-boot": "https://spring.io/projects/spring-boot#support (api.spring.io/projects/spring-boot/generations)",
+  "java": "https://adoptium.net/support/ (Eclipse Temurin release roadmap)",
+  "postgres": "https://www.postgresql.org/support/versioning/",
+  "mysql": "https://www.mysql.com/support/eol-notice.html"
+ },
+ "spring-boot": {
+  "2.7": {"oss_end": "2023-06-30"}, "3.0": {"oss_end": "2023-12-31"}, "3.1": {"oss_end": "2024-06-30"},
+  "3.2": {"oss_end": "2024-12-31"}, "3.3": {"oss_end": "2025-06-30"}, "3.4": {"oss_end": "2025-12-31"},
+  "3.5": {"oss_end": "2026-06-30"}, "4.0": {"oss_end": "2026-12-31"}, "4.1": {"oss_end": "2027-07-31"},
+  "4.2": {"oss_end": "2027-12-31"}
+ },
+ "java_lts": {"8": "LTS, old: Spring Boot 3 and 4 need 17+", "11": "LTS", "17": "LTS, Spring Boot 3 and 4 minimum", "21": "LTS", "25": "LTS, newest"},
+ "images": {"mysql:5.7": "end of life 2023-10-25", "postgres:14": "end of life 2026-11-12 (final release)"}
+}

@@ -1,0 +1,15 @@
+verb,actor,nouns,system,frequency,source,tacit_rule
+receive,Hospital / billing service,Claim; Claim form; Itemized bill,Claims mailbox,about 860 a day,interview 2026-12-07,
+download and rename,Intake specialist,Itemized bill; Claim form; Discharge summary; Pharmacy bill,Shared drive,every claim,shadowing 2026-12-08,
+check completeness,Intake specialist,Claim; Itemized bill; Medical records; Assignment of benefits form,Printed checklist,every claim,shadowing 2026-12-08,The medical-records rule on the printed checklist is out of date
+reject provisional,Intake specialist,Estimate statement; Itemized bill,Claims mailbox,a few a day,shadowing 2026-12-08,Three hospitals (sample) send estimate statements; ask for the itemized bill
+look up,Intake specialist,Policy; Member; Accumulators,PolicyAdmin,every claim,shadowing 2026-12-08,
+apply rider,Intake specialist,Employer rider; Policy,PolicyAdmin (PDF),group plans (CMH-GRP),shadowing 2026-12-08,Check the employer rider for out-of-network coverage on CMH-GRP plans
+match member,Intake specialist,Member; Claim form; Itemized bill,PolicyAdmin,every claim,shadowing 2026-12-08,Name variations are matched by member id and date of birth
+check duplicate,Intake specialist,Claim; Member; Repeat sender,CoreClaims; personal spreadsheet,every claim,shadowing 2026-12-08,Repeat senders often send the same claim by fax and by mail
+key,Intake specialist,Claim; Itemized bill; Claim form,CoreClaims,every claim,shadowing 2026-12-08,Key the bill amount net of non-covered charges (claims examiners correct gross amounts)
+register,CoreClaims,Claim; Claim number,CoreClaims,every complete claim,IT session 2026-12-09,
+record,Intake specialist,Claim number; Intake register,Excel,every claim,shadowing 2026-12-08,
+send,Intake specialist,Deficiency letter,Claims mailbox,about 1 in 5 claims,shadowing 2026-12-08,
+approve high value,Intake team lead,Claim,Paper tray,claims above $200,000,shadowing 2026-12-08,Claims above $200,000 go to the team lead before registration (since a 2025 audit point)
+correct,Intake specialist,Claim,CoreClaims,about 6.5% of claims,interview 2026-12-07,

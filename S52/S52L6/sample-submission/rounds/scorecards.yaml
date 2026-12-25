@@ -1,0 +1,13 @@
+# Interviewer scorecards from the four recorded mock rounds (1-4 per criterion; sample)
+- round: decomposition
+  scores: {clarifying_questions: 4, structure: 3, risk_thinking: 4, delivery_plan: 3, communication: 3}
+  notes: "Good clarifying; draw the facade earlier."
+- round: customer
+  scores: {listening: 4, ownership: 4, clarity: 3, commitment: 4}
+  notes: "Strong ownership; shorten the cause explanation."
+- round: coding
+  scores: {problem_solving: 4, correctness: 4, testing: 3, communication: 3}
+  notes: "Edge cases found late (empty window)."
+- round: behavioral
+  scores: {star_structure: 4, specificity: 3, self_awareness: 4, impact: 3}
+  notes: "Quantify results in story 3."

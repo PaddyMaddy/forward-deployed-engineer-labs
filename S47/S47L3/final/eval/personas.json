@@ -1,0 +1,6 @@
+{
+  "staff":     {"user": "paddy@paddymaddy.com", "tenant": "paddymaddy", "groups": ["all-staff"]},
+  "hr":        {"user": "maddy@paddymaddy.com", "tenant": "paddymaddy", "groups": ["all-staff", "hr"]},
+  "finance":   {"user": "finance.lead@paddymaddy.com", "tenant": "paddymaddy", "groups": ["all-staff", "finance"]},
+  "northwind": {"user": "nw.user@example.com", "tenant": "northwind-sample", "groups": ["all-staff"]}
+}

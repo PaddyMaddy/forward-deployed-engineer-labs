@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paddymaddy.com/contracts/partner/customer.v2.json",
+  "title": "Customer (what OUR code relies on)",
+  "type": "object",
+  "required": ["id", "name", "email", "tier", "created_at"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^cus_[0-9]{4,}$"},
+    "name": {"type": "string", "minLength": 1},
+    "email": {"type": "string", "format": "email"},
+    "tier": {"enum": ["free", "pro", "enterprise"]},
+    "created_at": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": true
+}

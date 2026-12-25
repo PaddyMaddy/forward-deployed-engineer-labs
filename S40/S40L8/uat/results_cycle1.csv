@@ -1,0 +1,11 @@
+scenario,cycle,executed_on,status,actual,defects
+PA-UAT-01,1,2027-06-07,Pass,As expected,
+PA-UAT-02,1,2027-06-08,Pass,As expected,
+PA-UAT-03,1,2027-06-09,Fail,PA-required list missing for 2 plans,PD-02
+PA-UAT-04,1,2027-06-10,Pass,As expected,
+PA-UAT-05,1,2027-06-11,Pass,As expected,
+PA-UAT-06,1,2027-06-07,Pass,As expected,
+PA-UAT-07,1,2027-06-08,Fail,One summary says 'recommend approval',PD-01
+PA-UAT-08,1,2027-06-09,Fail,"Alert at 24 hours, not 18",PD-03
+PA-UAT-09,1,2027-06-10,Pass,As expected,
+PA-UAT-10,1,2027-06-11,Pass,As expected,

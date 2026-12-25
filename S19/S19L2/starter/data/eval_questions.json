@@ -1,0 +1,12 @@
+[
+ {"q": "How do I work from home securely?", "expected": "KB-IT-001"},
+ {"q": "Remote access keeps timing out at the hotel", "expected": "KB-IT-001"},
+ {"q": "What's the daily food allowance on a business trip abroad?", "expected": "KB-FIN-001"},
+ {"q": "Who must sign off a 2,500 dollar claim?", "expected": "KB-FIN-001"},
+ {"q": "How many vacation days do I get?", "expected": "KB-HR-001"},
+ {"q": "My computer is old, can I get a new one?", "expected": "KB-IT-009"},
+ {"q": "How fast must IT react when the payment system is down?", "expected": "KB-IT-004"},
+ {"q": "How often should I change my password?", "expected": "KB-SEC-002"},
+ {"q": "What paperwork does a new supplier need?", "expected": "KB-PRC-003"},
+ {"q": "Can I fly business class to Singapore?", "expected": "KB-FIN-002"}
+]

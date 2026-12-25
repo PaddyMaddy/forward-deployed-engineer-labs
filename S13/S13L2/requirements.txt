@@ -1,0 +1,5 @@
+# Local run without Docker (same versions as uv.lock)
+fastapi>=0.165
+uvicorn>=0.55
+pytest>=9.2
+httpx2>=2.14

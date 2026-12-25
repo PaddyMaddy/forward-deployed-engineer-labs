@@ -1,0 +1,6 @@
+# CPU smoke run of the whole mini-lab (tiny random-weight test model: checks will fail, the wiring is what is tested)
+sft_config: config/sft_smoke.yaml
+dpo_config: config/dpo_smoke.yaml
+checks: prompts/behaviour_checks.jsonl
+max_new_tokens: 16
+out: outputs/lab-smoke

@@ -1,0 +1,274 @@
+{
+ "title": "ClaimPilot HLD (Cascade Mutual Health, sample)",
+ "columns": [
+  {
+   "id": "L_CH",
+   "name": "Channels",
+   "fill": "#dae8fc",
+   "items": [
+    [
+     "CH-01",
+     "Claims mailbox (M365)"
+    ],
+    [
+     "CH-02",
+     "Mailroom scan upload"
+    ],
+    [
+     "CH-03",
+     "Claimant portal (phase 2)"
+    ]
+   ]
+  },
+  {
+   "id": "L_UX",
+   "name": "Experience",
+   "fill": "#d5e8d4",
+   "items": [
+    [
+     "UX-01",
+     "Review workbench"
+    ],
+    [
+     "UX-02",
+     "Operations dashboard"
+    ]
+   ]
+  },
+  {
+   "id": "L_AP",
+   "name": "Application and orchestration",
+   "fill": "#fff2cc",
+   "items": [
+    [
+     "AP-01",
+     "Mail and upload ingestor"
+    ],
+    [
+     "AP-02",
+     "Intake queue (Service Bus)"
+    ],
+    [
+     "AP-03",
+     "Claims API"
+    ],
+    [
+     "AP-04",
+     "Rules and validation service"
+    ],
+    [
+     "AP-05",
+     "Integration adapters"
+    ]
+   ]
+  },
+  {
+   "id": "L_AI",
+   "name": "AI",
+   "fill": "#e1d5e7",
+   "items": [
+    [
+     "AI-01",
+     "OCR service"
+    ],
+    [
+     "AI-02",
+     "Extraction service (LLM)"
+    ],
+    [
+     "AI-03",
+     "Prompt and model registry"
+    ],
+    [
+     "AI-04",
+     "Eval harness"
+    ],
+    [
+     "AI-05",
+     "Policy Q&A (RAG, phase 2)"
+    ]
+   ]
+  },
+  {
+   "id": "L_DA",
+   "name": "Data",
+   "fill": "#f8cecc",
+   "items": [
+    [
+     "DA-01",
+     "Document store"
+    ],
+    [
+     "DA-02",
+     "Operational DB"
+    ],
+    [
+     "DA-03",
+     "Audit log"
+    ],
+    [
+     "DA-04",
+     "Plan document index (phase 2)"
+    ]
+   ]
+  },
+  {
+   "id": "L_EX",
+   "name": "CMH systems",
+   "fill": "#f5f5f5",
+   "items": [
+    [
+     "EX-01",
+     "PolicyAdmin"
+    ],
+    [
+     "EX-02",
+     "CoreClaims"
+    ],
+    [
+     "EX-03",
+     "ServiceNow"
+    ],
+    [
+     "EX-04",
+     "Microsoft Entra ID"
+    ]
+   ]
+  }
+ ],
+ "bands": [
+  {
+   "id": "L_SE",
+   "name": "Security (across all layers)",
+   "fill": "#ffe6cc",
+   "items": [
+    [
+     "SE-01",
+     "SSO, MFA and RBAC"
+    ],
+    [
+     "SE-02",
+     "Key Vault and managed identities"
+    ],
+    [
+     "SE-03",
+     "Private endpoints and WAF"
+    ],
+    [
+     "SE-04",
+     "PII redaction and prompt-injection guard"
+    ]
+   ]
+  },
+  {
+   "id": "L_OB",
+   "name": "Observability (across all layers)",
+   "fill": "#e6f2ff",
+   "items": [
+    [
+     "OB-01",
+     "OpenTelemetry instrumentation"
+    ],
+    [
+     "OB-02",
+     "Azure Monitor / Application Insights"
+    ],
+    [
+     "OB-03",
+     "LLM telemetry"
+    ],
+    [
+     "OB-04",
+     "Alerts to on-call and ServiceNow"
+    ]
+   ]
+  }
+ ],
+ "edges": [
+  [
+   "CH-01",
+   "AP-01",
+   "Graph API"
+  ],
+  [
+   "CH-02",
+   "AP-01",
+   ""
+  ],
+  [
+   "AP-01",
+   "DA-01",
+   "PDFs"
+  ],
+  [
+   "AP-01",
+   "AP-03",
+   "POST /claims"
+  ],
+  [
+   "AP-03",
+   "AP-02",
+   "claim.received"
+  ],
+  [
+   "AP-02",
+   "AI-01",
+   ""
+  ],
+  [
+   "AI-01",
+   "AI-02",
+   "page text"
+  ],
+  [
+   "AI-02",
+   "AP-04",
+   "fields + confidence"
+  ],
+  [
+   "AP-04",
+   "AP-05",
+   "lookups, register"
+  ],
+  [
+   "AP-05",
+   "EX-01",
+   "REST"
+  ],
+  [
+   "AP-05",
+   "EX-02",
+   "SOAP"
+  ],
+  [
+   "AP-05",
+   "EX-03",
+   "incident"
+  ],
+  [
+   "AP-03",
+   "DA-02",
+   ""
+  ],
+  [
+   "AP-03",
+   "DA-03",
+   "audit"
+  ],
+  [
+   "UX-01",
+   "AP-03",
+   "REST, OIDC"
+  ],
+  [
+   "UX-02",
+   "AP-03",
+   ""
+  ],
+  [
+   "EX-04",
+   "AP-03",
+   "tokens"
+  ]
+ ]
+}

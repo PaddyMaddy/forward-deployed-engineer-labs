@@ -1,0 +1,5 @@
+id,severity,status,title,owner
+DEF-001,P2,closed,Facade timeout too short for CLM-1998 at month end,Paddy
+DEF-004,P3,closed,Decision history time shown in UTC,Paddy
+DEF-007,P3,open,Spanish voice note: VIN read out with spaces (1 P M S A M P L E ...),Paddy
+DEF-009,P2,open,Late notification (AUTO-5.1) not flagged as a red flag,Paddy

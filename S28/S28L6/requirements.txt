@@ -1,0 +1,4 @@
+zeep>=4.3
+lxml>=6.0
+pydantic>=2.12
+pytest>=9.0

@@ -1,0 +1,17 @@
+# Theme rules: a workaround belongs to the first theme whose keywords it contains (case-insensitive).
+themes:
+  - name: Enterprise API pagination and retries (ServiceNow, SAP)
+    keywords: [paging, page through, paged, pagination, skiptoken, sysparm_offset, offset loop, pager]
+    product_idea: Connector SDK with built-in pagination, backoff on 429 and incremental sync for ServiceNow and SAP OData
+  - name: Golden-question evals done by hand
+    keywords: [golden question, golden-question]
+    product_idea: Eval harness with a golden-set format, LLM-as-judge plus human review queue, and a release gate
+  - name: Enterprise SSO for internal assistants
+    keywords: [sso, entra id, oidc]
+    product_idea: SSO module (OIDC, Entra ID first) with group or role mapping, shipped in the starter template
+  - name: Document cleaning before chunking
+    keywords: [header, footer, scanned pdf]
+    product_idea: Layout-aware PDF cleaning step in the ingestion pipeline (templates learned, not regex per client)
+  - name: Cost and latency telemetry per request
+    keywords: [token, cost, latency logging, request id]
+    product_idea: OpenTelemetry GenAI spans on by default with a cost dashboard

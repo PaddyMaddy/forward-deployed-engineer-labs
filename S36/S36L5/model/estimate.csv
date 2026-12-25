@@ -1,0 +1,16 @@
+id,task,depends_on,kind,optimistic_days,most_likely_days,pessimistic_days,people,role
+T01,Mobilise: environments and access,,task,2,3,6,1,lead_fde
+T02,Golden set: sample mask and label 1000 claims,T01,task,6,8,12,1,fde
+T03,Ingestion: Graph mailbox and mailroom uploads,T01,task,5,7,10,1,fde
+T04,OCR container and document classification,T01,task,6,8,14,1,fde
+T05,Extraction prompt schema and escalation,T02;T04,task,8,10,16,1,lead_fde
+T06,Rules engine and 14 business rules,T01,task,5,7,10,1,fde
+T07,Adapters: PolicyAdmin CoreClaims SOAP ServiceNow,T01,task,8,12,20,1,fde
+T08,Review workbench and dashboard,T03,task,8,10,15,1,fde
+T09,Eval harness and CI gate,T05,task,4,5,8,1,lead_fde
+T10,Security review and fixes,T07;T08,task,4,6,12,1,lead_fde
+T11,Load and performance test,T10,task,3,4,7,1,qa
+T12,UAT support (two cycles),T06;T09;T11,task,8,10,12,1,qa
+T14,Training and change management,T08,task,4,5,8,1,engagement_lead
+T13,Go-live and hypercare,T12;T14,task,18,20,22,2,fde
+T15,Engagement management and reporting,,loe,50,60,70,0.5,engagement_lead

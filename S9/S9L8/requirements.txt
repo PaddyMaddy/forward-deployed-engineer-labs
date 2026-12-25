@@ -1,0 +1,5 @@
+fastapi[standard]>=0.165
+pytest>=9.2
+redis>=8.2
+fakeredis>=2.41
+httpx>=0.29

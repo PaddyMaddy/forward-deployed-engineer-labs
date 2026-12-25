@@ -1,0 +1,10 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: triage-api
+  namespace: paddymaddy-ai
+spec:
+  minAvailable: 1               # node drains and upgrades keep at least one replica serving
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: triage-api

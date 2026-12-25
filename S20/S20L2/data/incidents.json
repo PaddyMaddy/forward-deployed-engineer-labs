@@ -1,0 +1,5 @@
+{
+ "INC0010001": {"short_description": "Payroll export job failed overnight", "priority": "2", "state": "In Progress", "opened_at": "2026-11-30 07:45"},
+ "INC0010002": {"short_description": "VPN drops every 10 minutes for the Austin office", "priority": "2", "state": "New", "opened_at": "2026-11-30 09:10"},
+ "INC0010004": {"short_description": "Laptop battery swelling", "priority": "1", "state": "In Progress", "opened_at": "2026-11-30 13:05"}
+}

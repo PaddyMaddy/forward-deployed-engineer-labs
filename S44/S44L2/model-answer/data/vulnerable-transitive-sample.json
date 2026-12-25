@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "parameters": "--vulnerable --include-transitive",
+  "sources": ["https://api.nuget.org/v3/index.json"],
+  "projects": [
+    {
+      "path": "src/eShop.Catalog.Web/eShop.Catalog.Web.csproj",
+      "frameworks": [
+        {
+          "framework": "net11.0",
+          "transitivePackages": [
+            {"id": "Sample.Transitive.Package", "resolvedVersion": "1.0.0",
+             "vulnerabilities": [{"severity": "Critical", "advisoryurl": "https://example.com/sample-advisory"}]}
+          ]
+        }
+      ]
+    },
+    {"path": "tests/eShop.Catalog.Tests/eShop.Catalog.Tests.csproj", "frameworks": [{"framework": "net11.0"}]}
+  ]
+}

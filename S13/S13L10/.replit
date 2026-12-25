@@ -1,0 +1,13 @@
+# Replit: Run button and Deployments. Pick the newest Python module Replit offers in the Languages tool.
+modules = ["python-3.12"]
+entrypoint = "api/main.py"
+run = ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+[deployment]
+deploymentTarget = "cloudrun"         # Autoscale deployment
+build = ["pip", "install", "-r", "requirements.txt"]
+run = ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+[[ports]]
+localPort = 8000
+externalPort = 80

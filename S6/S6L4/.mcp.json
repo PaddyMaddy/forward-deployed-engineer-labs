@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tickets": {
+      "command": "python",
+      "args": ["mcp_server/tickets_server.py"],
+      "env": {}
+    }
+  }
+}

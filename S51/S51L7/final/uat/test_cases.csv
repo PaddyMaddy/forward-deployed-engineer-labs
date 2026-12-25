@@ -1,0 +1,21 @@
+id,requirement,scenario,steps,expected
+UAT-01,BR-01,Submit a simple auto claim with form photo and voice note,Agent uploads CP-001,Claim created with extracted fields
+UAT-02,BR-02,Coverage check cites the policy clause,Open the claim,Findings show AUTO-2.1 and AUTO-2.3 with evidence
+UAT-03,BR-03,Fast-track a simple claim,Approve CP-001 with a reason,Status paid and SAP document shown
+UAT-04,BR-03,Large claim is not fast-tracked,Submit CP-002,Route adjuster
+UAT-05,BR-04,Adjuster overrides the AI route,Route CP-002 to SIU with a reason,Decision history shows user and reason
+UAT-06,BR-04,Decision without a reason is blocked,Click Approve with an empty reason,Button disabled
+UAT-07,BR-05,Status of a legacy claim,Look up MC-2026-000103,Payment pending from CLM-1998 via the facade
+UAT-08,BR-05,Status of a migrated claim,Look up a claim served by the new service,Same fields and format
+UAT-09,BR-06,Exclusion creates an SIU ticket,Submit CP-003,ServiceNow incident in group SIU
+UAT-10,BR-06,SIU claim cannot be paid,Approve CP-003,Blocked with a message
+UAT-11,BR-07,Payment reaches finance once,Approve the same claim twice,Second attempt refused
+UAT-12,BR-08,Viewer cannot decide,Sign in as a viewer and approve,403 shown as no permission
+UAT-13,BR-08,High-value approval needs a supervisor,Adjuster approves $14,000,Refused; supervisor succeeds
+UAT-14,BR-08,Business units are separate,Retail adjuster opens a partners claim,Not found
+UAT-15,BR-09,PII masked in logs,Search the logs for a phone number,Only <phone> appears
+UAT-16,BR-01,Spanish voice note,Submit a claim with a Spanish voice note,Transcript and route correct
+UAT-17,BR-02,Late notification,Submit a claim reported after 8 days,Red flag AUTO-5.1 shown
+UAT-18,BR-05,Unknown claim number,Look up MC-2026-999999,Clear not-found message
+UAT-19,BR-03,Low-quality photo,Submit a blurred photo,Routed to adjuster
+UAT-20,BR-07,Payment file reconciliation,Compare paid claims with SAP documents,All match

@@ -1,0 +1,35 @@
+-- Billing system of record (PostgreSQL): time entries already invoiced
+CREATE SCHEMA IF NOT EXISTS billing;
+DROP TABLE IF EXISTS billing.time_entries;
+CREATE TABLE billing.time_entries (entry_id text PRIMARY KEY, ticket_id integer NOT NULL, agent text NOT NULL, hours numeric(5,2) NOT NULL, entry_date date NOT NULL);
+INSERT INTO billing.time_entries VALUES
+    ('TE-1001', 5001, 'Maddy', 1.0, '2026-11-03'),
+    ('TE-1002', 5002, 'Jordan Lee (sample)', 1.5, '2026-11-04'),
+    ('TE-1003', 5003, 'Alex Rivera (sample)', 2.0, '2026-11-05'),
+    ('TE-1004', 5004, 'Paddy', 2.5, '2026-11-06'),
+    ('TE-1005', 5005, 'Maddy', 3.0, '2026-11-02'),
+    ('TE-1006', 5006, 'Jordan Lee (sample)', 0.5, '2026-11-03'),
+    ('TE-1007', 5007, 'Alex Rivera (sample)', 1.0, '2026-11-04'),
+    ('TE-1008', 5008, 'Paddy', 1.5, '2026-11-05'),
+    ('TE-1009', 5009, 'Maddy', 2.0, '2026-11-06'),
+    ('TE-1010', 5010, 'Jordan Lee (sample)', 2.5, '2026-11-02'),
+    ('TE-1011', 5011, 'Alex Rivera (sample)', 3.0, '2026-11-03'),
+    ('TE-1012', 5012, 'Paddy', 0.5, '2026-11-04'),
+    ('TE-1013', 5013, 'Maddy', 1.0, '2026-11-05'),
+    ('TE-1014', 5014, 'Jordan Lee (sample)', 1.5, '2026-11-06'),
+    ('TE-1015', 5015, 'Alex Rivera (sample)', 2.0, '2026-11-02'),
+    ('TE-1016', 5016, 'Paddy', 2.5, '2026-11-03'),
+    ('TE-1017', 5017, 'Maddy', 3.0, '2026-11-04'),
+    ('TE-1018', 5018, 'Jordan Lee (sample)', 0.5, '2026-11-05'),
+    ('TE-1019', 5019, 'Alex Rivera (sample)', 1.0, '2026-11-06'),
+    ('TE-1020', 5020, 'Paddy', 1.5, '2026-11-02'),
+    ('TE-1021', 5021, 'Maddy', 2.0, '2026-11-03'),
+    ('TE-1022', 5022, 'Jordan Lee (sample)', 2.5, '2026-11-04'),
+    ('TE-1023', 5023, 'Alex Rivera (sample)', 3.0, '2026-11-05'),
+    ('TE-1024', 5024, 'Paddy', 0.5, '2026-11-06'),
+    ('TE-1025', 5025, 'Maddy', 1.0, '2026-11-02'),
+    ('TE-1026', 5026, 'Jordan Lee (sample)', 1.5, '2026-11-03'),
+    ('TE-1027', 5027, 'Alex Rivera (sample)', 2.0, '2026-11-04'),
+    ('TE-1028', 5028, 'Paddy', 2.5, '2026-11-05'),
+    ('TE-1029', 5029, 'Maddy', 3.0, '2026-11-06'),
+    ('TE-1030', 5030, 'Jordan Lee (sample)', 0.5, '2026-11-02');

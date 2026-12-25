@@ -1,0 +1,333 @@
+{
+ "home": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Welcome"
+  ]
+ },
+ "find-owners-form": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Find Owners"
+  ]
+ },
+ "owners-all": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Owners",
+   "th: Name",
+   "th: Address",
+   "th: City",
+   "th: Telephone",
+   "th: Pets",
+   "td: George Franklin",
+   "td: 110 W. Liberty St.",
+   "td: Madison",
+   "td: 6085551023",
+   "td: Leo",
+   "td: Betty Davis",
+   "td: 638 Cardinal Ave.",
+   "td: Sun Prairie",
+   "td: 6085551749",
+   "td: Basil",
+   "td: Eduardo Rodriquez",
+   "td: 2693 Commerce St.",
+   "td: McFarland",
+   "td: 6085558763",
+   "td: Jewel, Rosy",
+   "td: Harold Davis",
+   "td: 563 Friendly St.",
+   "td: Windsor",
+   "td: 6085553198",
+   "td: Iggy",
+   "td: Peter McTavish",
+   "td: 2387 S. Fair Way",
+   "td: Madison",
+   "td: 6085552765",
+   "td: George"
+  ]
+ },
+ "owners-by-name": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Owners",
+   "th: Name",
+   "th: Address",
+   "th: City",
+   "th: Telephone",
+   "th: Pets",
+   "td: Betty Davis",
+   "td: 638 Cardinal Ave.",
+   "td: Sun Prairie",
+   "td: 6085551749",
+   "td: Basil",
+   "td: Harold Davis",
+   "td: 563 Friendly St.",
+   "td: Windsor",
+   "td: 6085553198",
+   "td: Iggy"
+  ]
+ },
+ "owner-not-found": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Find Owners",
+   "span: has not been found"
+  ]
+ },
+ "owner-1": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Owner Information",
+   "th: Name",
+   "td: George Franklin",
+   "th: Address",
+   "td: 110 W. Liberty St.",
+   "th: City",
+   "td: Madison",
+   "th: Telephone",
+   "td: 6085551023",
+   "h2: Pets and Visits",
+   "td: Name Leo Birth Date 2010-09-07 Type cat",
+   "th: Visit Date",
+   "th: Description",
+   "td: Edit Pet",
+   "td: Add Visit",
+   "td: "
+  ]
+ },
+ "owner-6-many-pets": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Owner Information",
+   "th: Name",
+   "td: Jean Coleman",
+   "th: Address",
+   "td: 105 N. Lake St.",
+   "th: City",
+   "td: Monona",
+   "th: Telephone",
+   "td: 6085552654",
+   "h2: Pets and Visits",
+   "td: Name Max Birth Date 2012-09-04 Type cat",
+   "th: Visit Date",
+   "th: Description",
+   "td: 2013-01-02",
+   "td: rabies shot",
+   "td: 2013-01-03",
+   "td: neutered",
+   "td: Edit Pet",
+   "td: Add Visit",
+   "td: ",
+   "td: Name Samantha Birth Date 2012-09-04 Type cat",
+   "th: Visit Date",
+   "th: Description",
+   "td: 2013-01-01",
+   "td: rabies shot",
+   "td: 2013-01-04",
+   "td: spayed",
+   "td: Edit Pet",
+   "td: Add Visit",
+   "td: "
+  ]
+ },
+ "vets-page-1": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Veterinarians",
+   "th: Name",
+   "th: Specialties",
+   "td: James Carter",
+   "td: none",
+   "td: Helen Leary",
+   "td: radiology",
+   "td: Linda Douglas",
+   "td: dentistry surgery",
+   "td: Rafael Ortega",
+   "td: surgery",
+   "td: Henry Stevens",
+   "td: radiology"
+  ]
+ },
+ "vets-page-2": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Veterinarians",
+   "th: Name",
+   "th: Specialties",
+   "td: Sharon Jenkins",
+   "td: none"
+  ]
+ },
+ "vets-json": {
+  "status": 200,
+  "type": "application/json",
+  "json": {
+   "vetList": [
+    {
+     "id": 1,
+     "firstName": "James",
+     "lastName": "Carter",
+     "specialties": [],
+     "nrOfSpecialties": 0,
+     "new": false
+    },
+    {
+     "id": 2,
+     "firstName": "Helen",
+     "lastName": "Leary",
+     "specialties": [
+      {
+       "id": 1,
+       "name": "radiology",
+       "new": false
+      }
+     ],
+     "nrOfSpecialties": 1,
+     "new": false
+    },
+    {
+     "id": 3,
+     "firstName": "Linda",
+     "lastName": "Douglas",
+     "specialties": [
+      {
+       "id": 3,
+       "name": "dentistry",
+       "new": false
+      },
+      {
+       "id": 2,
+       "name": "surgery",
+       "new": false
+      }
+     ],
+     "nrOfSpecialties": 2,
+     "new": false
+    },
+    {
+     "id": 4,
+     "firstName": "Rafael",
+     "lastName": "Ortega",
+     "specialties": [
+      {
+       "id": 2,
+       "name": "surgery",
+       "new": false
+      }
+     ],
+     "nrOfSpecialties": 1,
+     "new": false
+    },
+    {
+     "id": 5,
+     "firstName": "Henry",
+     "lastName": "Stevens",
+     "specialties": [
+      {
+       "id": 1,
+       "name": "radiology",
+       "new": false
+      }
+     ],
+     "nrOfSpecialties": 1,
+     "new": false
+    },
+    {
+     "id": 6,
+     "firstName": "Sharon",
+     "lastName": "Jenkins",
+     "specialties": [],
+     "nrOfSpecialties": 0,
+     "new": false
+    }
+   ]
+  }
+ },
+ "new-owner-invalid": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Owner",
+   "span: must not be empty",
+   "span: must not be empty",
+   "span: numeric value out of bounds (<10 digits>.<0 digits> expected)"
+  ]
+ },
+ "new-owner": {
+  "status": 302,
+  "type": "",
+  "location": "/owners/11"
+ },
+ "owner-11-created": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Owner Information",
+   "th: Name",
+   "td: Jordan Lee",
+   "th: Address",
+   "td: 1200 Congress Ave",
+   "th: City",
+   "td: Austin",
+   "th: Telephone",
+   "td: 5125550142",
+   "h2: Pets and Visits"
+  ]
+ },
+ "add-visit-form": {
+  "status": 200,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: New Visit",
+   "th: Name",
+   "th: Birth Date",
+   "th: Type",
+   "th: Owner",
+   "td: Leo",
+   "td: 2010-09-07",
+   "td: cat",
+   "td: George Franklin",
+   "th: Date",
+   "th: Description"
+  ]
+ },
+ "error-page": {
+  "status": 500,
+  "type": "application/json",
+  "json": {
+   "status": 500,
+   "error": "Internal Server Error",
+   "path": "/oups"
+  }
+ },
+ "error-page-html": {
+  "status": 500,
+  "type": "text/html",
+  "visible": [
+   "title: PetClinic :: a Spring Framework demonstration",
+   "h2: Something happened..."
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+langgraph>=1.2
+mcp>=2.3
+httpx>=0.29
+fastapi>=0.165
+uvicorn>=0.55
+pytest>=9.2

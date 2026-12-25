@@ -1,0 +1,26 @@
+# Two image-backed Render services; the pipeline deploys exact image tags to them through deploy hooks.
+services:
+  - type: web
+    name: paddymaddy-summary-staging
+    runtime: image
+    image:
+      url: ghcr.io/paddymaddy/summary-api:sha-initial
+      creds:
+        fromRegistryCreds:
+          name: ghcr-paddymaddy
+    plan: starter
+    region: singapore
+    healthCheckPath: /health
+    autoDeployTrigger: "off"            # only the pipeline deploys
+  - type: web
+    name: paddymaddy-summary
+    runtime: image
+    image:
+      url: ghcr.io/paddymaddy/summary-api:sha-initial
+      creds:
+        fromRegistryCreds:
+          name: ghcr-paddymaddy
+    plan: starter
+    region: singapore
+    healthCheckPath: /health
+    autoDeployTrigger: "off"

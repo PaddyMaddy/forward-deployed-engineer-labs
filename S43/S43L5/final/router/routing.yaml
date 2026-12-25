@@ -1,0 +1,6 @@
+# Strangler routing for GET /accounts/{id}/interest-preview
+# mode: legacy (all to the old path) | shadow (answer from legacy, call new in the background and compare)
+#       | canary (canary_percent of accounts to new, stable per account) | new (all to new; legacy kept for rollback)
+mode: shadow
+canary_percent: 25
+allowlist: [101]          # always new (pilot accounts chosen with card operations)

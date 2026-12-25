@@ -1,0 +1,4 @@
+boto3>=1.44
+# local AWS emulator for practice and tests
+moto[server,ec2,elbv2]>=5.2
+pytest>=9.2

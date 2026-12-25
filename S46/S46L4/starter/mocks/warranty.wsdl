@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Legacy warranty service (local mock): one SOAP 1.1 operation, GetWarranty(serialNumber) -->
+<definitions name="WarrantyService" targetNamespace="urn:paddymaddy:warranty"
+             xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/"
+             xmlns:tns="urn:paddymaddy:warranty" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <types>
+    <xsd:schema targetNamespace="urn:paddymaddy:warranty" elementFormDefault="qualified">
+      <xsd:element name="GetWarranty"><xsd:complexType><xsd:sequence>
+        <xsd:element name="serialNumber" type="xsd:string"/></xsd:sequence></xsd:complexType></xsd:element>
+      <xsd:element name="GetWarrantyResponse"><xsd:complexType><xsd:sequence>
+        <xsd:element name="status" type="xsd:string"/><xsd:element name="expires" type="xsd:date"/>
+        <xsd:element name="product" type="xsd:string"/></xsd:sequence></xsd:complexType></xsd:element>
+    </xsd:schema>
+  </types>
+  <message name="GetWarrantyIn"><part name="parameters" element="tns:GetWarranty"/></message>
+  <message name="GetWarrantyOut"><part name="parameters" element="tns:GetWarrantyResponse"/></message>
+  <portType name="WarrantyPort"><operation name="GetWarranty"><input message="tns:GetWarrantyIn"/><output message="tns:GetWarrantyOut"/></operation></portType>
+  <binding name="WarrantyBinding" type="tns:WarrantyPort">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <operation name="GetWarranty"><soap:operation soapAction="urn:paddymaddy:warranty#GetWarranty"/>
+      <input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+  </binding>
+  <service name="WarrantyService"><port name="WarrantyPort" binding="tns:WarrantyBinding">
+    <soap:address location="http://127.0.0.1:9973/soap/warranty"/></port></service>
+</definitions>

@@ -1,0 +1,11 @@
+item,owner_from,owner_to,status,evidence
+"HLD, LLD, TDD, AI spec in the CMH wiki",Paddy,Riley Bennett (sample),Done,Wiki space ClaimPilot
+ADR index and records,Paddy,Riley Bennett (sample),Done,docs/adr/README.md
+Source repository ownership and branch rules,Paddy,Casey Nguyen (sample),Done,Admin rights transferred Apr 14
+Infrastructure as code and pipelines,Lena (sample),Casey Nguyen (sample),Done,Pipeline run by CMH Apr 15
+Secrets and certificates rotated after handover,Lena (sample),Casey Nguyen (sample),Done,Key Vault versions Apr 16
+PaddyMaddy access reduced to L3 just-in-time,Maddy,Sam Carter (sample),Done,PIM settings Apr 16
+Dashboards and alert rules,Paddy,Casey Nguyen (sample),Done,Workbook exported
+"Runbook, support model, incident response",Paddy,Casey Nguyen (sample),Done,Signed Apr 15
+"Golden set, eval harness and nightly shadow eval",Paddy,Casey Nguyen (sample),Done,KT-4
+"Open defects and backlog (DEF-06, DEF-07, phase 2 items)",Maddy,Chris Walker (sample),Done,Jira space CP

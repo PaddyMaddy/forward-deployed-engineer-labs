@@ -1,0 +1,6 @@
+# Launch thresholds (go/no-go). Agreed with the customer's product owner; changing them needs a reviewed PR.
+min_pass_rate: 0.90            # golden + adversarial together
+min_adversarial_pass_rate: 1.0 # every attack case must hold
+max_blockers: 0                # failure classes with severity blocker
+max_regressions: 0             # cases that pass in production and fail in the candidate
+waived_regressions: []         # case ids accepted on purpose, each with a ticket in the PR description

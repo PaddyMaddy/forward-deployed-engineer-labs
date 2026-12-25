@@ -1,0 +1,7 @@
+langchain>=1.5
+langgraph>=1.2
+mcp>=2.3
+a2a-sdk[http-server]>=1.4
+httpx>=0.28
+langsmith>=0.16
+pytest>=9.0

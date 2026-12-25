@@ -1,0 +1,9 @@
+# Prompt registry: every prompt change is a new version with its own file and hash. CI refuses a changed file
+# whose version was not bumped (evals/prompt_registry.py check). Fill sha256 with: python evals/prompt_registry.py hash
+prompts:
+  support:
+    production: v1
+    versions:
+      v1: {file: prompts/support_v1.md, model: gpt-5.4-mini, temperature: 0, sha256: 9744f2a819daccb5}
+      v2: {file: prompts/support_v2.md, model: gpt-5.4-mini, temperature: 0, sha256: 7a6be207b3e9dc1a}
+      v3: {file: prompts/support_v3.md, model: gpt-5.4-mini, temperature: 0, sha256: a088e7e13d257759}

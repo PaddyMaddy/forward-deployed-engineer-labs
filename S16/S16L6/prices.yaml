@@ -1,0 +1,18 @@
+# USD per 1 million tokens (standard / paid tier), copied from each provider's pricing page on 2026-11-30.
+# Prices change: check the page before you budget. Local and Ollama models have no per-token price.
+checked_on: "2026-11-30"
+sources:
+  openai: https://developers.openai.com/api/docs/pricing
+  anthropic: https://platform.claude.com/docs/en/about-claude/models/overview
+  gemini: https://ai.google.dev/gemini-api/docs/pricing
+  groq: https://console.groq.com/docs/models
+models:
+  openai/gpt-6.2-sol: {input: 2.00, output: 10.00}
+  anthropic/claude-haiku-5-5: {input: 0.10, output: 0.50, note: "listed as 'from' price"}
+  anthropic/claude-sonnet-5-5: {input: 2.00, output: 10.00}
+  gemini/gemini-3.5-flash-lite: {input: 0.30, output: 2.50, note: "free tier available with limits"}
+  gemini/gemini-3.8-flash: {input: 0.75, output: 3.75}
+  groq/openai/gpt-oss-20b: {input: 0.075, output: 0.30}
+  groq/openai/gpt-oss-120b: {input: 0.15, output: 0.60}
+  ollama/qwen3.5:2b: {input: 0.0, output: 0.0, note: "your own hardware"}
+  local/HuggingFaceTB/SmolLM2-135M-Instruct: {input: 0.0, output: 0.0, note: "your own hardware"}

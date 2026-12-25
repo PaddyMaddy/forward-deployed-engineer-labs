@@ -1,0 +1,6 @@
+vendor/
+out/
+build/
+.venv/
+__pycache__/
+*.db

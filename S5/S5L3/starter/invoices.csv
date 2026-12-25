@@ -1,0 +1,5 @@
+invoice_id,customer,region,amount,email
+PM-INV-001,Paddy,US-TX,10000,paddy@paddymaddy.com
+PM-INV-002,Maddy,US-WA,2500.50,maddy@paddymaddy.com
+PM-INV-003,Acme Retail (sample),US-OR,4000,ap@example.com
+PM-INV-004,Nordic Parts (sample),DE,1200,billing@example.com

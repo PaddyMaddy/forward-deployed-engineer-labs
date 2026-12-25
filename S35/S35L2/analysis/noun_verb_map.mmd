@@ -1,0 +1,55 @@
+flowchart LR
+  N_CoreClaims(["CoreClaims"])
+  N_Hospital___billing_service(["Hospital / billing service"])
+  N_Intake_specialist(["Intake specialist"])
+  N_Intake_team_lead(["Intake team lead"])
+  N_Claim["Claim"]
+  N_Claim_form["Claim form"]
+  N_Itemized_bill["Itemized bill"]
+  N_Estimate_statement["Estimate statement"]
+  N_Discharge_summary["Discharge summary"]
+  N_Pharmacy_bill["Pharmacy bill"]
+  N_Medical_records["Medical records"]
+  N_Assignment_of_benefits_form["Assignment of benefits form"]
+  N_Policy["Policy"]
+  N_Employer_rider["Employer rider"]
+  N_Member["Member"]
+  N_Accumulators["Accumulators"]
+  N_Deficiency_letter["Deficiency letter"]
+  N_Claim_number["Claim number"]
+  N_Intake_register["Intake register"]
+  N_Repeat_sender["Repeat sender"]
+  N_Hospital___billing_service -->|receive| N_Claim
+  N_Hospital___billing_service -->|receive| N_Claim_form
+  N_Hospital___billing_service -->|receive| N_Itemized_bill
+  N_Intake_specialist -->|download and rename| N_Itemized_bill
+  N_Intake_specialist -->|download and rename| N_Claim_form
+  N_Intake_specialist -->|download and rename| N_Discharge_summary
+  N_Intake_specialist -->|download and rename| N_Pharmacy_bill
+  N_Intake_specialist -.->|check completeness| N_Claim
+  N_Intake_specialist -.->|check completeness| N_Itemized_bill
+  N_Intake_specialist -.->|check completeness| N_Medical_records
+  N_Intake_specialist -.->|check completeness| N_Assignment_of_benefits_form
+  N_Intake_specialist -.->|reject provisional| N_Estimate_statement
+  N_Intake_specialist -.->|reject provisional| N_Itemized_bill
+  N_Intake_specialist -->|look up| N_Policy
+  N_Intake_specialist -->|look up| N_Member
+  N_Intake_specialist -->|look up| N_Accumulators
+  N_Intake_specialist -.->|apply rider| N_Employer_rider
+  N_Intake_specialist -.->|apply rider| N_Policy
+  N_Intake_specialist -.->|match member| N_Member
+  N_Intake_specialist -.->|match member| N_Claim_form
+  N_Intake_specialist -.->|match member| N_Itemized_bill
+  N_Intake_specialist -.->|check duplicate| N_Claim
+  N_Intake_specialist -.->|check duplicate| N_Member
+  N_Intake_specialist -.->|check duplicate| N_Repeat_sender
+  N_Intake_specialist -.->|key| N_Claim
+  N_Intake_specialist -.->|key| N_Itemized_bill
+  N_Intake_specialist -.->|key| N_Claim_form
+  N_CoreClaims -->|register| N_Claim
+  N_CoreClaims -->|register| N_Claim_number
+  N_Intake_specialist -->|record| N_Claim_number
+  N_Intake_specialist -->|record| N_Intake_register
+  N_Intake_specialist -->|send| N_Deficiency_letter
+  N_Intake_team_lead -.->|approve high value| N_Claim
+  N_Intake_specialist -->|correct| N_Claim

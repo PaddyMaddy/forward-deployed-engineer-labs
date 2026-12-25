@@ -1,0 +1,7 @@
+# Single-node Apache Kafka 4.4 in KRaft mode (no ZooKeeper since Kafka 4.0). For the lab only: one broker, no auth.
+services:
+  kafka:
+    image: apache/kafka:4.4.0
+    container_name: kafka
+    ports:
+      - "9092:9092"

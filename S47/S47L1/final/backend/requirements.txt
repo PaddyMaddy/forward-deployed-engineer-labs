@@ -1,0 +1,8 @@
+fastapi>=0.165
+uvicorn>=0.55
+pydantic>=2.14
+httpx>=0.29
+pytest>=9.2
+# Production store (pgvector). Not needed for the in-memory store used in the tests.
+psycopg[binary]>=3.3
+pgvector>=0.5

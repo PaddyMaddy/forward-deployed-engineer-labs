@@ -1,0 +1,5 @@
+langchain>=1.5
+langgraph>=1.2
+pytest>=9.0
+# crew.py only, in its own venv (crewai 1.15 pins mcp<2 and pydantic<2.13):
+# crewai>=1.15

@@ -1,0 +1,11 @@
+name,role,organization,influence,interest,attitude,needs,concerns,engagement,paddymaddy_owner
+Jordan Lee (sample),Chief Operating Officer (sponsor),CMH,H,H,supporter,Lower cost per claim; faster turnaround,Regulatory or reputational surprise,Monthly steering; one-page update,Maddy
+Alex Rivera (sample),Head of Claims Operations (process owner),CMH,H,H,champion,Same-day registration; visible queue,Team workload during change,Weekly check-in; co-owns targets,Maddy
+Chris Walker (sample),Intake Team Lead,CMH,M,H,supporter,Less rework; fair workload,Being blamed for errors,Daily stand-up during pilot,Paddy
+Dana Kim (sample),Claims Intake Specialist,CMH,L,H,neutral,Less retyping; clear rules,Job security,Pilot user; feedback sessions,Paddy
+Dr. Robin Hart (sample),Director of Claims Adjudication,CMH,M,M,neutral,Clean data at adjudication,AI making medical decisions,Review every two weeks of samples,Paddy
+Casey Nguyen (sample),Head of IT Applications,CMH,H,M,skeptic,Stable CoreClaims; no surprise changes,Load on CoreClaims at month-end,Architecture reviews; change calendar,Paddy
+Riley Bennett (sample),Enterprise Architect,CMH,M,M,supporter,Reusable patterns; standards,Shadow IT,Architecture board,Paddy
+Sam Carter (sample),CISO,CMH,H,M,skeptic,PHI stays in US regions; BAAs in place,Data leakage to AI providers,Security review; written evidence,Maddy
+Jamie Foster (sample),Privacy Officer,CMH,M,M,neutral,HIPAA Act duties met,Purpose and retention,Privacy impact assessment,Maddy
+Avery Collins (sample),Finance Controller,CMH,M,L,neutral,Credible business case,Hidden run costs,Business case review,Maddy

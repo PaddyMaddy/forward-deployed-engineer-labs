@@ -1,0 +1,6 @@
+pydantic>=2.12
+openai>=3.0
+anthropic>=2.0
+google-genai>=3.0
+httpx>=0.28
+pytest>=9.0

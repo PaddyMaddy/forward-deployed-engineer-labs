@@ -1,0 +1,26 @@
+{
+ "zero-shot": {
+  "text": "network",
+  "in": 55,
+  "out": 2,
+  "s": 0.45
+ },
+ "role + format": {
+  "text": "```json\n{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}\n```",
+  "in": 99,
+  "out": 30,
+  "s": 0.51
+ },
+ "few-shot": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 199,
+  "out": 25,
+  "s": 0.49
+ },
+ "plan then answer": {
+  "text": "- VPN drops every few minutes\n- whole Denver office\n- calls freeze\n{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 131,
+  "out": 48,
+  "s": 0.77
+ }
+}

@@ -1,0 +1,3 @@
+# Environment variables the support scripts need
+required_env = ["SN_INSTANCE_URL", "SN_USER"]
+skip_dirs = [".git", ".venv", "node_modules", "__pycache__"]

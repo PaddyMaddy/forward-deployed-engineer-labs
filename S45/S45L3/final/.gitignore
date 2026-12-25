@@ -1,0 +1,7 @@
+petclinic/
+step*-build.txt
+__pycache__/
+.pytest_cache/
+gateway/logs/
+reports/
+traffic-history.jsonl

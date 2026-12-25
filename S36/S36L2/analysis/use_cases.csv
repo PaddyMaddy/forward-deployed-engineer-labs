@@ -1,0 +1,11 @@
+id,use_case,volume_impact,time_saved,quality_impact,strategic_fit,data_sensitivity,error_impact,model_uncertainty,integration_complexity,change_impact
+UC01,Classify documents and check completeness on arrival,5,4,4,4,3,2,2,2,2
+UC02,Extract the 38 intake fields with confidence and source page,5,5,4,5,4,3,3,2,3
+UC03,Validate member plan and coverage via PolicyAdmin,5,3,4,3,3,2,1,2,1
+UC04,Detect duplicate claims across email and fax,4,2,5,3,3,3,2,2,1
+UC05,Register clean claims in CoreClaims via SOAP,5,4,4,4,3,3,1,4,2
+UC06,Draft deficiency emails from approved templates,4,3,3,3,3,2,2,1,2
+UC07,Email the claimant the claim number at registration,5,2,2,4,2,1,1,1,1
+UC08,Suggest ICD-10 codes to claims examiners,3,3,3,3,5,4,4,3,4
+UC09,Score claims for fraud anomalies,2,2,4,4,5,4,4,3,4
+UC10,Decide claim settlement automatically,4,5,1,2,5,5,5,4,5

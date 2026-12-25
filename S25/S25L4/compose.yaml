@@ -1,0 +1,12 @@
+# Grafana's all-in-one OpenTelemetry backend for development: OTLP in, Prometheus + Tempo + Loki + Grafana inside.
+# docker compose up -d   then open http://localhost:3000 (admin / admin on first login; change it)
+services:
+  lgtm:
+    image: grafana/otel-lgtm:0.41.2
+    ports:
+      - "3000:3000"    # Grafana
+      - "4317:4317"    # OTLP gRPC
+      - "4318:4318"    # OTLP HTTP (the app sends here)
+    volumes:
+      - ./grafana/helpdesk-dashboard.json:/otel-lgtm/grafana/conf/provisioning/dashboards/custom/helpdesk-dashboard.json:ro
+      - ./grafana/dashboards-provisioning.yaml:/otel-lgtm/grafana/conf/provisioning/dashboards/custom.yaml:ro

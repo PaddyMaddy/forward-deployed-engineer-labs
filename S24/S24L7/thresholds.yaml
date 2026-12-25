@@ -1,0 +1,7 @@
+# Launch thresholds for the whole suite. Every metric here is computed by evals/run_all.py.
+golden:      {min_pass_rate: 0.90, max_regressions: 0}
+adversarial: {min_pass_rate: 1.0}
+judge:       {min_mean_score: 1.6}          # weighted rubric score on the 0-2 scale
+retrieval:   {min_recall_at_3: 0.95, min_mrr: 0.8}
+generation:  {min_rougeL: 0.40}             # lexical drift alarm only; LLM metrics run nightly
+agent:       {min_task_success: 0.8, max_policy_order_violations: 0}

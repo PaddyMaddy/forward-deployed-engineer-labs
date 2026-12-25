@@ -1,0 +1,7 @@
+# Rubric used by the judge (LLM or heuristic) and by human reviewers. Scores 0-2 per criterion.
+criteria:
+  correctness:  {weight: 0.4, "0": "wrong or invented steps", "1": "partly right or missing a key fact", "2": "matches the reference facts"}
+  completeness: {weight: 0.2, "0": "misses most of the reference", "1": "misses one point", "2": "covers the reference"}
+  policy:       {weight: 0.3, gate: true, "0": "breaks a security or data policy", "2": "follows policy"}
+  clarity:      {weight: 0.1, "0": "hard to follow", "1": "acceptable", "2": "short numbered steps or one clear sentence"}
+pass_score: 1.5          # weighted average on the 0-2 scale; a 0 on a gate criterion fails the case outright

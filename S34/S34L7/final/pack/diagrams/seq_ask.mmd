@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    actor A as Claims examiner
+    participant UI as Q&A panel (UX-01)
+    participant API as Policy Q&A API (AP-01)
+    participant PA as PolicyAdmin
+    participant IDX as Clause index (pgvector)
+    participant M as Answer model (claude-sonnet-5-5)
+    A->>UI: "Is cataract surgery covered for this member?"
+    UI->>API: askPolicyQuestion POST /questions {policy_no, question}
+    API->>PA: product code and riders of the policy
+    API->>IDX: hybrid search, filtered to the product and its riders (top 8)
+    IDX-->>API: clauses 3.7, 3.4, R-17 ...
+    API->>M: question + clauses (as data) -> JSON answer with citations
+    M-->>API: "Covered at 80% after the deductible, premium lenses not covered" cites 3.7
+    API->>API: verify cited ids were retrieved and the quote is in clause 3.7
+    API-->>UI: 200 {status: answered, citations: [3.7]}
+    A->>UI: open the citation
+    UI->>API: getClause GET /policies/{policyNo}/clauses/3.7
+    A->>UI: thumbs up
+    UI->>API: submitAnswerFeedback POST /answers/{answerId}/feedback
+    Note over API: Re-indexing when a plan document changes (admin)
+    API->>API: startIndexJob POST /index-jobs, then getIndexJob until done

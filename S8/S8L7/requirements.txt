@@ -1,0 +1,8 @@
+polars>=2.2
+pyyaml>=6.0
+boto3>=1.44
+moto[s3]>=5.2
+confluent-kafka>=2.16
+pytest>=9.2
+psycopg[binary]>=3.3
+embedded-postgres>=18.6

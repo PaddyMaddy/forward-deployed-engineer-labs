@@ -1,0 +1,17 @@
+# Data contract for the daily time-entry extract from the ticket tool (agreed with the billing team)
+dataset: ticket_tool.time_entries
+owner: paddy@paddymaddy.com
+schema:
+  entry_id: String
+  ticket_id: Int64
+  agent: String
+  hours: Float64
+  entry_date: Date
+checks:
+  - {expect: row_count_between, min: 10, max: 10000, blocking: true}
+  - {expect: column_values_not_null, column: entry_id, blocking: true}
+  - {expect: column_values_unique, column: entry_id}
+  - {expect: column_values_not_null, column: agent}
+  - {expect: column_values_in_set, column: agent, values: [Paddy, Maddy, Jordan Lee (sample), Alex Rivera (sample)]}
+  - {expect: column_values_between, column: hours, min: 0.25, max: 12}
+  - {expect: column_values_match_regex, column: entry_id, regex: "^TE-\\d{4}$"}

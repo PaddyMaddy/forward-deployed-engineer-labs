@@ -1,0 +1,6 @@
+# Laptop part (benchmark client, quality and cost scripts). GPU pod extras: see requirements-gpu.txt
+httpx>=0.28
+pyyaml>=6.0
+sacrebleu>=2.6
+rouge-score>=0.1.2
+pytest>=9.0

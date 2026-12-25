@@ -1,0 +1,5 @@
+opentelemetry-sdk>=1.45
+opentelemetry-exporter-otlp-proto-http>=1.45
+opentelemetry-exporter-prometheus>=0.66b2
+prometheus-client>=0.26
+pytest>=9.0

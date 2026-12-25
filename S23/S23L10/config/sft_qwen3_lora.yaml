@@ -1,0 +1,31 @@
+# SFT on a GPU pod (24 GB GPU is enough for Qwen3-1.7B with QLoRA; 48 GB for 8B models).
+model: Qwen/Qwen3-1.7B            # Apache-2.0, text-only; any causal LM from the Hub works here
+output_dir: outputs/pm-helpdesk-sft
+qlora: true                       # 4-bit NF4 base model + LoRA adapters (set false for plain LoRA in bf16)
+data:
+  train: data/sft_train.jsonl
+  test: data/sft_test.jsonl
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: all-linear      # q, k, v, o, gate, up, down projections
+train:
+  num_train_epochs: 3
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4  # effective batch size 16
+  learning_rate: 2.0e-4           # LoRA trains well with a higher rate than full fine-tuning
+  lr_scheduler_type: cosine
+  warmup_steps: 0.05              # a float below 1 is a ratio of the total steps (Transformers 5)
+  max_length: 1024
+  assistant_only_loss: true       # learn from the assistant turns only, not from the system/user text
+  bf16: true
+  gradient_checkpointing: true
+  logging_steps: 5
+  eval_strategy: epoch
+  save_strategy: epoch
+  save_total_limit: 2
+  report_to: none                 # or "trackio" / "mlflow" / "wandb" to log the run
+  seed: 42
+  model_init_kwargs:
+    dtype: bfloat16

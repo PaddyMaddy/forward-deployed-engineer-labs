@@ -1,0 +1,9 @@
+openai>=3.0
+anthropic>=2.0
+google-genai>=3.0
+litellm>=1.80
+pydantic>=2.12
+httpx>=0.28
+fastapi>=0.165
+uvicorn>=0.55
+pytest>=9.0

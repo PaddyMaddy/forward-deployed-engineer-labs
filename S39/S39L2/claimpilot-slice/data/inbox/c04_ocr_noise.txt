@@ -1,0 +1,20 @@
+=== document: claim_form page 1 ===
+CASCADE MUTUAL HEALTH (SAMPLE) - CLAIM SUBMISSION COVER SHEET
+Policy No: CMH-IND-2024-002211     Member ID: M-002211-02
+Patient Name: Susan Miller (sample)   Birth Date: 07/17/1961
+Claimed Amount: $39,050.00
+Signature on file: yes
+=== document: itemized_bill page 2 ===
+UB-04 (CMS-1450) - SAMPLE
+SUMMIT HEART HOSPITAL (SAMPLE)
+Denver, CO 80218   NPI: 1726049384
+Federal Tax No: 84-5550277   Type of Bill: 0111
+Patient Control No: SHH-27-1201
+Admission Date: 03/03/2027   Discharge Date: 03/05/2027
+Rev 0120 room and board, 0250 pharmacy, 0300 laboratory, 0360 operating room (sample lines)
+Total Charges: $4O,25O.OO
+Non-Covered Charges: $1,200.00
+=== document: discharge_summary page 3 ===
+Diagnosis and treatment as per attached summary (sample text).
+=== document: assignment_of_benefits page 4 ===
+ASSIGNMENT OF BENEFITS - signed by the patient (sample)

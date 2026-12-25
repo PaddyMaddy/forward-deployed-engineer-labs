@@ -1,0 +1,8 @@
+[
+ {"url": "https://www.paddymaddy.com/support/vpn-ports", "title": "PaddyMaddy Connect: network ports (public support page, sample)",
+  "content": "PaddyMaddy Connect uses UDP 4500 by default. The TLS fallback profile uses TCP 443, which hotel and guest networks almost never block."},
+ {"url": "https://www.paddymaddy.com/support/status", "title": "Service status (public page, sample)",
+  "content": "Planned maintenance of the finance portal happens on the first Sunday of each month from 2:00 to 4:00 a.m. Central Time."},
+ {"url": "https://www.paddymaddy.com/careers/benefits", "title": "Benefits (public page, sample)",
+  "content": "PaddyMaddy offers 24 days of annual leave, health cover for the family and a learning budget of USD 50,000 per year."}
+]

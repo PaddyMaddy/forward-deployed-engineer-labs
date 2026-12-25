@@ -1,0 +1,7 @@
+Issue key,Summary,Work type,Story point estimate,Status,Resolved,Sprint,Labels
+CP-6,Ingest the claims mailbox through Graph delta,Story,5,Done,2027-01-15,CP Sprint 1,claimpilot
+CP-8,Store PDFs once with sha256,Story,2,Done,2027-01-12,CP Sprint 1,claimpilot
+CP-9,Classify documents,Story,5,Done,2027-01-19,CP Sprint 1,claimpilot
+CP-10,Run OCR in the CMH tenant,Story,5,Done,2027-01-21,CP Sprint 1,claimpilot
+CP-11,Extract fields with prompt v3 and schema validation,Story,8,In Progress,,CP Sprint 1,claimpilot
+CP-14,Export the golden set from the labelling sheet,Story,3,Done,2027-01-21,CP Sprint 1,claimpilot stretch

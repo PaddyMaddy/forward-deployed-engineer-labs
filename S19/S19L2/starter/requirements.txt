@@ -1,0 +1,4 @@
+langchain-core>=1.8
+flashrank>=0.2.10
+pytest>=9.0
+# optional, for a real model (LLM_MODEL=openai:gpt-6-luna): langchain>=1.5 langchain-openai>=1.7

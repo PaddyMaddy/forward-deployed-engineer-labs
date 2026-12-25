@@ -1,0 +1,5 @@
+boto3>=1.44
+requests>=2.32
+# local AWS emulator for practice and tests
+moto[server,ce,budgets,ec2,ssm]>=5.2
+pytest>=9.2

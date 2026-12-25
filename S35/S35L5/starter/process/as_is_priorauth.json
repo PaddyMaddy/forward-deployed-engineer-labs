@@ -1,0 +1,15 @@
+{
+ "id": "as_is_priorauth",
+ "name": "Prior authorization, AS-IS (draft)",
+ "lanes": [
+  {"id": "Lane_Provider", "name": "Requesting provider"},
+  {"id": "Lane_Coord", "name": "Intake coordinator"}
+ ],
+ "nodes": [
+  {"id": "Start_Request", "type": "startEvent", "name": "PA request faxed or sent via portal", "lane": "Lane_Provider", "col": 0},
+  {"id": "End_Decided", "type": "endEvent", "name": "Provider and member informed", "lane": "Lane_Provider", "col": 1}
+ ],
+ "flows": [
+  {"id": "F01", "from": "Start_Request", "to": "End_Decided"}
+ ]
+}

@@ -1,0 +1,5 @@
+pydantic>=2.14
+pdfplumber>=0.11
+fpdf2>=2.8
+httpx>=0.29
+pytest>=9.2

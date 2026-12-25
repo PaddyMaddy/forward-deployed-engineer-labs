@@ -1,0 +1,9 @@
+id,opportunity,approach,value,feasibility,data_readiness,risk,metric_moved,notes
+O1,"Extract PA form, codes and notes into UM module fields",AI extraction + review,5,4,4,2,keying and reading time; decision time,Reuses ClaimPilot extraction and the same review pattern
+O2,"Automatic eligibility, PA-list and gold-card checks",Deterministic rules,5,5,4,1,checks time; requests that did not need PA,Rules from the PA-required list and the gold-card table; no AI needed
+O3,Ask providers for missing items at once with standard templates,Rules + templates,4,4,4,2,share of requests waiting for information,Completeness check on arrival
+O4,One-paragraph clinical summary with page references for reviewers,AI summarization,4,3,3,3,reviewer time,Clinicians asked for it; the determination stays with them
+O5,Approve or deny PA requests automatically,AI decision,5,2,2,5,decision time,Physician review of adverse determinations is required by CMH policy: not now
+O6,Gold-card check against a maintained provider table,Rules (after the Excel list becomes a table),4,3,2,2,requests that did not need PA,Needs the gold-card sheet cleaned first
+O7,New provider portal for uploads,New channel,2,3,3,4,request-for-information rate,Providers already use fax and two portals: adoption risk
+O8,RPA bot to key requests in the green screen,RPA,3,3,4,3,keying time,Brittle on screen changes; the SOAP route is better

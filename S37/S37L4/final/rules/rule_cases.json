@@ -1,0 +1,1012 @@
+[
+ {
+  "name": "C01 clean claim",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "discharge_summary",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "straight_through",
+  "expected_reasons": []
+ },
+ {
+  "name": "C02 assignment of benefits form missing",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "deficiency",
+  "expected_reasons": [
+   "missing_documents"
+  ]
+ },
+ {
+  "name": "C03 estimate statement only",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "estimate_statement",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "deficiency",
+  "expected_reasons": [
+   "missing_documents",
+   "estimate_statement"
+  ]
+ },
+ {
+  "name": "C04 total charges keyed as claimed (TK-5)",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "discharge_summary",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "review",
+  "expected_reasons": [
+   "rule_failed"
+  ]
+ },
+ {
+  "name": "C05 duplicate",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "discharge_summary",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [
+    [
+     "M-018842-02",
+     "2027-03-02",
+     "SMC-IP-27-00451"
+    ]
+   ],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "review",
+  "expected_reasons": [
+   "duplicate_suspected"
+  ]
+ },
+ {
+  "name": "C06 above 200000 USD with medical records",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "312000.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "2000.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "310000.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "assignment_of_benefits",
+    "medical_records"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "review",
+  "expected_reasons": [
+   "amount_threshold"
+  ]
+ },
+ {
+  "name": "C07 smudged amount",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.62
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "discharge_summary",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "review",
+  "expected_reasons": [
+   "low_confidence"
+  ]
+ },
+ {
+  "name": "C08 wrong date of birth",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-12-04",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "discharge_summary",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "review",
+  "expected_reasons": [
+   "rule_failed"
+  ]
+ },
+ {
+  "name": "C09 group plan without rider",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-GRP-2026-000731",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920479",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "discharge_summary",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "review",
+  "expected_reasons": [
+   "rule_failed"
+  ]
+ },
+ {
+  "name": "C10 bad NPI check digit only warns",
+  "claim": {
+   "fields": {
+    "policy_no": {
+     "value": "CMH-IND-2025-018842",
+     "confidence": 0.97
+    },
+    "member_id": {
+     "value": "M-018842-02",
+     "confidence": 0.97
+    },
+    "patient_name": {
+     "value": "Linda Harris (sample)",
+     "confidence": 0.97
+    },
+    "patient_dob": {
+     "value": "1968-04-12",
+     "confidence": 0.97
+    },
+    "admission_date": {
+     "value": "2027-03-02",
+     "confidence": 0.97
+    },
+    "discharge_date": {
+     "value": "2027-03-06",
+     "confidence": 0.97
+    },
+    "hospital_name": {
+     "value": "Sunrise Medical Center (sample)",
+     "confidence": 0.97
+    },
+    "billing_npi": {
+     "value": "1583920470",
+     "confidence": 0.97
+    },
+    "patient_control_no": {
+     "value": "SMC-IP-27-00451",
+     "confidence": 0.97
+    },
+    "total_charges": {
+     "value": "52400.00",
+     "confidence": 0.97
+    },
+    "non_covered_charges": {
+     "value": "1850.00",
+     "confidence": 0.97
+    },
+    "pharmacy_bill_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "lab_total": {
+     "value": "0.00",
+     "confidence": 0.97
+    },
+    "claimed_amount": {
+     "value": "50550.00",
+     "confidence": 0.97
+    },
+    "tax_id": {
+     "value": "84-5550123",
+     "confidence": 0.97
+    },
+    "type_of_bill": {
+     "value": "0111",
+     "confidence": 0.97
+    }
+   },
+   "documents": [
+    "claim_form",
+    "itemized_bill",
+    "discharge_summary",
+    "assignment_of_benefits"
+   ]
+  },
+  "context": {
+   "policy": {
+    "policy_no": "CMH-IND-2025-018842",
+    "status": "active",
+    "start": "2025-06-01",
+    "end": "2027-05-31",
+    "members": [
+     {
+      "member_id": "M-018842-01",
+      "dob": "1965-09-30"
+     },
+     {
+      "member_id": "M-018842-02",
+      "dob": "1968-04-12"
+     }
+    ]
+   },
+   "existing_claims": [],
+   "received_on": "2027-03-09"
+  },
+  "expected_route": "straight_through",
+  "expected_reasons": []
+ }
+]

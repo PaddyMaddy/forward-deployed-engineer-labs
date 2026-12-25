@@ -1,0 +1,5 @@
+boto3>=1.44
+pyyaml>=6.0
+# local AWS emulator for practice and tests
+moto[server,s3,sqs,ssm,resourcegroupstaggingapi]>=5.2
+pytest>=9.2

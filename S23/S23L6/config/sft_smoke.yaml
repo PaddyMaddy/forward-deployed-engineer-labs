@@ -1,0 +1,26 @@
+# CPU smoke run: same code path, tiny random-weight test model with the Qwen3 tokenizer and chat template.
+# Proves the data, template, LoRA and saving work before you pay for a GPU. The loss is not meaningful.
+model: trl-internal-testing/tiny-Qwen3ForCausalLM
+output_dir: outputs/smoke-sft
+qlora: false
+data:
+  train: data/sft_train.jsonl
+  test: data/sft_test.jsonl
+lora:
+  r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  target_modules: all-linear
+train:
+  max_steps: 4
+  per_device_train_batch_size: 4
+  learning_rate: 2.0e-4
+  max_length: 512
+  assistant_only_loss: true
+  use_cpu: true
+  bf16: false
+  logging_steps: 1
+  eval_strategy: "no"
+  save_strategy: "no"
+  report_to: none
+  seed: 42

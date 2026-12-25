@@ -1,0 +1,13 @@
+app_id,name,platform,business_criticality,business_value,tech_health,annual_cost_usd,users,support_end,team_knowledge,change_frequency,data_sensitivity,depends_on
+APP-01,Card Account Core (CardDemo),z/OS COBOL CICS VSAM,5,5,2,1850000,4200,,1,high,pci,
+APP-02,Nightly Transaction Posting,z/OS COBOL batch JCL,5,5,2,620000,0,,1,medium,pci,APP-01
+APP-03,Customer Self-Service Portal,Java 8 Spring Boot 2.7 on VMware,4,4,2,210000,38000,2023-11-24,3,high,pii,APP-01;APP-07
+APP-04,Invoice Approval Workflow,.NET Framework 4.8 WebForms on Windows Server 2016,3,3,2,95000,350,2027-01-12,3,low,internal,APP-08
+APP-05,Branch Reporting,Oracle Forms 12c,3,3,1,140000,120,,1,low,internal,APP-01
+APP-06,HR Leave Tracker,PHP 7.4 on VMware,1,1,1,18000,900,2022-11-28,2,low,pii,
+APP-07,Identity Service,Java 17 Spring Boot 3 on Kubernetes,4,4,4,60000,0,,4,medium,pii,
+APP-08,Vendor Master Data,SQL Server 2014 + SSIS,3,3,1,75000,40,2024-07-09,2,low,internal,
+APP-09,Ticket Triage Bot,Python 3.12 FastAPI on VMware,2,3,4,12000,600,,4,high,internal,APP-07
+APP-10,Fax Gateway,Windows Server 2012 R2 VM,1,1,1,22000,15,2023-10-10,1,low,internal,
+APP-11,Expense Claims,Custom Java 6 on WebLogic 10,2,2,1,88000,1100,,1,low,internal,APP-07;APP-08
+APP-12,Marketing Email,In-house Perl scripts,1,2,1,9000,0,,1,low,pii,

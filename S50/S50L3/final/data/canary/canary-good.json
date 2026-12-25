@@ -1,0 +1,1 @@
+{"baseline": {"requests": 5400, "errors": 9, "p95_ms": 820, "handoff_rate": 0.11}, "canary": {"requests": 610, "errors": 1, "p95_ms": 790, "handoff_rate": 0.10}}

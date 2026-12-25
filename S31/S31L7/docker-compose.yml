@@ -1,0 +1,41 @@
+# CDC lab: legacy PostgreSQL -> Debezium (Kafka Connect) -> Kafka -> our consumer -> new PostgreSQL schema.
+# Needs Docker Desktop (or Docker Engine) with about 4 GB free memory.   docker compose up -d
+services:
+  legacy-db:
+    image: quay.io/debezium/postgres:17          # PostgreSQL 17 with wal_level=logical preset for Debezium
+    environment: {POSTGRES_USER: postgres, POSTGRES_PASSWORD: change-me-locally, POSTGRES_DB: legacy}
+    ports: ["5433:5432"]
+    volumes: ["./sql/legacy_schema.sql:/docker-entrypoint-initdb.d/01_legacy.sql:ro"]
+  target-db:
+    image: quay.io/debezium/postgres:17
+    environment: {POSTGRES_USER: postgres, POSTGRES_PASSWORD: change-me-locally, POSTGRES_DB: crm}
+    ports: ["5434:5432"]
+    volumes: ["./sql/target_schema.sql:/docker-entrypoint-initdb.d/01_target.sql:ro"]
+  kafka:
+    image: apache/kafka:4.4.0                    # KRaft mode (no ZooKeeper since Kafka 4.0)
+    ports: ["9092:9092"]
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: INTERNAL://:29092,EXTERNAL://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:29092,EXTERNAL://localhost:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+  connect:
+    image: quay.io/debezium/connect:3.7.1.Final
+    depends_on: [kafka, legacy-db]
+    ports: ["8083:8083"]
+    environment:
+      BOOTSTRAP_SERVERS: kafka:29092
+      GROUP_ID: cdc-lab
+      CONFIG_STORAGE_TOPIC: cdc_configs
+      OFFSET_STORAGE_TOPIC: cdc_offsets
+      STATUS_STORAGE_TOPIC: cdc_status
+      CONFIG_STORAGE_REPLICATION_FACTOR: 1
+      OFFSET_STORAGE_REPLICATION_FACTOR: 1
+      STATUS_STORAGE_REPLICATION_FACTOR: 1

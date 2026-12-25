@@ -1,0 +1,23 @@
+# SAMPLE prices for the exercise (USD). Prices change often: copy current numbers from your GPU cloud and API
+# providers' pricing pages before you use the result for a customer.
+gpu_hourly:
+  rtx_4090_24gb: 0.69
+  l40s_48gb: 0.99
+  h100_80gb: 2.99
+training:
+  gpu: l40s_48gb
+  hours_per_run: 0.5
+  runs: 4                         # experiments until the run you keep (SFT + DPO, a few settings)
+self_hosted:
+  gpu: l40s_48gb
+  gpus: 1
+  output_tokens_per_s: 1450       # measured with vllm bench serve / bench.py at your target concurrency
+  busy_share: 0.35                # share of each hour the server is actually generating
+api_reference:
+  name: hosted small model (sample price)
+  input_per_million: 0.15
+  output_per_million: 0.60
+traffic:
+  requests_per_day: 20000
+  input_tokens: 600
+  output_tokens: 180

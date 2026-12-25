@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/eShop.Catalog.Web/eShop.Catalog.Web.csproj" />
+  <Project Path="tests/eShop.Catalog.Tests/eShop.Catalog.Tests.csproj" />
+</Solution>

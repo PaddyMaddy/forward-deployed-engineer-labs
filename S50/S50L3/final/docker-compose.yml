@@ -1,0 +1,29 @@
+# Local stack: PostgreSQL 18, Redis 8, the API, the worker and the web app.  docker compose up --build
+services:
+  db:
+    image: postgres:18
+    environment: {POSTGRES_DB: support, POSTGRES_USER: support, POSTGRES_PASSWORD: change-me-locally}
+    ports: ["5432:5432"]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U support"], interval: 5s, retries: 10}
+  redis:
+    image: redis:8
+    ports: ["6379:6379"]
+  api:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    environment:
+      DATABASE_URL: postgresql+psycopg://support:change-me-locally@db:5432/support
+      REDIS_URL: redis://redis:6379/0
+    ports: ["8000:8000"]
+    depends_on: {db: {condition: service_healthy}, redis: {condition: service_started}}
+  worker:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    command: ["python", "-m", "app.worker"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://support:change-me-locally@db:5432/support
+      REDIS_URL: redis://redis:6379/0
+    depends_on: [api]
+  web:
+    build: ./web
+    environment: {NEXT_PUBLIC_API_URL: "http://localhost:8000"}
+    ports: ["3000:3000"]
+    depends_on: [api]

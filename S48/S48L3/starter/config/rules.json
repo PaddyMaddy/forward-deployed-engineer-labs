@@ -1,0 +1,9 @@
+{
+  "our_name": "PaddyMaddy",
+  "required_fields": ["invoice_id", "invoice_date", "supplier_name", "supplier_ein", "bill_to", "subtotal", "tax", "total"],
+  "key_fields": ["invoice_id", "invoice_date", "supplier_ein", "po_number", "subtotal", "tax", "total"],
+  "confidence_threshold": 0.90,
+  "rounding_tolerance": 0.02,
+  "_sales_tax_rates": "sample rates: 0 (exempt) and 8.25% (combined state and local rate for the Austin, TX ship-to address); take the real rates from the client's tax engine",
+  "sales_tax_rates": [0, 0.0825]
+}

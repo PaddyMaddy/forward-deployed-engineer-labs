@@ -1,0 +1,7 @@
+id,milestone,baseline,forecast,status
+M1,SOW signed,2026-12-23,2026-12-23,Done
+M2,PoC exit (go / no-go),2027-02-05,2027-02-05,Done
+M3,UAT start,2027-03-01,2027-03-03,Forecast
+M4,Go / no-go for the pilot,2027-03-17,2027-03-17,Forecast
+M5,Pilot go-live,2027-03-22,2027-03-22,Forecast
+M6,Pilot steering decision,2027-05-20,2027-05-20,Forecast

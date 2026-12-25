@@ -1,0 +1,11 @@
+fastapi>=0.165
+uvicorn>=0.55
+httpx>=0.28
+langchain-core>=1.8
+flashrank>=0.2.10
+tokenizers<0.22
+pytest>=9.0
+# for PostgreSQL + pgvector instead of the in-memory store:
+psycopg[binary]>=3.3
+pgvector>=0.5
+numpy>=2.3

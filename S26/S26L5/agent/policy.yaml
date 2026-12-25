@@ -1,0 +1,13 @@
+# Tool policy for the support agent (least privilege). Checked in code before every tool call.
+roles:
+  viewer:     [search_docs, lookup_ticket]
+  agent:      [search_docs, lookup_ticket, send_email, create_refund]
+  supervisor: [search_docs, lookup_ticket, send_email, create_refund]
+rules:
+  lookup_ticket: {same_tenant: true}
+  send_email:    {allowed_recipient_domains: [paddymaddy.com], max_recipients: 1}
+  create_refund: {max_usd_without_approval: 100, approver_roles: [supervisor], hard_limit_usd: 1000}
+credentials:      # each tool runs with its own narrow credential, never the user's or an admin token
+  lookup_ticket: ticket-api read-only, scoped to the caller's tenant
+  send_email:    mail relay that only accepts paddymaddy.com recipients
+  create_refund: payments API key limited to 1000 USD per call

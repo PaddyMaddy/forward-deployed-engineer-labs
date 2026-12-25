@@ -1,0 +1,14 @@
+torch>=2.15
+sentence-transformers>=6.0
+faiss-cpu>=1.16
+chromadb>=1.5
+bm25s>=0.3
+llama-index-core>=0.14
+llama-index-embeddings-huggingface>=0.9
+llama-index-retrievers-bm25>=0.9
+openai>=3.0
+pytest>=9.0
+# optional
+# pinecone>=10.3
+# psycopg[binary]>=3.3
+# pgvector>=0.5

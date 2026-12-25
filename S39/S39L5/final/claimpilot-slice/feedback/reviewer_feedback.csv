@@ -1,0 +1,5 @@
+date,claim_ref,field,ai_value,corrected_value,reviewer,note
+2027-02-24,c04_ocr_noise.txt,total_charges,40250.00,40250.00,Dana Kim (sample),Correct after checking the page: confirmed
+2027-02-24,TEST-0117,claimed_amount,52400.00,50550.00,Dana Kim (sample),Gross keyed: non-covered charges not deducted
+2027-02-25,TEST-0142,discharge_date,2027-02-21,2027-02-20,Chris Walker (sample),Discharge time after midnight on the bill
+2027-02-25,TEST-0153,member_id,M-018842-01,M-018842-02,Dana Kim (sample),Two members on one email

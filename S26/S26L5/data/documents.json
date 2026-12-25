@@ -1,0 +1,7 @@
+[
+ {"tenant_id": "paddymaddy", "acl_groups": ["all-staff"], "title": "Expense policy", "content": "Submit expense receipts within 30 days; hotels need manager approval."},
+ {"tenant_id": "paddymaddy", "acl_groups": ["finance"], "title": "Payroll calendar", "content": "Payroll runs on the 25th; salary files are in the finance share."},
+ {"tenant_id": "paddymaddy", "acl_groups": ["it-admins"], "title": "Break-glass procedure", "content": "Emergency admin accounts are in the vault; two approvers required."},
+ {"tenant_id": "acme-sample", "acl_groups": ["all-staff"], "title": "Acme expense policy (sample)", "content": "Acme staff submit expense receipts within 60 days."},
+ {"tenant_id": "acme-sample", "acl_groups": ["finance"], "title": "Acme payroll (sample)", "content": "Acme payroll file with salaries of 40 staff (sample data)."}
+]

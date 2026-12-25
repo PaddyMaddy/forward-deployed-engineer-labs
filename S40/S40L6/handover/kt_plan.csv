@@ -1,0 +1,7 @@
+session,topic,audience,date,trainer,materials,sign_off
+KT-1,"Architecture walk-through (HLD, ADRs, data flows)","CMH IT Applications, Enterprise Architect",2027-04-06,Paddy,"HLD v1.0, ADR index",Riley Bennett (sample)
+KT-2,"Operations runbook: daily checks, alerts, kill switch, replay",CMH IT Applications (L2),2027-04-07,Paddy,Runbook v1.0,Casey Nguyen (sample)
+KT-3,"Business rules: reading, testing and changing a rule","CMH IT Applications, Claims Ops",2027-04-08,Lena (sample),"TDD section 3, rules repo",Chris Walker (sample)
+KT-4,"Evals: golden set, gate, nightly shadow eval",CMH IT Applications,2027-04-09,Paddy,"AI spec section 8, evals folder",Casey Nguyen (sample)
+KT-5,"Shadowed support week (CMH L2 leads, PaddyMaddy watches)",CMH L2 engineers,2027-04-12,Paddy,Live alerts,Casey Nguyen (sample)
+KT-6,"Reverse shadow week (CMH L2 alone, PaddyMaddy on call)",CMH L2 engineers,2027-04-19,-,Live alerts,Casey Nguyen (sample)

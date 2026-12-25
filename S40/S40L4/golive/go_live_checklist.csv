@@ -1,0 +1,22 @@
+id,area,item,owner,due,mandatory,status,evidence
+GL-01,Quality,UAT exit criteria met and signed off,Alex Rivera (sample),2027-03-12,Y,Done,UAT report cycle 2: GO; sign-off email Mar 12
+GL-02,Quality,Eval gate passed on the release build (critical accuracy at least 97%),Paddy,2027-03-15,Y,Done,CI run #214 (sample)
+GL-03,Quality,Load test 400 claims/hour passed,Marcus (sample),2027-03-15,Y,Done,"p95 74 s, 0 errors"
+GL-04,Security,Pen test of the review workbench: no open High findings,Sam Carter (sample),2027-03-12,Y,Done,"Report Mar 10 (sample): 0 High, 2 Low"
+GL-05,Security,BAA with US-only processing signed for the model endpoint,Riley Bennett (sample),2027-01-15,Y,Done,DEC-07
+GL-06,Security,Access review: app roles assigned to the 18 pilot users only,Casey Nguyen (sample),2027-03-17,Y,Done,Entra ID export Mar 16
+GL-07,Data,Retention jobs configured (90 days / 8 years),Lena (sample),2027-03-17,Y,Done,Job schedule screenshot
+GL-08,Data,Reconciliation script tested on UAT data,Marcus (sample),2027-03-17,Y,Done,tools/reconcile.py run on UAT batch C
+GL-09,Operations,Dashboards and alerts live; on-call rota for weeks 1-4,Paddy,2027-03-19,Y,Done,Rota in ServiceNow
+GL-10,Operations,Runbook and incident response plan reviewed by CMH IT,Casey Nguyen (sample),2027-03-18,Y,Done,Review notes Mar 16
+GL-11,Operations,Incident drill held and actions closed,Maddy,2027-03-17,Y,Done,Drill record Mar 16; 3 actions closed
+GL-12,Rollback,Kill switch tested in UAT (UAT-15),Paddy,2027-03-12,Y,Done,UAT-15 pass
+GL-13,Rollback,Manual intake team on standby for week 1,Chris Walker (sample),2027-03-19,Y,Done,Roster
+GL-14,People,Reviewers trained (16) and champions named (2),Alex Rivera (sample),2027-03-19,Y,Done,Attendance Mar 15-16
+GL-15,People,COO message on redeployment sent,Jordan Lee (sample),2027-03-15,Y,Done,Email Feb 1 and Mar 15
+GL-16,Business,Deficiency and claim-number templates approved,Alex Rivera (sample),2027-03-12,Y,Done,Template register
+GL-17,Business,Not in the month-end freeze (last five working days),Maddy,2027-03-17,Y,Done,Go-live Mar 22
+GL-18,Support,Support model and escalation path agreed,Casey Nguyen (sample),2027-03-18,Y,Done,Support model v1.0
+GL-19,Support,ServiceNow assignment group 'ClaimPilot' created,Casey Nguyen (sample),2027-03-19,Y,Open,Requested Mar 15
+GL-20,Comms,Go-live note to the mailroom (no change for them),Chris Walker (sample),2027-03-19,N,Open,
+GL-21,Comms,Claimant FAQ updated on the website,Alex Rivera (sample),2027-03-26,N,Open,

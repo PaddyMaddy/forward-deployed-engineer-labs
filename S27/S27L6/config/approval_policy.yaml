@@ -1,0 +1,3 @@
+# Human-review points (agent policy, summary for governance)
+create_refund: {max_usd_without_approval: 100, approver_roles: [supervisor], approver_must_differ: true}
+send_email:    {allowed_recipient_domains: [paddymaddy.com]}

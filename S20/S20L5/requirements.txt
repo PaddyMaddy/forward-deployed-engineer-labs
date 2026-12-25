@@ -1,0 +1,7 @@
+openai-agents>=0.26
+claude-agent-sdk>=0.2.189
+mcp>=2.3
+pydantic>=2.14
+httpx>=0.28
+fastapi>=0.165
+pytest>=9.0

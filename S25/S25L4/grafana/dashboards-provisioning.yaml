@@ -1,0 +1,7 @@
+# Tells Grafana inside grafana/otel-lgtm to load the helpdesk dashboard from the mounted folder.
+apiVersion: 1
+providers:
+  - name: "PaddyMaddy"
+    type: file
+    options:
+      path: /otel-lgtm/grafana/conf/provisioning/dashboards/custom

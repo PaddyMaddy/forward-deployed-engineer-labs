@@ -1,0 +1,23 @@
+# OpenTelemetry Collector (contrib distribution): receive OTLP from the API and the worker, export traces and metrics.
+receivers:
+  otlp:
+    protocols:
+      grpc: {endpoint: 0.0.0.0:4317}
+      http: {endpoint: 0.0.0.0:4318}
+processors:
+  memory_limiter: {check_interval: 1s, limit_percentage: 80, spike_limit_percentage: 20}
+  batch: {}
+  tail_sampling:
+    policies:
+      - {name: keep-errors, type: status_code, status_code: {status_codes: [ERROR]}}
+      - {name: keep-slow, type: latency, latency: {threshold_ms: 1500}}
+      - {name: sample-rest, type: probabilistic, probabilistic: {sampling_percentage: 10}}
+exporters:
+  otlphttp/grafana:
+    endpoint: ${env:GRAFANA_OTLP_ENDPOINT}
+    headers: {Authorization: "Basic ${env:GRAFANA_OTLP_TOKEN}"}
+  debug: {verbosity: basic}
+service:
+  pipelines:
+    traces: {receivers: [otlp], processors: [memory_limiter, tail_sampling, batch], exporters: [otlphttp/grafana]}
+    metrics: {receivers: [otlp], processors: [memory_limiter, batch], exporters: [otlphttp/grafana]}

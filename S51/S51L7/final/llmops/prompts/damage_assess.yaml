@@ -1,0 +1,11 @@
+id: damage_assess
+version: 2
+model_tier: large
+temperature: 0
+owner: paddy@paddymaddy.com
+changelog:
+  - "v2 2026-11-18: add consistent_with_description"
+template: |
+  You see one photo of a damaged car and the customer's description.
+  Return JSON: parts (list), damage, severity (minor|moderate|major), consistent_with_description (bool), quality (0-1).
+  DESCRIPTION: {description}

@@ -1,0 +1,7 @@
+# Retention schedule for the support copilot (agreed with the customer's DPO; reviewed yearly)
+classes:
+  chat:        {days: 30,  what: "conversation text (already PII-redacted)"}
+  ticket_link: {days: 365, what: "conversation metadata linked to a ticket"}
+  audit:       {days: 400, what: "audit log entries (append-only, hash-chained)", delete: false}
+legal_hold_tag: legal_hold      # rows with this tag are never purged until the hold is lifted
+pseudonymization: hmac-sha256   # user ids are stored as keyed hashes; the key lives in the secret store

@@ -1,0 +1,10 @@
+{
+ "c01_clean.txt": {"route": "straight_through", "fields": {"policy_no": "CMH-IND-2025-018842", "member_id": "M-018842-02", "admission_date": "2027-02-16", "discharge_date": "2027-02-20", "total_charges": "52400.00", "claimed_amount": "50550.00"}},
+ "c02_no_assignment.txt": {"route": "deficiency", "fields": {"policy_no": "CMH-IND-2025-018842", "member_id": "M-018842-01", "admission_date": "2027-02-15", "discharge_date": "2027-02-17", "total_charges": "18900.00", "claimed_amount": "18300.00"}},
+ "c03_high_value.txt": {"route": "review", "fields": {"policy_no": "CMH-IND-2024-002211", "member_id": "M-002211-01", "admission_date": "2027-02-06", "discharge_date": "2027-02-15", "total_charges": "312000.00", "claimed_amount": "310000.00"}},
+ "c04_ocr_noise.txt": {"route": "review", "fields": {"policy_no": "CMH-IND-2024-002211", "member_id": "M-002211-02", "admission_date": "2027-02-17", "discharge_date": "2027-02-19", "total_charges": "40250.00", "claimed_amount": "39050.00"}},
+ "c05_duplicate_fax.txt": {"route": "review", "fields": {"policy_no": "CMH-IND-2025-018842", "member_id": "M-018842-02", "admission_date": "2027-02-16", "discharge_date": "2027-02-20", "total_charges": "52400.00", "claimed_amount": "50550.00"}},
+ "c06_group_policy.txt": {"route": "review", "fields": {"policy_no": "CMH-GRP-2026-000731", "member_id": "M-000731-14", "admission_date": "2027-02-18", "discharge_date": "2027-02-19", "total_charges": "26000.00", "claimed_amount": "25500.00"}},
+ "c07_gross_amount.txt": {"route": "review", "fields": {"policy_no": "CMH-IND-2023-104455", "member_id": "M-104455-01", "admission_date": "2027-02-12", "discharge_date": "2027-02-14", "total_charges": "31500.00", "claimed_amount": "31500.00"}},
+ "c08_clean_austin.txt": {"route": "straight_through", "fields": {"policy_no": "CMH-IND-2023-104455", "member_id": "M-104455-02", "admission_date": "2027-02-15", "discharge_date": "2027-02-18", "total_charges": "44800.00", "claimed_amount": "43900.00"}}
+}

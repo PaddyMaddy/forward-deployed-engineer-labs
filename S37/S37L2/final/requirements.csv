@@ -1,0 +1,30 @@
+id,type,requirement,priority,source,acceptance
+FR-01,FR,"The system shall ingest every new email in the claims mailbox and every mailroom upload, with all attachments, within 5 minutes of arrival.",Must,"Discovery, scoping D2",AC-01
+FR-02,FR,The system shall treat one email thread or one mailroom upload as one claim and keep all its documents together.,Must,Shadowing 2026-12-08,AC-01
+FR-03,FR,"The system shall classify each document as claim form, itemized bill, estimate statement, discharge summary, pharmacy bill, lab report, medical records, assignment of benefits form or other.",Must,Nouns (discovery),AC-02
+FR-04,FR,The system shall extract the 38 intake fields of section 9 with a confidence between 0 and 1 and the document page of each value.,Must,Scoping D1,AC-03
+FR-05,FR,The system shall apply the business rules BR-01 to BR-14 (TDD) to every claim and record each result with the rule id and rules version.,Must,Tacit rules TK-1..TK-6,AC-04
+FR-06,FR,The system shall send a deficiency email from an approved template on the day a mandatory document is found missing.,Must,Problem analysis,AC-05
+FR-07,FR,The system shall register claims that pass all rules with every critical field at confidence 0.90 or more in CoreClaims without human touch.,Must,TO-BE,AC-06
+FR-08,FR,The system shall send every other claim to the review workbench with the reason and the doubtful fields highlighted beside their source page.,Must,TO-BE,AC-07
+FR-09,FR,"The system shall let a reviewer approve, correct, query or reject a claim, and shall require a reason for query and reject.",Must,TO-BE,AC-08
+FR-10,FR,"The system shall route claims with a claimed amount above $200,000 to a team lead for review before registration.",Must,"TK-3, scoping D6",AC-09
+FR-11,FR,The system shall email the submitter the CoreClaims claim number within 15 minutes of registration.,Should,Original request (status),AC-10
+FR-12,FR,"The system shall record every value, change, decision and the model and prompt versions used in an audit trail.",Must,NFR-10,AC-11
+FR-13,FR,"The system shall show volumes, straight-through rate, review queue by age and integration errors on a dashboard.",Should,Chris Walker (sample),AC-12
+FR-14,FR,"The system shall raise one ServiceNow incident when an integration fails beyond its retry budget, and update it on recovery.",Must,LLD F6,AC-13
+FR-15,FR,The system shall let a team lead reassign review tasks between reviewers.,Could,Shadowing,AC-14
+FR-16,FR,The system shall let an authorized user switch all intake back to manual handling with one setting (kill switch).,Must,Rollback plan,AC-15
+DR-01,DR,"The system shall capture these 12 critical fields: policy_no, member_id, patient_name, admission_date, discharge_date, hospital_name, billing_npi, patient_control_no, total_charges, claimed_amount, tax_id, type_of_bill.",Must,QA error fields,
+DR-02,DR,"The system shall capture these 26 further fields: subscriber_name, patient_relationship, patient_address, patient_zip, patient_dob, patient_sex, policy_type, employer_name, provider_city, provider_state, provider_zip, attending_npi, principal_diagnosis_code, other_diagnosis_codes, principal_procedure_code, revenue_codes, admission_type, admission_source, discharge_status, prior_auth_number, pharmacy_bill_total, lab_total, non_covered_charges, other_payer_name, other_payer_paid, documents_received.",Must,CoreClaims intake screens,
+DR-03,DR,The system shall store amounts as decimal USD with two places and dates as ISO 8601 (YYYY-MM-DD).,Must,LLD,
+DR-04,DR,"The system shall define claimed_amount as the itemized bill total minus non-covered charges, plus pharmacy and investigation bills.",Must,TK-5,
+DR-05,DR,The system shall keep claim documents and extracted data for 90 days after registration and audit events for 8 years.,Must,CMH retention policy (sample),
+DR-06,DR,The system shall store and process all claim data (PHI) only in US regions under signed BAAs.,Must,"HIPAA, CMH policy (sample), ADR-0002",
+DR-07,DR,The system shall not write personal data into logs or telemetry.,Must,NFR-09,
+DR-08,DR,The system shall mask member IDs to the last 4 characters on every screen except the review of that field.,Should,CISO,
+IR-01,IR,The system shall read the claims mailbox through Microsoft Graph with an application permission limited to that mailbox.,Must,IT session,
+IR-02,IR,"The system shall read coverage, member and rider data from PolicyAdmin `GET /policies/{policyNo}` using OAuth 2.0 client credentials.",Must,IT session,
+IR-03,IR,"The system shall register claims through the CoreClaims `ClaimRegistration` SOAP service, sending the ClaimPilot claim id as external reference.",Must,"IT session, F-04",
+IR-04,IR,"The system shall create and update incidents through the ServiceNow Table API in the ""Claims Applications"" group.",Must,IT session,
+IR-05,IR,"The system shall sign users in with Microsoft Entra ID and authorize them by app role (reviewer, team lead, ops viewer, admin).",Must,CISO,

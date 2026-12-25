@@ -1,0 +1,23 @@
+# Prometheus alerts for the intake assistant (metrics exported by the claims API: claims_intake_total{route},
+# claims_override_total, claims_ai_cost_usd_total{tenant}, claims_eval_route_accuracy).
+groups:
+  - name: claims-ai
+    rules:
+      - alert: AdjusterOverrideRateHigh
+        expr: sum(rate(claims_override_total[1d])) / sum(rate(claims_intake_total[1d])) > 0.20
+        for: 2h
+        labels: {severity: ticket}
+        annotations: {summary: "Adjusters overrode more than 20% of AI routes today: review the intake prompts and golden set"}
+      - alert: FastTrackShareJumped
+        expr: sum(rate(claims_intake_total{route="fast_track"}[6h])) / sum(rate(claims_intake_total[6h])) > 0.60
+        for: 1h
+        labels: {severity: page}
+        annotations: {summary: "Unusually many claims fast-tracked: possible model drift or abuse"}
+      - alert: AIBudgetSoftLimit
+        expr: sum by (tenant) (claims_ai_cost_usd_total) / on (tenant) group_left claims_ai_budget_usd > 0.8
+        labels: {severity: ticket}
+        annotations: {summary: "{{ $labels.tenant }} used 80% of its monthly AI budget"}
+      - alert: EvalScoreDropped
+        expr: claims_eval_route_accuracy < 0.90
+        labels: {severity: ticket}
+        annotations: {summary: "Weekly eval route accuracy below the launch threshold"}

@@ -1,0 +1,8 @@
+rule_id,statement,file,start,end
+BR-001,Reject with reason 100 'INVALID CARD NUMBER FOUND' when the card is not in the cross-reference file,CBTRN02C.cbl,383,387
+BR-002,Reject with reason 101 'ACCOUNT RECORD NOT FOUND' when the account does not exist,CBTRN02C.cbl,395,399
+BR-003,Reject with reason 102 'OVERLIMIT TRANSACTION' when `ACCT-CREDIT-LIMIT` is below `WS-TEMP-BAL` (cycle credit minus cycle debit plus amount),CBTRN02C.cbl,403,412
+BR-004,Reject with reason 103 'TRANSACTION RECEIVED AFTER ACCT EXPIRATION' when the transaction date is after `ACCT-EXPIRAION-DATE`,CBTRN02C.cbl,414,419
+BR-005,Monthly interest is `TRAN-CAT-BAL` times `DIS-INT-RATE` divided by 1200,CBACT04C.cbl,462,466
+BR-006,Fall back to the 'DEFAULT' disclosure group when the account group has no rate,CBACT04C.cbl,436,438
+BR-007,Charge a late fee of 'LATE FEE' when the payment is overdue,CBACT04C.cbl,518,522

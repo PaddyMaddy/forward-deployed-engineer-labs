@@ -1,0 +1,13 @@
+# Data contract for the curated CRM accounts (after cleaning)
+dataset: crm_export.accounts
+owner: paddy@paddymaddy.com
+checks:
+  - {expect: row_count_between, min: 1, max: 100000, blocking: true}
+  - {expect: column_values_not_null, column: account_id}
+  - {expect: column_values_unique, column: account_id}
+  - {expect: column_values_match_regex, column: account_id, regex: "^A-\\d{4}$"}
+  - {expect: column_values_in_set, column: state, values: [AZ, CA, CO, IL, MA, TX, WA]}
+  - {expect: column_values_match_regex, column: zip, regex: "^\\d{5}$"}
+  - {expect: column_values_match_regex, column: email, regex: "^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$"}
+  - {expect: column_values_not_null, column: created}
+  - {expect: column_values_between, column: credit_limit, min: 0, max: 1000000}

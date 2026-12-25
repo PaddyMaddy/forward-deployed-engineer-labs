@@ -1,0 +1,5 @@
+{"id": "PM-KB-101", "tenant": "paddymaddy", "title": "VPN reset steps", "groups": ["all-staff"], "text": "To reset the VPN profile, remove it in the client and sign in again with SSO."}
+{"id": "PM-FIN-102", "tenant": "paddymaddy", "title": "Payroll export rerun", "groups": ["finance"], "text": "When the payroll export fails, fix the failed record and rerun the export for the same day."}
+{"id": "PM-HR-201", "tenant": "paddymaddy", "title": "Salary bands 2027 (sample)", "groups": ["hr"], "text": "Salary bands for 2027 run from B1 to B6. Salary data is visible to HR only."}
+{"id": "ACME-KB-501", "tenant": "acme-sample", "title": "Acme (sample) VPN guide", "groups": ["all-staff"], "text": "Acme staff reset the VPN from the self-service portal."}
+{"id": "ACME-FIN-502", "tenant": "acme-sample", "title": "Acme (sample) payroll calendar", "groups": ["finance"], "text": "Acme payroll export runs on the 25th of every month."}

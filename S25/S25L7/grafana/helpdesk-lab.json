@@ -1,0 +1,20 @@
+{
+ "title": "PaddyMaddy helpdesk - quality, latency, errors, cost",
+ "uid": "pm-helpdesk-lab",
+ "schemaVersion": 41,
+ "time": {"from": "now-6h", "to": "now"},
+ "panels": [
+  {"type": "stat", "title": "Sampled quality (0-1)", "gridPos": {"x": 0, "y": 0, "w": 6, "h": 5},
+   "targets": [{"expr": "sum(rate(helpdesk_quality_score_sum[30m])) / sum(rate(helpdesk_quality_score_count[30m]))"}]},
+  {"type": "stat", "title": "Model error rate", "gridPos": {"x": 6, "y": 0, "w": 6, "h": 5}, "fieldConfig": {"defaults": {"unit": "percentunit"}},
+   "targets": [{"expr": "sum(rate(gen_ai_client_operation_duration_seconds_count{error_type!=\"\"}[5m])) / sum(rate(gen_ai_client_operation_duration_seconds_count[5m]))"}]},
+  {"type": "stat", "title": "Spend today (USD)", "gridPos": {"x": 12, "y": 0, "w": 6, "h": 5}, "fieldConfig": {"defaults": {"unit": "currencyUSD"}},
+   "targets": [{"expr": "sum(increase(helpdesk_cost_USD_total[24h]))"}]},
+  {"type": "timeseries", "title": "p95 latency (s)", "gridPos": {"x": 18, "y": 0, "w": 6, "h": 5},
+   "targets": [{"expr": "histogram_quantile(0.95, sum by (le) (rate(gen_ai_client_operation_duration_seconds_bucket{error_type=\"\"}[5m])))"}]},
+  {"type": "timeseries", "title": "Requests by route", "gridPos": {"x": 0, "y": 5, "w": 12, "h": 8},
+   "targets": [{"expr": "sum by (app_route) (rate(helpdesk_requests_total[5m]))", "legendFormat": "{{app_route}}"}]},
+  {"type": "timeseries", "title": "Tokens per minute by model", "gridPos": {"x": 12, "y": 5, "w": 12, "h": 8},
+   "targets": [{"expr": "sum by (gen_ai_request_model) (rate(gen_ai_client_token_usage_sum[5m])) * 60", "legendFormat": "{{gen_ai_request_model}}"}]}
+ ]
+}

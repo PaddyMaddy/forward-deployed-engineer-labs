@@ -1,0 +1,10 @@
+VM,Powerstate,CPUs,Memory,OS according to the configuration file,Network #1,Annotation,Provisioned MiB
+pm-web-01,poweredOn,4,8192,Ubuntu Linux (64-bit),pg-dmz-web,app=customer-portal;tier=web,81920
+pm-web-02,poweredOn,4,8192,Ubuntu Linux (64-bit),pg-dmz-web,app=customer-portal;tier=web,81920
+pm-app-01,poweredOn,8,16384,Red Hat Enterprise Linux 8 (64-bit),pg-app,app=customer-portal;tier=app;depends=identity,122880
+pm-idp-01,poweredOn,4,8192,Ubuntu Linux (64-bit),pg-app,app=identity;tier=app,61440
+pm-sql-01,poweredOn,8,32768,Microsoft Windows Server 2016 (64-bit),pg-db,app=vendor-master;tier=db,512000
+pm-ssis-01,poweredOn,4,16384,Microsoft Windows Server 2016 (64-bit),pg-db,app=vendor-master;tier=etl;depends=vendor-master,204800
+pm-inv-01,poweredOn,4,8192,Microsoft Windows Server 2016 (64-bit),pg-app,app=invoice-approval;tier=web;depends=vendor-master,102400
+pm-fax-01,poweredOff,2,4096,Microsoft Windows Server 2012 R2 (64-bit),pg-legacy,app=fax-gateway;tier=app,61440
+pm-bot-01,poweredOn,2,4096,Ubuntu Linux (64-bit),pg-app,app=ticket-bot;tier=app;depends=identity,40960

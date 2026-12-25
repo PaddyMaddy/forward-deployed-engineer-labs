@@ -1,0 +1,2 @@
+pydantic[email]>=2.12
+pytest>=9.0

@@ -1,0 +1,27 @@
+name: "Copilot Setup Steps"
+
+# Prepares the environment the Copilot cloud agent works in (runs on GitHub Actions).
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/copilot-setup-steps.yml
+  pull_request:
+    paths:
+      - .github/workflows/copilot-setup-steps.yml
+
+jobs:
+  copilot-setup-steps:          # the job MUST have this name or Copilot ignores it
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Set up uv and Python
+        uses: astral-sh/setup-uv@v10.4.0
+        with:
+          python-version: "3.13"
+      - name: Install the project and dev tools
+        run: uv pip install --system -e ".[dev]"

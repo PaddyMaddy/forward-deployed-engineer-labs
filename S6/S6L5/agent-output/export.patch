@@ -1,0 +1,38 @@
+diff --git a/tests/test_export.py b/tests/test_export.py
+new file mode 100644
+index 0000000..3df3fcb
+--- /dev/null
++++ b/tests/test_export.py
+@@ -0,0 +1,9 @@
++from triage.export import to_csv
++
++
++def test_to_csv_adds_category_and_quotes_commas():
++    out = to_csv([{"number": "INC0010002", "short_description": "VPN drops, Austin office"},
++                  {"number": "INC0010009", "short_description": "New chair"}])
++    assert out == ('number,short_description,category\n'
++                   'INC0010002,"VPN drops, Austin office",network\n'
++                   'INC0010009,New chair,general\n')
+diff --git a/triage/export.py b/triage/export.py
+new file mode 100644
+index 0000000..f51709c
+--- /dev/null
++++ b/triage/export.py
+@@ -0,0 +1,17 @@
++"""Export tickets with their category as CSV (for the weekly service-desk report)."""
++from __future__ import annotations
++
++import csv
++import io
++from collections.abc import Iterable
++
++from triage.rules import categorize
++
++
++def to_csv(tickets: Iterable[dict]) -> str:
++    buf = io.StringIO()
++    w = csv.writer(buf, lineterminator="\n")
++    w.writerow(["number", "short_description", "category"])
++    for t in tickets:
++        w.writerow([t["number"], t["short_description"], categorize(t["short_description"])])
++    return buf.getvalue()

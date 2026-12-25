@@ -1,0 +1,26 @@
+name: cd
+on:
+  workflow_run: { workflows: [ci], types: [completed], branches: [main] }
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment: production          # required reviewers approve the deployment
+    steps:
+      - uses: actions/checkout@v7
+      - uses: azure/login@v3
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Deploy infrastructure and the new image
+        run: >
+          az deployment group create -g ${{ vars.RESOURCE_GROUP }} -f infra/main.bicep
+          -p infra/main.parameters.json -p imageTag=${{ github.event.workflow_run.head_sha }}
+      - name: Smoke test
+        run: |
+          url=$(az deployment group show -g ${{ vars.RESOURCE_GROUP }} -n main --query properties.outputs.url.value -o tsv)
+          curl --fail --retry 10 --retry-delay 15 "$url/healthz"

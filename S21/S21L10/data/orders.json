@@ -1,0 +1,5 @@
+{"SO-1001": {"customer": "Acme Retail (sample)", "amount_usd": 4800, "status": "shipped", "days_since_delivery": null},
+ "SO-1002": {"customer": "Acme Retail (sample)", "amount_usd": 1250, "status": "delivered", "days_since_delivery": 2},
+ "SO-1003": {"customer": "Acme Retail (sample)", "amount_usd": 875, "status": "pending", "days_since_delivery": null},
+ "SO-1005": {"customer": "Summit Parts (sample)", "amount_usd": 640, "status": "delivered", "days_since_delivery": 40},
+ "SO-1006": {"customer": "Summit Parts (sample)", "amount_usd": 1550, "status": "shipped", "days_since_delivery": null}}

@@ -1,0 +1,5 @@
+pytest>=9.0
+# only for the cloud stores in keys/secret_store.py
+# azure-identity>=1.27
+# azure-keyvault-secrets>=4.12
+# boto3>=1.44

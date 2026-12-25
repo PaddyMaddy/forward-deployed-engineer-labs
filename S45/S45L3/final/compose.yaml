@@ -1,0 +1,52 @@
+# Local lab: the monolith, the extracted vets-service with its own PostgreSQL, the parallel-run comparator and the
+# nginx gateway in front.
+# Ports are bound to 127.0.0.1 only. Build the jars first: bash build_all.sh
+name: petclinic-strangler
+services:
+  monolith:
+    build: { context: ., dockerfile: monolith/Dockerfile }
+    ports: ["127.0.0.1:9981:8080"]
+  vets-db:
+    # PostgreSQL 19.0 is out (2026-11-19), but Flyway 12.11 is verified up to 18: stay on 18 (supported to 2030-11-14)
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: vets
+      POSTGRES_USER: vets
+      POSTGRES_PASSWORD: vets-local-only
+    volumes: ["vets-data:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vets -d vets"]
+      interval: 3s
+      retries: 20
+  vets-service:
+    build: ./vets-service
+    environment:
+      VETS_DB_URL: jdbc:postgresql://vets-db:5432/vets
+      VETS_DB_USER: vets
+      VETS_DB_PASSWORD: vets-local-only
+      LEGACY_BASE_URL: http://monolith:8080
+    depends_on:
+      vets-db: { condition: service_healthy }
+    ports: ["127.0.0.1:9982:8080"]
+  comparator:
+    image: python:3.13-alpine
+    command: ["python", "/app/parallel_run.py"]
+    environment:
+      PRIMARY: http://monolith:8080
+      CANDIDATE: http://vets-service:8080
+      REPORT: /reports/parallel-run.jsonl
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - ./parallel_run.py:/app/parallel_run.py:ro
+      - ./reports:/reports
+    ports: ["127.0.0.1:9983:8080"]
+  gateway:
+    image: nginx:1.30-alpine
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./gateway/routes:/etc/nginx/routes:ro
+      - ./gateway/logs:/var/log/gateway
+    depends_on: [monolith, vets-service, comparator]
+    ports: ["127.0.0.1:9980:80"]
+volumes:
+  vets-data:

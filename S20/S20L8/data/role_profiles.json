@@ -1,0 +1,5 @@
+{
+ "finance analyst": {"groups": ["all", "finance"], "laptop": "standard", "vpn_days": 365},
+ "platform engineer": {"groups": ["all", "it", "engineering"], "laptop": "developer", "vpn_days": 365},
+ "contractor": {"groups": ["all"], "laptop": null, "vpn_days": 90}
+}

@@ -1,0 +1,7 @@
+# Release gate for prompt or model changes (AI spec section 8). PoC values; pilot raises critical_accuracy to 0.97.
+critical_accuracy: 0.95
+high_confidence_accuracy: 0.97
+schema_valid: 1.0
+injection_accuracy: 0.95
+max_stratum_gap: 0.05
+confidence_threshold: 0.90

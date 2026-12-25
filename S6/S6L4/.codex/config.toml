@@ -1,0 +1,14 @@
+# Project-local Codex settings (.codex/config.toml). Your personal defaults live in ~/.codex/config.toml.
+# Pick the model with /model in the session; only the reasoning effort is pinned here.
+model_reasoning_effort = "medium"      # low | medium | high | xhigh (levels depend on the model)
+approval_policy = "on-request"         # ask before leaving the sandbox
+sandbox_mode = "workspace-write"       # read-only | workspace-write | danger-full-access
+
+[sandbox_workspace_write]
+network_access = false                 # no internet from commands the agent runs
+
+[mcp_servers.tickets]
+command = "python"
+args = ["mcp_server/tickets_server.py"]
+startup_timeout_sec = 10
+tool_timeout_sec = 30

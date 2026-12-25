@@ -1,0 +1,18 @@
+[
+ {"id": "home", "path": "/"},
+ {"id": "find-owners-form", "path": "/owners/find"},
+ {"id": "owners-all", "path": "/owners?lastName="},
+ {"id": "owners-by-name", "path": "/owners?lastName=Davis"},
+ {"id": "owner-not-found", "path": "/owners?lastName=Nobody"},
+ {"id": "owner-1", "path": "/owners/1"},
+ {"id": "owner-6-many-pets", "path": "/owners/6"},
+ {"id": "vets-page-1", "path": "/vets.html"},
+ {"id": "vets-page-2", "path": "/vets.html?page=2"},
+ {"id": "vets-json", "path": "/vets", "accept": "application/json"},
+ {"id": "new-owner-invalid", "method": "POST", "path": "/owners/new", "form": {"firstName": "Jordan", "lastName": "", "address": "", "city": "Austin", "telephone": "phone"}},
+ {"id": "new-owner", "method": "POST", "path": "/owners/new", "form": {"firstName": "Jordan", "lastName": "Lee", "address": "1200 Congress Ave", "city": "Austin", "telephone": "5125550142"}},
+ {"id": "owner-11-created", "path": "/owners/11"},
+ {"id": "add-visit-form", "path": "/owners/1/pets/1/visits/new"},
+ {"id": "error-page", "path": "/oups", "accept": "application/json"},
+ {"id": "error-page-html", "path": "/oups", "accept": "text/html"}
+]

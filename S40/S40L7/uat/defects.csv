@@ -1,0 +1,8 @@
+id,title,scenario,severity,priority,status,found_on,closed_on,owner,triage_decision,root_cause
+DEF-01,Gross amount registered when bill says 'Non-Covered Items',UAT-06,S1,P1,Closed,2027-03-02,2027-03-08,Paddy,Fix before cycle 2,Label variant not in the extractor; BR-07 passed on a zero non-covered total
+DEF-02,Duplicate not detected when patient control number has spaces,UAT-16,S2,P1,Closed,2027-03-03,2027-03-08,Lena (sample),Fix before cycle 2,Patient control number not normalized before BR-09
+DEF-03,Highlight on the wrong page of multi-page bills,UAT-07,S2,P1,Closed,2027-03-02,2027-03-09,Lena (sample),Fix before cycle 2,Page index from OCR was 0-based
+DEF-04,Two ServiceNow incidents for one outage,UAT-13,S2,P1,Closed,2027-03-04,2027-03-09,Paddy,Fix before cycle 2,Correlation id included the claim id
+DEF-05,Claim-number email after 22 minutes,UAT-10,S3,P2,Closed,2027-03-03,2027-03-10,Marcus (sample),Fix in cycle 2,Mail sender batch ran every 20 minutes
+DEF-06,Dashboard oldest age counts from last update,UAT-12,S3,P2,Deferred,2027-03-05,,Lena (sample),Defer to phase 2 with workaround (sort queue by received time),Wrong timestamp column
+DEF-07,Hospital name garbled from Spanish stamps,UAT-03,S4,P3,Deferred,2027-03-02,,Paddy,Defer: name not critical for routing; language support in phase 2,OCR language pack

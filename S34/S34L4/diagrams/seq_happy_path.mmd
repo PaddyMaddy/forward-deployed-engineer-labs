@@ -1,0 +1,29 @@
+sequenceDiagram
+    autonumber
+    participant MB as Claims mailbox (M365)
+    participant ING as Ingestor (AP-01)
+    participant API as Claims API (AP-03)
+    participant Q as Intake queue (AP-02)
+    participant W as Worker: OCR + extraction + rules
+    participant LLM as Extraction model (AI-02)
+    participant PA as PolicyAdmin
+    participant AD as Adapters (AP-05)
+    participant CC as CoreClaims
+    MB->>ING: New mail with 6 PDFs (Graph delta query)
+    ING->>API: submitClaim POST /claims (Idempotency-Key = hash of Message-ID)
+    API-->>ING: 202 Accepted {claim_id, status: received}
+    API->>Q: claim.received {claim_id}
+    Q->>W: deliver message
+    W->>W: OCR pages, classify documents
+    W->>LLM: extract_claim@3.2.0 (page text as data, JSON schema)
+    LLM-->>W: 38 fields with confidence and page
+    W->>PA: GET /policies/{policyNo}
+    PA-->>W: coverage active on the admission date, member found
+    W->>W: rules BR-01..BR-14 all pass, critical fields at least 0.90
+    W->>API: registerClaim POST /claims/{id}/registration
+    API->>AD: register (status registering)
+    AD->>CC: ClaimRegistration (external ref = claim_id)
+    CC-->>AD: claim number RC2027000123
+    AD->>API: status registered
+    Note over API: audit event written for every step
+    API-->>W: getRegistration shows state registered

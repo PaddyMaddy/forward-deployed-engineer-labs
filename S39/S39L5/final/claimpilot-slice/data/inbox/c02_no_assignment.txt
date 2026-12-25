@@ -1,0 +1,18 @@
+=== document: claim_form page 1 ===
+CASCADE MUTUAL HEALTH (SAMPLE) - CLAIM SUBMISSION COVER SHEET
+Policy No: CMH-IND-2025-018842     Member ID: M-018842-01
+Patient Name: Robert Harris (sample)   Birth Date: 09/30/1965
+Claimed Amount: $18,300.00
+Signature on file: yes
+=== document: itemized_bill page 2 ===
+UB-04 (CMS-1450) - SAMPLE
+SUNRISE MEDICAL CENTER (SAMPLE)
+Denver, CO 80218   NPI: 1583920479
+Federal Tax No: 84-5550123   Type of Bill: 0111
+Patient Control No: SMC-IP-27-00502
+Admission Date: 02/15/2027   Discharge Date: 02/17/2027
+Rev 0120 room and board, 0250 pharmacy, 0300 laboratory, 0360 operating room (sample lines)
+Total Charges: $18,900.00
+Non-Covered Charges: $600.00
+=== document: discharge_summary page 3 ===
+Diagnosis and treatment as per attached summary (sample text).

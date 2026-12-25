@@ -1,0 +1,28 @@
+key,value,unit,source
+claims_per_month,6500,prior authorization requests,Prior auth mini-lab baseline (UM module report)
+aht_baseline_min,11.0,min per request,"Time-and-motion sample, 60 requests"
+stp_rate,0.50,share,Target: half the requests need no coordinator verification
+stp_check_min,1.5,min per request,Spot-check
+review_min,5.0,min per request,Verify flagged fields only
+error_rate_baseline,0.04,share,"Requests that did not need PA or had a wrong PA-list check, sent back by reviewers (reviewers' estimate; measure in week 1)"
+error_rate_target,0.01,share,Target
+rework_min,20,min,Reviewer send-back and re-check
+hourly_cost_usd,40,USD per hour,"Finance: $72,000 a year / 1,800 hours"
+input_tokens_per_claim,15000,tokens,"Estimate: request form, codes and clinical notes"
+output_tokens_per_claim,1200,tokens,Estimate
+escalation_rate,0.20,share,Estimate (handwritten notes)
+primary_input_usd_per_mtok,0.10,USD per million tokens,"Claude Haiku 5.5, checked Nov 30, 2026"
+primary_output_usd_per_mtok,0.50,USD per million tokens,"Claude Haiku 5.5, checked Nov 30, 2026"
+escalation_input_usd_per_mtok,2.00,USD per million tokens,"Claude Sonnet 5.5, checked Nov 30, 2026"
+escalation_output_usd_per_mtok,10.00,USD per million tokens,"Claude Sonnet 5.5, checked Nov 30, 2026"
+infra_usd_month,3500,USD per month,Increment on the ClaimPilot platform (sample rate card)
+support_usd_month,6000,USD per month,Increment to the support retainer (sample)
+paddymaddy_fees_usd,63450,USD,model/estimate.py total
+client_one_time_usd,50000,USD,"CMH internal (sample): UM module interface 30,000; training 20,000"
+contingency_rate,0.15,share of one-time,Practice
+one_time_months,3,months,"Build, go-live, hypercare"
+go_live_month,3,month,Pilot go-live
+support_start_month,4,month,After hypercare
+discount_rate_annual,0.10,share,CMH hurdle rate (sample)
+horizon_months,36,months,Same horizon as ClaimPilot
+adoption_ramp,0;0;0.3;0.6;0.9,share of requests through ClaimPilot,"Pilot team first, then all shifts"

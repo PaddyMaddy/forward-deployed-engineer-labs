@@ -1,0 +1,8 @@
+key,summary,points
+CP-29,Page references in extraction output (CP-11 remainder),3
+CP-18,CoreClaims registration with idempotency,8
+CP-19,ServiceNow incident when retries are exhausted,3
+CP-20,Review queue,3
+CP-26,Kill switch to manual intake,2
+CP-27,Deficiency email from approved templates,3
+CP-31,Dashboard export to Excel (CR-002),1

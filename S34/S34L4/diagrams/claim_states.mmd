@@ -1,0 +1,16 @@
+stateDiagram-v2
+    [*] --> received
+    received --> extracting
+    extracting --> validated: all checks pass
+    extracting --> needs_review: low confidence or rule failed
+    extracting --> deficient: mandatory document missing
+    extracting --> failed: OCR or schema failure after retry
+    deficient --> received: missing documents arrive
+    needs_review --> validated: approve or correct
+    needs_review --> deficient: query
+    needs_review --> rejected: reject
+    failed --> needs_review: manual pick-up
+    validated --> registering
+    registering --> registered
+    registered --> [*]
+    rejected --> [*]

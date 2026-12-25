@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "paddymaddy-enterprise": {
+      "type": "stdio",
+      "command": ".venv/Scripts/python.exe",
+      "args": ["enterprise_mcp.py"],
+      "env": {"SN_INSTANCE_URL": "http://127.0.0.1:8081", "SAP_BASE_URL": "http://127.0.0.1:8082/s4hanacloud/sap/opu/odata/sap"}
+    }
+  }
+}

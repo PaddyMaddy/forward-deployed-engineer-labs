@@ -1,0 +1,18 @@
+# Common error on purpose: the container needs ~300 MiB but its limit is 128 MiB -> OOMKilled, CrashLoopBackOff.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: oom-demo
+  namespace: paddymaddy-ai
+spec:
+  restartPolicy: Always
+  containers:
+    - name: hungry
+      image: python:3.13-slim
+      command: ["python", "-c", "import time; block = bytearray(300 * 1024 * 1024); print('allocated', flush=True); time.sleep(3600)"]
+      resources:
+        requests:
+          cpu: 50m
+          memory: 64Mi
+        limits:
+          memory: 128Mi

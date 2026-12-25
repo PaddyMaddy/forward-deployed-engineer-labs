@@ -1,0 +1,10 @@
+# The same steps in redis-cli (Redis 8), connected with: redis-cli -u redis://localhost:6379/0
+SET report:backlog '{"open": 4}' EX 60 NX
+GET report:backlog
+TTL report:backlog
+DEL report:backlog
+INCR rate:lead-engineer@example.com:29630400
+EXPIRE rate:lead-engineer@example.com:29630400 60
+HSET session:s-123 user engagement-lead@example.com role agent
+EXPIRE session:s-123 1800
+HGETALL session:s-123

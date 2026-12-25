@@ -1,0 +1,10 @@
+{
+  "client": "Cascade Mutual Health (sample)",
+  "process": "Paper and PDF claim intake",
+  "claims_per_month": 18000,
+  "hourly_cost_usd": "36.00",
+  "hourly_cost_note": "$64,800 fully loaded per intake specialist per year / 1,800 productive hours",
+  "tat_column": "tat_business_days",
+  "tat_unit": "business days",
+  "sla": "1"
+}

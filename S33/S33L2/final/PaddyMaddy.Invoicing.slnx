@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/PaddyMaddy.Invoicing/PaddyMaddy.Invoicing.csproj" />
+  <Project Path="tests/PaddyMaddy.Invoicing.Tests/PaddyMaddy.Invoicing.Tests.csproj" />
+</Solution>

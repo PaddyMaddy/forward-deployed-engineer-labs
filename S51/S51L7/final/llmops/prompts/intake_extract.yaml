@@ -1,0 +1,14 @@
+id: intake_extract
+version: 3
+model_tier: small
+temperature: 0
+owner: paddy@paddymaddy.com
+changelog:
+  - "v3 2026-11-20: ask for the estimate as an integer in US dollars"
+  - "v2 2026-11-12: add driver field"
+template: |
+  Extract the auto claim fields from the form below. Return JSON with exactly these keys:
+  policy_no, vehicle, loss_date (YYYY-MM-DD), place, description, estimate_usd (integer, US dollars), driver.
+  Use null for a missing field. Do not guess.
+  FORM:
+  {form_text}

@@ -1,0 +1,5 @@
+# GPU pod: serving and AWQ quantization (versions checked 2026-11-30)
+vllm>=0.34
+llmcompressor>=0.15
+transformers>=5.24
+datasets>=5.2

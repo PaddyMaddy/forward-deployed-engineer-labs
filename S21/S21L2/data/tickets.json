@@ -1,0 +1,7 @@
+[
+ {"id": "T-101", "customer": "Acme Retail (sample)", "text": "We were charged twice for invoice PM-INV-2041 this month. Please refund one charge."},
+ {"id": "T-102", "customer": "Summit Parts (sample)", "text": "The order API returns 503 errors for every request since 10:20. Production is down."},
+ {"id": "T-103", "customer": "Acme Retail (sample)", "text": "Our new team member cannot sign in to the partner portal, MFA prompt never arrives."},
+ {"id": "T-104", "customer": "Summit Parts (sample)", "text": "Can you send me your company brochure?"},
+ {"id": "T-105", "customer": "Acme Retail (sample)", "text": "Invoice PDF download fails with error 500 for some invoices."}
+]

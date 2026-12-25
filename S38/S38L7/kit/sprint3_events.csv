@@ -1,0 +1,11 @@
+day,type,key,points,note
+1,done,CP-31,,
+2,blocked,CP-18,,CoreClaims test endpoint down (issue I-04)
+3,done,CP-29,,
+4,unblocked,CP-18,,Endpoint restored by CMH IT
+5,added,CP-30,2,Bug: discharge summaries labeled other (sprint 1 review)
+6,done,CP-19,,
+7,done,CP-20,,
+8,done,CP-30,,
+9,done,CP-18,,
+10,done,CP-26,,

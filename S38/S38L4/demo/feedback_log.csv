@@ -1,0 +1,7 @@
+id,date,from,feedback,type,decision,link
+FB-01,2027-02-05,Dana Kim (sample),Highlight the whole amount box on the page not just the number,change,backlog,CP-32
+FB-02,2027-02-05,Chris Walker (sample),Show which rule failed in plain words next to its id,change,accepted,CP-21
+FB-03,2027-02-05,Dr. Robin Hart (sample),Flag claims where room and board days are above the length of stay,change,change request,CR-003
+FB-04,2027-02-05,Alex Rivera (sample),Can the dashboard be exported to Excel for the monthly review,change,change request,CR-002
+FB-05,2027-02-05,Casey Nguyen (sample),Show me the retry and circuit-breaker settings for CoreClaims,question,answered in meeting,LLD F6
+FB-06,2027-02-05,Jordan Lee (sample),What happens if accuracy drops after go-live,question,answered: eval gate and weekly QA sample,AI spec 8

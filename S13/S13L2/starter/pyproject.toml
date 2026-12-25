@@ -1,0 +1,18 @@
+[project]
+name = "summary-api"
+version = "1.0.0"
+requires-python = ">=3.13"
+dependencies = ["fastapi>=0.165", "uvicorn>=0.55"]
+
+[dependency-groups]
+dev = ["pytest>=9.2", "httpx2>=2.14", "ruff>=0.17"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,4 @@
+gradio>=6.32
+streamlit>=1.67
+pandas>=3.0
+pytest>=9.2

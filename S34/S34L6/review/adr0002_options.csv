@@ -1,0 +1,6 @@
+criterion,weight,A: Managed US endpoint with BAA,B: Self-hosted open-weights,C: On-premise air-gapped,D: Provider API without BAA
+HIPAA BAA and US data location (NFR-07),0.30,4,5,5,1
+Extraction quality (NFR-06),0.25,5,4,4,5
+Run cost per claim (NFR-12),0.15,5,3,2,5
+Operating effort for CMH,0.15,5,2,1,5
+Time to pilot,0.15,4,3,1,5

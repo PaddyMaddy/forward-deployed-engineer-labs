@@ -1,0 +1,43 @@
+# Agent boundaries for ClaimPilot (AI-02 and the phase-2 policy Q&A). Checked by tools/check_lld.py.
+# Rule of thumb: the model reads and proposes; deterministic code decides and writes.
+agents:
+  extraction_agent:
+    purpose: Extract the 38 intake fields from one claim's OCR text into the claim_extraction schema
+    models:
+      primary: claude-haiku-5-5
+      escalation: claude-sonnet-5-5
+    inputs: [ocr_text_of_this_claim_only]
+    tools: []                       # no tools: one structured-output call
+    may_write: []                   # never writes to any system
+    output_schema: schemas/claim_extraction.schema.json
+    limits:
+      max_input_tokens: 60000       # long discharge summaries are cut to the pages that matter
+      max_output_tokens: 2000
+      timeout_seconds: 60
+      max_escalations: 1
+    on_violation: route_to_review   # schema failure, timeout or limit -> a person looks at it
+  policy_qa_agent:
+    phase: 2
+    purpose: Answer claims examiners' questions about plan documents, citing clause ids
+    models:
+      primary: claude-sonnet-5-5
+    inputs: [question, policy_no]
+    tools:
+      - name: search_plan_documents
+        access: read
+        scope: plan documents and riders of the given policy only
+    may_write: []
+    output_schema: schemas/policy_answer.schema.json
+    limits:
+      max_input_tokens: 40000
+      max_output_tokens: 1500
+      timeout_seconds: 30
+      max_tool_calls: 4
+    on_violation: answer_not_found  # no clause found -> say so, never guess
+deterministic_services:             # not agents: plain code with tests
+  - rules_and_validation            # AP-04: coverage, duplicates, thresholds
+  - registration                    # AP-05: the only component that writes to CoreClaims
+human_approval_required:
+  - reject a claim
+  - send a query or deficiency letter that is not from an approved template
+  - override a failed rule

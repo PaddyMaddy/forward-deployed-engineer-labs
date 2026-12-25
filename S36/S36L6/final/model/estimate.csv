@@ -1,0 +1,9 @@
+id,task,depends_on,kind,optimistic_days,most_likely_days,pessimistic_days,people,role
+P01,Extraction prompt and schema for prior auth forms,,task,5,7,10,1,lead_fde
+P02,PA-required list and gold-card rules from plan data,,task,4,6,9,1,fde
+P03,CoreClaims prior auth SOAP adapter,,task,5,8,12,1,fde
+P04,Coordinator view in the workbench,P01,task,4,5,8,1,fde
+P05,Golden set with clinical reviewers and evals,P01,task,3,4,6,1,lead_fde
+P06,UAT,P02;P03;P04;P05,task,4,5,6,1,qa
+P07,Go-live and hypercare,P06,task,8,10,10,1,fde
+P08,Engagement management,,loe,20,25,30,0.5,engagement_lead

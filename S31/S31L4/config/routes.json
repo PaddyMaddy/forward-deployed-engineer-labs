@@ -1,0 +1,12 @@
+{
+  "_note": "Strangler routing table. Order matters: first matching prefix wins. Flags can change without a deploy.",
+  "upstreams": {"legacy": "http://127.0.0.1:8101", "invoices": "http://127.0.0.1:8102"},
+  "routes": [
+    {"prefix": "/api/invoices", "to": "invoices", "flag": "invoices-new-service"},
+    {"prefix": "/v2/", "to": "invoices"},
+    {"prefix": "/", "to": "legacy"}
+  ],
+  "flags": {
+    "invoices-new-service": {"enabled": true, "percent": 0, "allow_users": ["paddy"]}
+  }
+}

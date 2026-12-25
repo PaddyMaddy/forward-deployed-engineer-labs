@@ -1,0 +1,9 @@
+fastapi>=0.165
+uvicorn>=0.55
+httpx>=0.29
+pyjwt[crypto]>=2.15
+cryptography>=50.0
+pytest>=9.0
+# for get_token_msal.py
+msal>=1.39
+python-dotenv>=1.2

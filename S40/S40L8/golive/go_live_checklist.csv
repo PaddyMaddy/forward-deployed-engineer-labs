@@ -1,0 +1,10 @@
+id,area,item,owner,due,mandatory,status,evidence
+PG-01,Quality,UAT exit met (cycle 2),Taylor Brooks (sample),2027-06-18,Y,Done,UAT report
+PG-02,Quality,"Eval gate: critical accuracy at least 95%, PA-list rules 100% on 50 cases",Paddy,2027-06-18,Y,Done,CI run
+PG-03,Quality,Nurses reviewed 50 summaries: 0 recommendations,Dr. Morgan Hayes (sample),2027-06-18,Y,Done,Review sheet
+PG-04,Security,Access review for coordinator and clinical_reviewer roles,Sam Carter (sample),2027-06-19,Y,Done,Entra export
+PG-05,Operations,Around-the-clock on-call rota for hypercare,Casey Nguyen (sample),2027-06-19,Y,Done,Rota
+PG-06,Operations,Runbook section for prior auth added,Paddy,2027-06-19,Y,Done,Runbook v1.1
+PG-07,Rollback,Kill switch tested,Paddy,2027-06-18,Y,Done,PA-UAT-09
+PG-08,People,Coordinators and clinical reviewers trained,Taylor Brooks (sample),2027-06-19,Y,Done,Attendance
+PG-09,Comms,Note to network providers (no change for them),Taylor Brooks (sample),2027-06-19,N,Done,Email

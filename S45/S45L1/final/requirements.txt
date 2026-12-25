@@ -1,0 +1,2 @@
+# The tools in this folder use the Python standard library only; pytest runs their tests.
+pytest>=9.0

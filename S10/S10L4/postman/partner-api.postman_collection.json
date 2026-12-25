@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "PaddyMaddy - Partner CRM API (sample)",
+    "description": "Explore the partner API: token, cursor pages, deprecation headers. Environment: postman/local.postman_environment.json",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// Get a client-credentials token once and reuse it until it expires",
+          "const exp = Number(pm.collectionVariables.get('token_exp') || 0);",
+          "if (pm.request.url.getPath() === '/oauth/token' || Date.now() < exp - 30000) { return; }",
+          "pm.sendRequest({",
+          "  url: pm.environment.get('baseUrl') + '/oauth/token', method: 'POST',",
+          "  body: { mode: 'urlencoded', urlencoded: [",
+          "    { key: 'grant_type', value: 'client_credentials' },",
+          "    { key: 'client_id', value: pm.environment.get('client_id') },",
+          "    { key: 'client_secret', value: pm.environment.get('client_secret') } ] }",
+          "}, (err, res) => {",
+          "  if (err) { throw err; }",
+          "  pm.collectionVariables.set('access_token', res.json().access_token);",
+          "  pm.collectionVariables.set('token_exp', Date.now() + res.json().expires_in * 1000);",
+          "});"
+        ]
+      }
+    }
+  ],
+  "auth": {"type": "bearer", "bearer": [{"key": "token", "value": "{{access_token}}", "type": "string"}]},
+  "item": [
+    {
+      "name": "List customers v2 - first page",
+      "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+        "pm.test('200 OK', () => pm.response.to.have.status(200));",
+        "const body = pm.response.json();",
+        "pm.test('page matches the contract', () => {",
+        "  pm.expect(body.data).to.be.an('array').that.is.not.empty;",
+        "  body.data.forEach(c => pm.expect(c).to.include.keys('id', 'name', 'email', 'tier', 'created_at'));",
+        "  pm.expect(body).to.have.property('next_cursor');",
+        "});",
+        "pm.collectionVariables.set('cursor', body.next_cursor || '');",
+        "pm.collectionVariables.set('seen', body.data.length);"
+      ]}}],
+      "request": {"method": "GET", "url": {"raw": "{{baseUrl}}/v2/customers?limit=10", "host": ["{{baseUrl}}"], "path": ["v2", "customers"], "query": [{"key": "limit", "value": "10"}]}}
+    },
+    {
+      "name": "List customers v2 - next page",
+      "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+        "pm.test('200 OK', () => pm.response.to.have.status(200));",
+        "const body = pm.response.json();",
+        "const seen = Number(pm.collectionVariables.get('seen')) + body.data.length;",
+        "pm.collectionVariables.set('seen', seen);",
+        "if (body.next_cursor) {",
+        "  pm.collectionVariables.set('cursor', body.next_cursor);",
+        "  pm.execution.setNextRequest('List customers v2 - next page');",
+        "} else {",
+        "  pm.test('all 23 customers read', () => pm.expect(seen).to.eql(23));",
+        "}"
+      ]}}],
+      "request": {"method": "GET", "url": {"raw": "{{baseUrl}}/v2/customers?limit=10&cursor={{cursor}}", "host": ["{{baseUrl}}"], "path": ["v2", "customers"], "query": [{"key": "limit", "value": "10"}, {"key": "cursor", "value": "{{cursor}}"}]}}
+    },
+    {
+      "name": "v1 is deprecated",
+      "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+        "pm.test('Deprecation and Sunset headers present', () => {",
+        "  pm.response.to.have.header('Deprecation');",
+        "  pm.response.to.have.header('Sunset');",
+        "});"
+      ]}}],
+      "request": {"method": "GET", "url": {"raw": "{{baseUrl}}/v1/customers?page=1&per_page=10", "host": ["{{baseUrl}}"], "path": ["v1", "customers"], "query": [{"key": "page", "value": "1"}, {"key": "per_page", "value": "10"}]}}
+    }
+  ],
+  "variable": [{"key": "access_token", "value": ""}, {"key": "token_exp", "value": "0"}, {"key": "cursor", "value": ""}, {"key": "seen", "value": "0"}]
+}

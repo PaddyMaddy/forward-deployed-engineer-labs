@@ -1,0 +1,8 @@
+{
+ "current": "v43",
+ "releases": {
+  "v41": {"deployed_utc": "2026-11-10T08:15:00Z", "chunk_size": 800, "min_score": 2, "top_k": 2, "index_titles": true, "note": "baseline"},
+  "v42": {"deployed_utc": "2026-11-24T08:05:00Z", "chunk_size": 800, "min_score": 2, "top_k": 2, "index_titles": true, "note": "prompt wording only"},
+  "v43": {"deployed_utc": "2026-11-30T09:42:00Z", "chunk_size": 2000, "min_score": 3, "top_k": 1, "index_titles": false, "note": "retrieval: bigger chunks, stricter score threshold, body-only index"}
+ }
+}

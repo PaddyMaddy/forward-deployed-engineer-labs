@@ -1,0 +1,20 @@
+type,id,title,description,owner,raised,due,probability,impact,status,response,linked
+Risk,R-01,BAA late,Signed BAA with US-only processing for the chosen model may not arrive by Jan 15,Riley Bennett (sample),2026-12-15,2027-01-15,3,5,Open,Escalate via procurement; fallback self-hosting plan (ADR-0002),D-01
+Risk,R-02,Golden set too clean,Historical claims picked for the PoC may not include bad scans,Paddy,2026-12-15,2027-01-08,3,4,Open,Stratified sample: 20% poor scans and handwritten forms,A-03
+Risk,R-03,Amount misreads,Smudged amounts and dropped decimal points misread by OCR or the model,Paddy,2026-12-15,2027-02-12,3,5,Open,Cross-checks (claimed <= sum of bills); amount fields always shown in review below 0.95,
+Risk,R-04,Reviewer over-trust,Reviewers approve AI values without looking,Alex Rivera (sample),2026-12-15,2027-03-12,2,4,Open,Show page beside field; QA sample of approved claims; override-rate KPI,
+Risk,R-05,CoreClaims peak load,SOAP service slows at month-end peak,Casey Nguyen (sample),2026-12-15,2027-02-26,3,3,Open,Load test 400 claims/hour; adapter rate limit 10/s,D-03
+Risk,R-06,Model deprecation,Pinned model retired during the contract,Paddy,2026-12-15,2027-03-31,2,3,Monitoring,Quarterly deprecation check; eval before switching,
+Risk,R-07,Change resistance,Assistants fear job loss and avoid the tool,Chris Walker (sample),2026-12-15,2027-03-01,3,4,Open,Change plan; redeployment to QA and follow-ups announced by the COO,
+Risk,R-08,Spanish-language documents,Unknown share of non-English documents lowers accuracy,Chris Walker (sample),2026-12-15,2027-01-08,2,3,Open,Sample 200 claims; include in the golden set,
+Assumption,A-01,Volume,18000 paper and PDF claims a month; month-end peak 3x daily average,Alex Rivera (sample),2026-12-15,2027-01-08,,,Open,Confirm from CoreClaims 12-month report,
+Assumption,A-02,SOAP service fit,ClaimRegistration accepts all 38 fields and an external reference,Casey Nguyen (sample),2026-12-15,2026-12-22,,,Open,Confirm with interface spec,D-03
+Assumption,A-03,Historical claims,1000 historical claims with keyed values can be used for the PoC golden set,Jamie Foster (sample),2026-12-15,2026-12-22,,,Open,DPO approval for test use; masked copies in the test tenant,
+Assumption,A-04,Pilot staffing,Denver and Austin teams keep 16 assistants through the pilot,Alex Rivera (sample),2026-12-15,2027-03-01,,,Open,,
+Assumption,A-05,Hourly cost,$36 per intake specialist hour ($64800 a year over 1800 hours),Avery Collins (sample),2026-12-15,2026-12-18,,,Closed,Confirmed by Finance,
+Issue,I-01,Test tenant access,PaddyMaddy engineers have no CMH test-tenant accounts yet,Casey Nguyen (sample),2026-12-15,2026-12-21,,,Open,Raise access requests today; just-in-time access,
+Issue,I-02,QA data format,November QA sample is in scanned PDFs not a spreadsheet,Chris Walker (sample),2026-12-15,2026-12-18,,,Closed,Re-exported from the QA tool as CSV,
+Dependency,D-01,Contract clause,Model hosting contract clause on processing location and data use,Riley Bennett (sample),2026-12-15,2027-01-15,,,Open,Procurement and Legal,R-01
+Dependency,D-02,Graph permission,Exchange admin scopes Graph application access to the claims mailbox only,Casey Nguyen (sample),2026-12-15,2027-01-08,,,Open,Change request in CMH ITSM,
+Dependency,D-03,SOAP interface spec,Current ClaimRegistration WSDL and test endpoint,Casey Nguyen (sample),2026-12-15,2026-12-22,,,Open,,A-02
+Dependency,D-04,Security review slot,CISO review before pilot go-live,Sam Carter (sample),2026-12-15,2027-03-10,,,Open,Book the slot now,

@@ -1,0 +1,8 @@
+# SAMPLE prices per 1M tokens (USD) for the exercise. Copy current prices from each provider's pricing page.
+models:
+  primary:  {provider: openai,    model: gpt-5.4-mini,       input: 0.75, output: 4.50}
+  fallback: {provider: anthropic, model: claude-haiku-4-5,   input: 1.00, output: 5.00}
+  small:    {provider: ollama,    model: qwen3-8b-local,     input: 0.00, output: 0.00}
+budget:
+  daily_usd: 0.010          # tiny on purpose so the lab reaches the limit; a real service sets e.g. 50
+  soft_limit_share: 0.8     # above 80% of the budget, route new requests to the small model

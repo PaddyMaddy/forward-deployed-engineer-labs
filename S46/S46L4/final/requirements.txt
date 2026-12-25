@@ -1,0 +1,8 @@
+mcp>=2.3
+langgraph>=1.2
+langfuse>=5.2
+fastapi>=0.165
+uvicorn>=0.55
+httpx>=0.28
+pyyaml>=6.0
+pytest>=9.0

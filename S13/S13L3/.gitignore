@@ -1,0 +1,5 @@
+secrets/*.txt
+.env
+.venv/
+__pycache__/
+local.db

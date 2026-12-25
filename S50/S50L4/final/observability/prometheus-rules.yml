@@ -1,0 +1,20 @@
+# Prometheus rules from the OpenTelemetry HTTP server metric (http.server.request.duration -> Prometheus naming).
+groups:
+  - name: support-slo
+    rules:
+      - record: support:error_ratio:rate5m
+        expr: sum(rate(http_server_request_duration_seconds_count{service_name="support-api",http_response_status_code=~"5.."}[5m])) / sum(rate(http_server_request_duration_seconds_count{service_name="support-api"}[5m]))
+      - record: support:error_ratio:rate1h
+        expr: sum(rate(http_server_request_duration_seconds_count{service_name="support-api",http_response_status_code=~"5.."}[1h])) / sum(rate(http_server_request_duration_seconds_count{service_name="support-api"}[1h]))
+      - record: support:error_ratio:rate30m
+        expr: sum(rate(http_server_request_duration_seconds_count{service_name="support-api",http_response_status_code=~"5.."}[30m])) / sum(rate(http_server_request_duration_seconds_count{service_name="support-api"}[30m]))
+      - record: support:error_ratio:rate6h
+        expr: sum(rate(http_server_request_duration_seconds_count{service_name="support-api",http_response_status_code=~"5.."}[6h])) / sum(rate(http_server_request_duration_seconds_count{service_name="support-api"}[6h]))
+      - alert: SupportAvailabilityPage
+        expr: support:error_ratio:rate1h > (14.4 * 0.005) and support:error_ratio:rate5m > (14.4 * 0.005)
+        labels: {severity: page}
+        annotations: {summary: "support-api is burning its error budget 14x too fast", runbook_url: "https://wiki.paddymaddy.com/runbooks/support-api"}
+      - alert: SupportAvailabilityTicket
+        expr: support:error_ratio:rate6h > (6 * 0.005) and support:error_ratio:rate30m > (6 * 0.005)
+        labels: {severity: ticket}
+        annotations: {summary: "support-api error budget burn 6x for 6 hours"}

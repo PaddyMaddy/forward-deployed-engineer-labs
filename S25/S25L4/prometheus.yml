@@ -1,0 +1,7 @@
+# Prometheus 3.x scraping the app's /metrics directly (the run_traffic.py --prometheus 9464 set-up)
+global:
+  scrape_interval: 15s
+scrape_configs:
+  - job_name: pm-helpdesk
+    static_configs:
+      - targets: ["host.docker.internal:9464"]

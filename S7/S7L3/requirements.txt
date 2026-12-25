@@ -1,0 +1,4 @@
+psycopg[binary]>=3.3
+pytest>=9.2
+# optional: PostgreSQL 18 binaries as a wheel, no admin rights or Docker needed
+embedded-postgres>=18.6

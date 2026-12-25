@@ -1,0 +1,8 @@
+# Changes to these exercise files
+
+- `COMMANDS.md`: `export WEBHOOK_SECRET=<value>  SN_PASSWORD=change-me-locally` is now `$env:WEBHOOK_SECRET="<value>"; $env:SN_PASSWORD="<value>"`. PowerShell syntax; the demo uses randomly generated values set in the terminal environment, never shown on screen.
+- `COMMANDS.md`: `CRASH_AFTER_EFFECT=1 WORKER_NAME=worker-1 python -m app.worker --drain` is now `$env:CRASH_AFTER_EFFECT='1'; $env:WORKER_NAME='worker-1'; python -m app.worker --drain  (then Remove-Item Env:CRASH_AFTER_EFFECT)`. Bash-style inline environment variables do not work in PowerShell.
+- `COMMANDS.md`: `WORKER_NAME=worker-2 python -m app.worker --drain` is now `$env:WORKER_NAME='worker-2'; python -m app.worker --drain`. PowerShell syntax.
+- `COMMANDS.md`: `sleep 31` is now `Start-Sleep 31`. PowerShell has no sleep 31 shell command in this form.
+- `COMMANDS.md`: `curl -s -u paddy.admin:change-me-locally "http://127.0.0.1:8081/api/now/table/incident?sysparm_query=number=INC0010002&sysparm_fields=number,work_notes"` is now `curl.exe -s -u "paddy.admin:$env:SN_PASSWORD" "http://127.0.0.1:8081/api/now/table/incident?sysparm_query=number=INC0010002&sysparm_fields=number,work_notes"`. Curl.exe in PowerShell; the password comes from an environment variable so it never appears on screen.
+- `COMMANDS.md`: `npx newman run postman/consumer.postman_collection.json -e postman/local.postman_environment.json` is now `npx newman run postman/consumer.postman_collection.json -e postman/local.postman_environment.json --env-var "webhook_secret=$env:WEBHOOK_SECRET"`. Fills in webhook_secret without editing the file or showing the secret.

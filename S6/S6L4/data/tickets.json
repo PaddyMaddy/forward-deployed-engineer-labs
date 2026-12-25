@@ -1,0 +1,9 @@
+[
+  {"number": "INC0010001", "short_description": "Payroll export job failed overnight", "affected_users": 1, "status": "open", "category": "payroll", "priority": "P3"},
+  {"number": "INC0010002", "short_description": "VPN drops every 10 minutes for the Austin office", "affected_users": 64, "status": "open", "category": "network", "priority": "P2"},
+  {"number": "INC0010003", "short_description": "Invoice approval email not received", "affected_users": 1, "status": "open", "category": "general", "priority": "P4"},
+  {"number": "INC0010004", "short_description": "Laptop battery swelling", "affected_users": 1, "status": "open", "category": "hardware", "priority": "P1"},
+  {"number": "INC0010005", "short_description": "Password reset link expired", "affected_users": 1, "status": "resolved", "category": "access", "priority": "P3"},
+  {"number": "INC0010006", "short_description": "Email outage for all users in Finance", "affected_users": 140, "status": "open", "category": "general", "priority": "P1"},
+  {"number": "INC0010007", "short_description": "Locked out after MFA reset", "affected_users": 1, "status": "open", "category": "access", "priority": "P3"}
+]

@@ -1,0 +1,5 @@
+langgraph>=1.2
+langchain-core>=1.8
+pydantic>=2.14
+pytest>=9.0
+# a real model (optional): langchain>=1.5 plus langchain-openai or langchain-anthropic

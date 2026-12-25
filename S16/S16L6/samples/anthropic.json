@@ -1,0 +1,26 @@
+{
+ "zero-shot": {
+  "text": "**network**. VPN drops affecting an entire office are a network issue.",
+  "in": 64,
+  "out": 19,
+  "s": 0.62
+ },
+ "role + format": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 112,
+  "out": 26,
+  "s": 0.58
+ },
+ "few-shot": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 221,
+  "out": 26,
+  "s": 0.6
+ },
+ "plan then answer": {
+  "text": "- VPN drops repeatedly\n- whole office affected\n- calls freezing\n{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 148,
+  "out": 52,
+  "s": 0.95
+ }
+}

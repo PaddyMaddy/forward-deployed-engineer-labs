@@ -1,0 +1,66 @@
+<mxfile host="make_drawio.py" type="device">
+  <diagram id="hld" name="ClaimPilot HLD (Cascade Mutual Health, sample)">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1390" pageHeight="690" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L_CH" value="Channels" style="swimlane;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#dae8fc;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="60" width="200" height="380" as="geometry" /></mxCell>
+        <mxCell id="CH01" value="CH-01 Claims mailbox (M365)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_CH"><mxGeometry x="12" y="48" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="CH02" value="CH-02 Mailroom scan upload" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_CH"><mxGeometry x="12" y="114" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="CH03" value="CH-03 Claimant portal (phase 2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;dashed=1;" vertex="1" parent="L_CH"><mxGeometry x="12" y="180" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="L_UX" value="Experience" style="swimlane;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#d5e8d4;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="250" y="60" width="200" height="380" as="geometry" /></mxCell>
+        <mxCell id="UX01" value="UX-01 Review workbench" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_UX"><mxGeometry x="12" y="48" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="UX02" value="UX-02 Operations dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_UX"><mxGeometry x="12" y="114" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="L_AP" value="Application and orchestration" style="swimlane;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#fff2cc;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="480" y="60" width="200" height="380" as="geometry" /></mxCell>
+        <mxCell id="AP01" value="AP-01 Mail and upload ingestor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AP"><mxGeometry x="12" y="48" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AP02" value="AP-02 Intake queue (Service Bus)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AP"><mxGeometry x="12" y="114" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AP03" value="AP-03 Claims API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AP"><mxGeometry x="12" y="180" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AP04" value="AP-04 Rules and validation service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AP"><mxGeometry x="12" y="246" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AP05" value="AP-05 Integration adapters" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AP"><mxGeometry x="12" y="312" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="L_AI" value="AI" style="swimlane;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#e1d5e7;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="710" y="60" width="200" height="380" as="geometry" /></mxCell>
+        <mxCell id="AI01" value="AI-01 OCR service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AI"><mxGeometry x="12" y="48" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AI02" value="AI-02 Extraction service (LLM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AI"><mxGeometry x="12" y="114" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AI03" value="AI-03 Prompt and model registry" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AI"><mxGeometry x="12" y="180" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AI04" value="AI-04 Eval harness" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_AI"><mxGeometry x="12" y="246" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="AI05" value="AI-05 Policy Q&amp;A (RAG, phase 2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;dashed=1;" vertex="1" parent="L_AI"><mxGeometry x="12" y="312" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="L_DA" value="Data" style="swimlane;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#f8cecc;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="940" y="60" width="200" height="380" as="geometry" /></mxCell>
+        <mxCell id="DA01" value="DA-01 Document store" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_DA"><mxGeometry x="12" y="48" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="DA02" value="DA-02 Operational DB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_DA"><mxGeometry x="12" y="114" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="DA03" value="DA-03 Audit log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_DA"><mxGeometry x="12" y="180" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="DA04" value="DA-04 Plan document index (phase 2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;dashed=1;" vertex="1" parent="L_DA"><mxGeometry x="12" y="246" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="L_EX" value="CMH systems" style="swimlane;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#f5f5f5;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1170" y="60" width="200" height="380" as="geometry" /></mxCell>
+        <mxCell id="EX01" value="EX-01 PolicyAdmin" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_EX"><mxGeometry x="12" y="48" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="EX02" value="EX-02 CoreClaims" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_EX"><mxGeometry x="12" y="114" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="EX03" value="EX-03 ServiceNow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_EX"><mxGeometry x="12" y="180" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="EX04" value="EX-04 Microsoft Entra ID" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_EX"><mxGeometry x="12" y="246" width="176" height="50" as="geometry" /></mxCell>
+        <mxCell id="L_SE" value="Security (across all layers)" style="swimlane;horizontal=0;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#ffe6cc;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="470" width="1350" height="80" as="geometry" /></mxCell>
+        <mxCell id="SE01" value="SE-01 SSO, MFA and RBAC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_SE"><mxGeometry x="46" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="SE02" value="SE-02 Key Vault and managed identities" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_SE"><mxGeometry x="370" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="SE03" value="SE-03 Private endpoints and WAF" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_SE"><mxGeometry x="694" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="SE04" value="SE-04 PII redaction and prompt-injection guard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_SE"><mxGeometry x="1018" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="L_OB" value="Observability (across all layers)" style="swimlane;horizontal=0;rounded=1;whiteSpace=wrap;html=1;startSize=34;fillColor=#e6f2ff;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="570" width="1350" height="80" as="geometry" /></mxCell>
+        <mxCell id="OB01" value="OB-01 OpenTelemetry instrumentation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_OB"><mxGeometry x="46" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="OB02" value="OB-02 Azure Monitor / Application Insights" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_OB"><mxGeometry x="370" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="OB03" value="OB-03 LLM telemetry" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_OB"><mxGeometry x="694" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="OB04" value="OB-04 Alerts to on-call and ServiceNow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" vertex="1" parent="L_OB"><mxGeometry x="1018" y="15" width="312" height="50" as="geometry" /></mxCell>
+        <mxCell id="E1" value="Graph API" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="CH01" target="AP01"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="CH02" target="AP01"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E3" value="PDFs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP01" target="DA01"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E4" value="POST /claims" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP01" target="AP03"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E5" value="claim.received" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP03" target="AP02"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP02" target="AI01"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E7" value="page text" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AI01" target="AI02"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E8" value="fields + confidence" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AI02" target="AP04"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E9" value="lookups, register" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP04" target="AP05"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E10" value="REST" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP05" target="EX01"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E11" value="SOAP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP05" target="EX02"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E12" value="incident" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP05" target="EX03"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP03" target="DA02"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E14" value="audit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="AP03" target="DA03"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E15" value="REST, OIDC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="UX01" target="AP03"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="UX02" target="AP03"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="E17" value="tokens" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="EX04" target="AP03"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

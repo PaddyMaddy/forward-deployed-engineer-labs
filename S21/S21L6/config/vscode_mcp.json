@@ -1,0 +1,17 @@
+{
+  "servers": {
+    "paddymaddy-tickets": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/tickets_server.py"]
+    },
+    "paddymaddy-tickets-http": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp",
+      "headers": {"Authorization": "Bearer ${input:tickets-token}"}
+    }
+  },
+  "inputs": [
+    {"type": "promptString", "id": "tickets-token", "description": "Bearer token for the tickets MCP server", "password": true}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "PM-AUTO-2026-0042": {"holder": "Paddy", "tenant": "pm-retail", "start": "2026-01-10", "end": "2027-01-09", "vehicle": "1PMSAMPLE0A004821", "acv_usd": 24000, "addons": ["no_betterment"]},
+  "PM-AUTO-2026-0077": {"holder": "Maddy", "tenant": "pm-retail", "start": "2026-03-01", "end": "2027-02-28", "vehicle": "1PMSAMPLE0B005678", "acv_usd": 34000, "addons": []},
+  "PM-AUTO-2026-0311": {"holder": "Jordan Lee (sample)", "tenant": "pm-partners", "start": "2026-11-18", "end": "2027-11-17", "vehicle": "1PMSAMPLE0C009012", "acv_usd": 27000, "addons": []}
+}

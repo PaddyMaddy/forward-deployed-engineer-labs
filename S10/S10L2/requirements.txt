@@ -1,0 +1,10 @@
+fastapi>=0.165
+uvicorn>=0.55
+redis>=8.1
+httpx>=0.29
+boto3>=1.44
+# practice and tests
+fakeredis>=2.41
+moto[sqs]>=5.2
+pytest>=9.2
+httpx2>=2.14   # Starlette's TestClient now uses httpx2

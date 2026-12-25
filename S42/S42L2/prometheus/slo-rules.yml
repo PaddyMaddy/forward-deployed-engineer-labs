@@ -1,0 +1,43 @@
+groups:
+- name: answer-slo-recording
+  interval: 30s
+  rules:
+  - record: slo:answer_errors:ratio_rate5m
+    expr: sum(rate(http_requests_total{route="/answer",code=~"5.."}[5m])) / sum(rate(http_requests_total{route="/answer"}[5m]))
+  - record: slo:answer_errors:ratio_rate30m
+    expr: sum(rate(http_requests_total{route="/answer",code=~"5.."}[30m])) / sum(rate(http_requests_total{route="/answer"}[30m]))
+  - record: slo:answer_errors:ratio_rate1h
+    expr: sum(rate(http_requests_total{route="/answer",code=~"5.."}[1h])) / sum(rate(http_requests_total{route="/answer"}[1h]))
+  - record: slo:answer_errors:ratio_rate6h
+    expr: sum(rate(http_requests_total{route="/answer",code=~"5.."}[6h])) / sum(rate(http_requests_total{route="/answer"}[6h]))
+  - record: slo:answer_errors:ratio_rate3d
+    expr: sum(rate(http_requests_total{route="/answer",code=~"5.."}[3d])) / sum(rate(http_requests_total{route="/answer"}[3d]))
+- name: answer-slo-alerts
+  rules:
+  - alert: AnswerErrorBudgetFastBurn
+    expr: slo:answer_errors:ratio_rate1h > 0.072 and slo:answer_errors:ratio_rate5m > 0.072
+    for: 2m
+    labels:
+      severity: page
+      slo: answer-availability
+    annotations:
+      summary: 'answer-availability: burning error budget 14.4x too fast over 1h'
+      runbook_url: https://runbooks.example.com/ask-paddymaddy#error-budget
+  - alert: AnswerErrorBudgetBurn
+    expr: slo:answer_errors:ratio_rate6h > 0.03 and slo:answer_errors:ratio_rate30m > 0.03
+    for: 2m
+    labels:
+      severity: page
+      slo: answer-availability
+    annotations:
+      summary: 'answer-availability: burning error budget 6x too fast over 6h'
+      runbook_url: https://runbooks.example.com/ask-paddymaddy#error-budget
+  - alert: AnswerErrorBudgetSlowBurn
+    expr: slo:answer_errors:ratio_rate3d > 0.005 and slo:answer_errors:ratio_rate6h > 0.005
+    for: 15m
+    labels:
+      severity: ticket
+      slo: answer-availability
+    annotations:
+      summary: 'answer-availability: burning error budget 1x too fast over 3d'
+      runbook_url: https://runbooks.example.com/ask-paddymaddy#error-budget

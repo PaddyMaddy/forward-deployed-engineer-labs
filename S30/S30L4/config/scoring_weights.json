@@ -1,0 +1,7 @@
+{
+  "_note": "Sample weights agreed with the business (PaddyMaddy). Change them here, not in code.",
+  "value": {"business_criticality": 0.5, "business_value": 0.5},
+  "health_penalties": {"support_ended": 1.5, "support_ends_within_12_months": 0.75, "low_team_knowledge": 0.75},
+  "wave_capacity": 4,
+  "today": "2026-11-30"
+}

@@ -1,0 +1,1 @@
+{"project": "itops-agents", "kind": "OWASP agentic red team", "metrics": {"cases_as_expected": 11, "cases_total": 11}, "gate": "PASS", "cases": 11}

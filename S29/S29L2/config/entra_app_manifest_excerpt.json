@@ -1,0 +1,17 @@
+{
+  "_note": "Excerpt of the Tickets API app registration manifest (Microsoft Graph format) in the Entra admin center. Sample ids.",
+  "displayName": "PaddyMaddy Tickets API",
+  "signInAudience": "AzureADMyOrg",
+  "identifierUris": ["api://6e0c4a2b-9d8f-4e1a-b3c5-7a9b1c3d5e7f"],
+  "api": {
+    "requestedAccessTokenVersion": 2,
+    "oauth2PermissionScopes": [
+      {"id": "0b7c2e4a-1f3d-4c5b-9a8e-7d6c5b4a3f2e", "value": "Tickets.Read", "type": "User", "isEnabled": true,
+       "adminConsentDisplayName": "Read tickets", "adminConsentDescription": "Lets the app read tickets for the signed-in user."}
+    ]
+  },
+  "appRoles": [
+    {"id": "4d3c2b1a-0f9e-4d8c-8b7a-6f5e4d3c2b1a", "value": "Tickets.Admin", "displayName": "Tickets administrators",
+     "description": "Can read the audit endpoint.", "allowedMemberTypes": ["User", "Application"], "isEnabled": true}
+  ]
+}

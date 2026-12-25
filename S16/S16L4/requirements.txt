@@ -1,0 +1,5 @@
+torch>=2.15
+transformers>=5.0
+bertviz>=1.4
+matplotlib>=3.10
+pytest>=9.0

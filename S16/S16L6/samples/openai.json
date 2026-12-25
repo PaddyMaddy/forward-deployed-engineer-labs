@@ -1,0 +1,26 @@
+{
+ "zero-shot": {
+  "text": "This ticket should go to the **network** queue: the VPN keeps dropping for the whole office.",
+  "in": 47,
+  "out": 21,
+  "s": 0.81
+ },
+ "role + format": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 87,
+  "out": 24,
+  "s": 0.74
+ },
+ "few-shot": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 188,
+  "out": 24,
+  "s": 0.79
+ },
+ "plan then answer": {
+  "text": "- VPN drops every few minutes\n- whole Denver office affected\n- calls freezing\n{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 117,
+  "out": 50,
+  "s": 1.12
+ }
+}

@@ -1,0 +1,12 @@
+# test: same settings as prod with smaller values, switched off at night
+environment: test
+account_alias: paddymaddy-test
+region: us-east-1
+instance_type: t4g.medium
+min_instances: 1
+max_instances: 2
+multi_az: false
+artifact_retention_days: 30
+log_retention_days: 14
+delete_protection: false
+budget_usd: 150

@@ -1,0 +1,4 @@
+id,title,raised_by,raised_on,description,effort_days,cost_usd,schedule_impact_days,status,decision,decided_by,decided_on
+CR-001,Claimant SMS on registration,Alex Rivera (sample),2027-01-22,Send an SMS with the claim number in addition to the email,4,4000,0,Deferred,Phase 2: needs an SMS gateway contract,Alex Rivera (sample),2027-01-27
+CR-002,Export dashboard to Excel,Alex Rivera (sample),2027-02-05,One-click export of the dashboard tables for the monthly review,0.5,0,0,Approved,Absorbed in sprint 3 as CP-31 (1 point),Alex Rivera (sample),2027-02-05
+CR-003,Flag room and board days above the length of stay,Dr. Robin Hart (sample),2027-02-05,New rule BR-15: compare room and board units (revenue codes 0110-0219) with the days from admission to discharge on per diem contracts and flag for the claims examiner,5,5000,2,Pending decision,,,

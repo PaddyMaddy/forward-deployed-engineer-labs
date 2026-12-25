@@ -1,0 +1,86 @@
+# docker compose up --build        (Compose v2+: no top-level "version:" key)
+name: paddymaddy-summary
+
+services:
+  api:
+    build: .
+    image: paddymaddy/summary-jobs:1.0.0
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["8000:8000"]                       # the only published port
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      DB_HOST: db
+      DB_USER: summary
+      DB_NAME: summary
+      DB_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    networks: [frontend, backend]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    restart: unless-stopped
+    develop:
+      watch:
+        - {action: sync+restart, path: ./app, target: /app/app}
+        - {action: rebuild, path: ./pyproject.toml}
+
+  worker:
+    image: paddymaddy/summary-jobs:1.0.0
+    command: ["python", "-m", "app.worker"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      DB_HOST: db
+      DB_USER: summary
+      DB_NAME: summary
+      DB_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    networks: [backend]
+    depends_on:
+      api: {condition: service_started}
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      disable: true                            # the image's HTTP health check is for the api; the worker serves no port
+    deploy:
+      replicas: 2
+      resources: {limits: {cpus: "0.50", memory: 256M}}
+    restart: unless-stopped
+
+  redis:
+    image: redis:8.2-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redis-data:/data]
+    networks: [backend]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: summary
+      POSTGRES_DB: summary
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes: [pg-data:/var/lib/postgresql]     # PostgreSQL 18 images keep data under /var/lib/postgresql/18/docker
+    networks: [backend]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U summary -d summary"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+networks:
+  frontend: {}
+  backend:
+    internal: true                             # no route to the internet; db and redis are not reachable from outside
+
+volumes:
+  pg-data: {}
+  redis-data: {}
+
+secrets:
+  db_password:
+    file: ./secrets/db_password.txt            # create it with make_secret.sh; git-ignored

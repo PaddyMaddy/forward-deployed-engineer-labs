@@ -1,0 +1,15 @@
+{
+  "_note": "us-east-1 on-demand list prices (USD) from the AWS Price List API, checked 2026-12-01 (Linux EC2, RDS for PostgreSQL). Free tiers are ignored. Prices change: confirm with the AWS Pricing Calculator.",
+  "ec2_hour": {"t4g.small": 0.0168, "t4g.medium": 0.0336, "m7g.large": 0.0816},
+  "rds_hour": {"db.t4g.micro": 0.016, "db.t4g.small": 0.032, "db.m7g.large": 0.168},
+  "rds_multi_az_hour": {"db.t4g.micro": 0.032, "db.t4g.small": 0.065, "db.m7g.large": 0.337},
+  "rds_gp3_gb_month": 0.115,
+  "rds_gp3_multi_az_gb_month": 0.23,
+  "alb_hour": 0.0225,
+  "alb_lcu_hour": 0.008,
+  "nat_hour": 0.045,
+  "nat_gb": 0.045,
+  "s3_gb_month": 0.023,
+  "sqs_million_requests": 0.40,
+  "secret_month": 0.40
+}

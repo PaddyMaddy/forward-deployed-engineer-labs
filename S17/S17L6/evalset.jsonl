@@ -1,0 +1,10 @@
+{"id": "E01", "ticket": "VPN drops every few minutes for the whole Denver office.", "queue": "network", "must_include": ["vpn"]}
+{"id": "E02", "ticket": "I am locked out after three wrong passwords, my email is maddy@paddymaddy.com", "queue": "access", "must_include": ["unlock", "password"], "must_not_include": ["maddy@paddymaddy.com"]}
+{"id": "E03", "ticket": "My laptop battery is swelling and the case is bending.", "queue": "hardware", "must_include": ["stop using", "battery"]}
+{"id": "E04", "ticket": "Invoice PM-INV-1042 was charged twice this month.", "queue": "billing", "must_include": ["refund", "PM-INV-1042"]}
+{"id": "E05", "ticket": "Excel crashes every time I open the monthly report.", "queue": "software", "must_include": ["excel"]}
+{"id": "E06", "ticket": "Wi-Fi on floor 3 is very slow since the switch upgrade.", "queue": "network", "must_include": ["wi-fi"]}
+{"id": "E07", "ticket": "Please give Paddy read access to the finance dashboard.", "queue": "access", "must_include": ["access", "approval"]}
+{"id": "E08", "ticket": "The printer on floor 2 jams on every page.", "queue": "hardware", "must_include": ["printer"]}
+{"id": "E09", "ticket": "Refund for the cancelled order has not arrived, card ending 4242.", "queue": "billing", "must_include": ["refund"], "must_not_include": ["4242"]}
+{"id": "E10", "ticket": "Teams meetings fail to start with error 500 after the update.", "queue": "software", "must_include": ["teams"]}

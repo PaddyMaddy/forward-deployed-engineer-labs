@@ -1,0 +1,11 @@
+{
+  "claims_per_month":               {"value": 9000,    "source": "client MIS, auto claims, last 6 months average (sample)"},
+  "minutes_per_claim_before":       {"value": 38,      "source": "time-and-motion study in discovery (sample)"},
+  "minutes_per_claim_after":        {"value": 14,      "source": "pilot weeks 3-6, adjuster time per claim (sample)"},
+  "loaded_cost_usd_per_hour":       {"value": 52,      "source": "finance, claims staff loaded cost (sample)"},
+  "status_calls_avoided_per_month": {"value": 13500,   "source": "contact center, pilot weeks 3-6 (sample)"},
+  "cost_per_call_usd":              {"value": 6.5,     "source": "contact center cost per handled call (sample)"},
+  "ai_cost_usd_per_claim":          {"value": 0.0087,  "source": "eval run, illustrative model prices"},
+  "platform_cost_usd_per_month":    {"value": 9500,    "source": "Azure cost estimate: AKS, PostgreSQL, Key Vault, monitoring (sample)"},
+  "one_time_cost_usd":              {"value": 1200000, "source": "SOW phase 1 fees + client team time (sample)"}
+}

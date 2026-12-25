@@ -1,0 +1,2 @@
+{"id": "KB-101", "title": "Reset your VPN profile", "text": "Open the VPN client, remove the old profile and sign in again with single sign-on. The new profile is pushed within five minutes."}
+{"id": "KB-102", "title": "Payroll export rerun", "text": "If the nightly payroll export fails, fix the rej

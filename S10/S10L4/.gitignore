@@ -1,0 +1,5 @@
+secrets/partner.json
+secrets/*.tmp
+.env
+.venv/
+__pycache__/

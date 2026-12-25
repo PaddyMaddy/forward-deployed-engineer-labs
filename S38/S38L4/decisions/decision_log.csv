@@ -1,0 +1,5 @@
+id,date,decision,by,context,link
+DEC-07,2027-01-12,US-region processing under a signed BAA confirmed in writing for the chosen model; ADR-0002 condition met,Riley Bennett (sample),Procurement letter (sample),R-01 closed
+DEC-08,2027-01-27,CR-001 claimant SMS deferred to phase 2,Alex Rivera (sample),Needs an SMS gateway contract,CR-001
+DEC-09,2027-02-05,PoC exit met (96.4% critical-field accuracy on 1000 claims; 58% straight-through candidates; $0.0068 model cost per claim): start pilot build,Alex Rivera and Jordan Lee (sample),Sprint 2 review and PoC readout,Stage plan
+DEC-10,2027-02-05,CR-002 dashboard export approved and absorbed in sprint 3,Alex Rivera (sample),1 point,CR-002

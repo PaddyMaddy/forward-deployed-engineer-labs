@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "PaddyMaddy - Incident webhook consumer",
+    "description": "Signs a Standard Webhooks request in the pre-request script and sends the SAME event 3 times, then checks the stats.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Send incident event",
+      "event": [
+        {"listen": "prerequest", "script": {"type": "text/javascript", "exec": [
+          "const cryptojs = require('crypto-js');",
+          "if (!pm.collectionVariables.get('msg_id')) { pm.collectionVariables.set('msg_id', 'msg_postman_' + Date.now()); }",
+          "const body = JSON.stringify({type: 'incident.created', data: {number: 'INC0010003', caller: 'paddy@paddymaddy.com'}});",
+          "pm.request.body.raw = body;",
+          "const ts = Math.floor(Date.now() / 1000).toString();",
+          "const key = cryptojs.enc.Base64.parse(pm.environment.get('webhook_secret').replace('whsec_', ''));",
+          "const sig = cryptojs.HmacSHA256(pm.collectionVariables.get('msg_id') + '.' + ts + '.' + body, key).toString(cryptojs.enc.Base64);",
+          "pm.request.headers.upsert({key: 'webhook-id', value: pm.collectionVariables.get('msg_id')});",
+          "pm.request.headers.upsert({key: 'webhook-timestamp', value: ts});",
+          "pm.request.headers.upsert({key: 'webhook-signature', value: 'v1,' + sig});"
+        ]}},
+        {"listen": "test", "script": {"type": "text/javascript", "exec": [
+          "const n = Number(pm.collectionVariables.get('sent') || 0) + 1;",
+          "pm.collectionVariables.set('sent', n);",
+          "if (n === 1) { pm.test('first delivery accepted (202)', () => pm.response.to.have.status(202)); }",
+          "else { pm.test('delivery ' + n + ' is a duplicate (200)', () => pm.expect(pm.response.json().status).to.eql('duplicate')); }",
+          "if (n < 3) { pm.execution.setNextRequest('Send incident event'); }"
+        ]}}
+      ],
+      "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{}"},
+                  "url": {"raw": "{{baseUrl}}/webhooks/servicenow", "host": ["{{baseUrl}}"], "path": ["webhooks", "servicenow"]}}
+    },
+    {
+      "name": "Stats",
+      "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+        "pm.test('no event stored twice', () => {",
+        "  const s = pm.response.json();",
+        "  pm.expect(s.deliveries).to.be.at.least(s.pending + s.processing + s.done + s.dead);",
+        "});"
+      ]}}],
+      "request": {"method": "GET", "url": {"raw": "{{baseUrl}}/admin/stats", "host": ["{{baseUrl}}"], "path": ["admin", "stats"]}}
+    }
+  ],
+  "variable": [{"key": "msg_id", "value": ""}, {"key": "sent", "value": "0"}]
+}

@@ -1,0 +1,6 @@
+fastapi[standard]>=0.165
+pytest>=9.2
+langchain-core>=1.8
+# optional, for real models:
+# langchain-anthropic>=1.7
+# langchain-openai>=1.8

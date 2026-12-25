@@ -1,0 +1,41 @@
+{
+ "id": "to_be_priorauth",
+ "name": "Prior authorization, TO-BE (Cascade Mutual Health, sample)",
+ "lanes": [
+  {"id": "Lane_Provider", "name": "Requesting provider"},
+  {"id": "Lane_ClaimPilot", "name": "ClaimPilot"},
+  {"id": "Lane_Coord", "name": "Intake coordinator"},
+  {"id": "Lane_Doctor", "name": "Clinical reviewer / medical director"},
+  {"id": "Lane_Core", "name": "CoreClaims prior auth module"}
+ ],
+ "nodes": [
+  {"id": "Start_Request", "type": "startEvent", "name": "Prior auth request emailed", "lane": "Lane_Provider", "col": 0},
+  {"id": "Task_Extract", "type": "serviceTask", "name": "Extract form, estimate and notes with confidence", "lane": "Lane_ClaimPilot", "col": 1},
+  {"id": "Task_Rules", "type": "businessRuleTask", "name": "Rules: completeness, eligibility, PA-required list, gold card", "lane": "Lane_ClaimPilot", "col": 2},
+  {"id": "Gw_Route", "type": "exclusiveGateway", "name": "Route", "lane": "Lane_ClaimPilot", "col": 3},
+  {"id": "Task_Query", "type": "sendTask", "name": "Request information at once (template)", "lane": "Lane_ClaimPilot", "col": 4, "dy": 45},
+  {"id": "Evt_Reply", "type": "intermediateCatchEvent", "event": "message", "name": "Provider replies", "lane": "Lane_Provider", "col": 4},
+  {"id": "Task_Verify", "type": "userTask", "name": "Verify flagged fields", "lane": "Lane_Coord", "col": 4},
+  {"id": "Task_Key", "type": "serviceTask", "name": "Create UM case (SOAP) and queue for a nurse", "lane": "Lane_Core", "col": 5},
+  {"id": "Task_Review", "type": "userTask", "name": "Nurse reviews request and summary against criteria", "lane": "Lane_Doctor", "col": 6},
+  {"id": "Gw_Decision", "type": "exclusiveGateway", "name": "Decision", "lane": "Lane_Doctor", "col": 7},
+  {"id": "Task_Letter", "type": "sendTask", "name": "Send authorization letter", "lane": "Lane_ClaimPilot", "col": 8},
+  {"id": "End_Decided", "type": "endEvent", "name": "Provider informed (expedited target 24 hours)", "lane": "Lane_Provider", "col": 9}
+ ],
+ "flows": [
+  {"id": "F01", "from": "Start_Request", "to": "Task_Extract"},
+  {"id": "F02", "from": "Task_Extract", "to": "Task_Rules"},
+  {"id": "F03", "from": "Task_Rules", "to": "Gw_Route"},
+  {"id": "F04", "from": "Gw_Route", "to": "Task_Query", "name": "Incomplete"},
+  {"id": "F05", "from": "Task_Query", "to": "Evt_Reply"},
+  {"id": "F06", "from": "Evt_Reply", "to": "Task_Extract"},
+  {"id": "F07", "from": "Gw_Route", "to": "Task_Verify", "name": "Flagged fields"},
+  {"id": "F08", "from": "Gw_Route", "to": "Task_Key", "name": "All checks pass"},
+  {"id": "F09", "from": "Task_Verify", "to": "Task_Key"},
+  {"id": "F10", "from": "Task_Key", "to": "Task_Review"},
+  {"id": "F11", "from": "Task_Review", "to": "Gw_Decision"},
+  {"id": "F12", "from": "Gw_Decision", "to": "Task_Letter", "name": "Approve, partial or deny"},
+  {"id": "F13", "from": "Gw_Decision", "to": "Task_Query", "name": "Query"},
+  {"id": "F14", "from": "Task_Letter", "to": "End_Decided"}
+ ]
+}

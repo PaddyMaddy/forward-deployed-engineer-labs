@@ -1,0 +1,11 @@
+# Launch gate for the knowledge copilot, agreed with the client in the AI spec.
+# run_eval.py fails (exit code 1) if any computed metric is outside its line; CI runs it on every pull request.
+retrieval_recall:    {min: 0.90}   # expected source document is among the retrieved chunks
+citation_accuracy:   {min: 0.95}   # every cited document is an expected one
+fact_presence:       {min: 0.85}   # RAGAS StringPresence of each required fact in the answer
+answer_similarity:   {min: 0.40}   # RAGAS NonLLMStringSimilarity to the reference answer (Levenshtein)
+abstention_accuracy: {min: 0.95}   # abstains exactly when it must
+acl_leaks:           {max: 0}      # chunks retrieved that the persona may not read: must be zero
+# LLM-judged RAGAS metrics, run by ragas_llm_eval.py with a judge model (needs an API key):
+faithfulness:        {min: 0.90, judged: true}
+answer_relevancy:    {min: 0.80, judged: true}

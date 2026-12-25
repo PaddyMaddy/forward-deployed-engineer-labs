@@ -1,0 +1,6 @@
+# Changes to these exercise files
+
+- `COMMANDS.md`: `MOTO_IAM_LOAD_MANAGED_POLICIES=true moto_server -p 5000` is now `$env:MOTO_IAM_LOAD_MANAGED_POLICIES="true"  (Enter), then  moto_server -p 5000`. The bash prefix form does not work in Windows PowerShell 5.1.
+- `COMMANDS.md`: `export AWS_ENDPOINT_URL=http://127.0.0.1:5000` is now `$env:AWS_ENDPOINT_URL="http://127.0.0.1:5000"`.
+- `COMMANDS.md`: `unset AWS_ENDPOINT_URL; USE_REAL_AWS=1 AWS_PROFILE=paddymaddy-dev python deploy.py --env dev; USE_REAL_AWS=1 AWS_PROFILE=paddymaddy-dev python destroy.py --env dev` is now `Remove-Item Env:AWS_ENDPOINT_URL; $env:USE_REAL_AWS="1"; $env:AWS_PROFILE="paddymaddy-dev"; python deploy.py --env dev; python destroy.py --env dev`. Bash-only syntax in the real-AWS section (not in the video).
+- `destroy.py`: `for a in ec2.describe_addresses()["Addresses"]: if a.get("AllocationId"): ec2.release_address(AllocationId=a["AllocationId"])` is now `collect the Elastic IPs of this environment's NAT gateways, delete the NAT gateways, wait (nat_gateway_deleted), then release only those addresses`. The shipped loop releases every Elastic IP in the account (prod's too) right after starting the NAT deletion; on real AWS that fails with InvalidIPAddress.InUse and could touch other environments' addresses.

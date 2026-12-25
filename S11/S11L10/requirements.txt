@@ -1,0 +1,9 @@
+fastapi>=0.165
+uvicorn>=0.55
+pydantic[email]>=2.14
+httpx>=0.29
+gradio>=6.32
+streamlit>=1.67
+pandas>=3.0
+pytest>=9.2
+httpx2>=2.14

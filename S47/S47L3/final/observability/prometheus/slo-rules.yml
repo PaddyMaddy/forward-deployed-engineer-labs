@@ -1,0 +1,46 @@
+# SLOs for the knowledge copilot (Prometheus rules; load with rule_files in prometheus.yml).
+# SLO 1 availability: 99.5% of /ask requests succeed (outcome != error) over 30 days.
+# SLO 2 latency: 95% of /ask requests finish within 3 seconds over 30 days.
+# Alerts use multi-window, multi-burn-rate rules (fast burn pages, slow burn opens a ticket).
+groups:
+  - name: copilot-slo-recording
+    rules:
+      - record: copilot:error_ratio:rate5m
+        expr: sum(rate(copilot_requests_total{outcome="error"}[5m])) / clamp_min(sum(rate(copilot_requests_total[5m])), 1e-9)
+      - record: copilot:error_ratio:rate1h
+        expr: sum(rate(copilot_requests_total{outcome="error"}[1h])) / clamp_min(sum(rate(copilot_requests_total[1h])), 1e-9)
+      - record: copilot:error_ratio:rate6h
+        expr: sum(rate(copilot_requests_total{outcome="error"}[6h])) / clamp_min(sum(rate(copilot_requests_total[6h])), 1e-9)
+      - record: copilot:slow_ratio:rate1h
+        expr: 1 - (sum(rate(copilot_request_duration_seconds_bucket{le="3.0"}[1h])) / clamp_min(sum(rate(copilot_request_duration_seconds_count[1h])), 1e-9))
+      - record: copilot:abstain_ratio:rate1h
+        expr: sum(rate(copilot_requests_total{outcome="abstained"}[1h])) / clamp_min(sum(rate(copilot_requests_total[1h])), 1e-9)
+  - name: copilot-slo-alerts
+    rules:
+      - alert: CopilotAvailabilityFastBurn
+        # 14.4x burn of a 0.5% error budget: 2% of the monthly budget gone in 1 hour
+        expr: copilot:error_ratio:rate1h > (14.4 * 0.005) and copilot:error_ratio:rate5m > (14.4 * 0.005)
+        for: 2m
+        labels: {severity: page, service: knowledge-copilot}
+        annotations:
+          summary: "Copilot error budget burning fast (1h error ratio {{ $value | humanizePercentage }})"
+          runbook_url: "https://wiki.paddymaddy.com/runbooks/knowledge-copilot#availability"
+      - alert: CopilotAvailabilitySlowBurn
+        expr: copilot:error_ratio:rate6h > (6 * 0.005)
+        for: 15m
+        labels: {severity: ticket, service: knowledge-copilot}
+        annotations:
+          summary: "Copilot error budget burning (6h error ratio {{ $value | humanizePercentage }})"
+      - alert: CopilotLatencySLOBurn
+        expr: copilot:slow_ratio:rate1h > (14.4 * 0.05)
+        for: 5m
+        labels: {severity: page, service: knowledge-copilot}
+        annotations:
+          summary: "More than 72% of copilot answers slower than 3 s in the last hour"
+      - alert: CopilotAbstentionSpike
+        # Not an SLO: a quality signal. A jump in "I can't find this" usually means ingestion broke.
+        expr: copilot:abstain_ratio:rate1h > 0.40
+        for: 30m
+        labels: {severity: ticket, service: knowledge-copilot}
+        annotations:
+          summary: "Copilot abstains on {{ $value | humanizePercentage }} of questions (check ingestion)"

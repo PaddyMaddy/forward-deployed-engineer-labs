@@ -1,0 +1,26 @@
+{
+ "zero-shot": {
+  "text": "The ticket belongs in the network queue.",
+  "in": 91,
+  "out": 10,
+  "s": 0.21
+ },
+ "role + format": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 140,
+  "out": 24,
+  "s": 0.24
+ },
+ "few-shot": {
+  "text": "{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 238,
+  "out": 24,
+  "s": 0.26
+ },
+ "plan then answer": {
+  "text": "- VPN dropping\n- whole office\n- calls freezing\n{\"queue\": \"network\", \"priority\": 2, \"reason\": \"VPN drops for whole office, calls affected\"}",
+  "in": 170,
+  "out": 47,
+  "s": 0.33
+ }
+}

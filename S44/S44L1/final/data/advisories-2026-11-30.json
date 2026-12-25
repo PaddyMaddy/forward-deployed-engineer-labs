@@ -1,0 +1,20 @@
+{
+ "log4net@2.0.10": [
+  {
+   "ghsa": "GHSA-4f7c-pmjv-c25w",
+   "cve": "CVE-2026-40021",
+   "severity": "medium",
+   "summary": "Apache Log4net: Silent log event loss in XmlLayout and XmlLayoutSchemaLog4J due to unescaped XML 1.0 forbidden characters",
+   "fixed_in": "3.3.0"
+  }
+ ],
+ "Newtonsoft.Json@12.0.1": [
+  {
+   "ghsa": "GHSA-5crp-9r3c-p9vr",
+   "cve": "CVE-2024-21907",
+   "severity": "high",
+   "summary": "Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+   "fixed_in": "13.0.1"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "paddymaddy-tickets": {
+      "command": "python",
+      "args": ["C:\\paddymaddy-demo\\mcp-server\\tickets_server.py"]
+    }
+  }
+}

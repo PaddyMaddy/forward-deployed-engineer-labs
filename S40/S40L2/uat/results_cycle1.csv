@@ -1,0 +1,21 @@
+scenario,cycle,executed_on,status,actual,defects
+UAT-01,1,2027-03-01,Pass,As expected,
+UAT-02,1,2027-03-02,Pass,As expected,
+UAT-03,1,2027-03-03,Fail,Hospital name from a Spanish stamp is garbled,DEF-07
+UAT-04,1,2027-03-04,Pass,As expected,
+UAT-05,1,2027-03-05,Pass,As expected,
+UAT-06,1,2027-03-01,Fail,Registered with claimed amount 52400.00 (gross); bill labels non-covered charges 'Non-Covered Items',DEF-01
+UAT-07,1,2027-03-02,Fail,"Highlight shown on page 1, value is on page 3",DEF-03
+UAT-08,1,2027-03-03,Pass,As expected,
+UAT-09,1,2027-03-04,Pass,As expected,
+UAT-10,1,2027-03-05,Fail,Email after 22 minutes,DEF-05
+UAT-11,1,2027-03-01,Pass,As expected,
+UAT-12,1,2027-03-02,Fail,"Oldest age counted from last update, not receipt",DEF-06
+UAT-13,1,2027-03-03,Fail,Two ServiceNow incidents for one outage,DEF-04
+UAT-14,1,,Not run,CR-003 build arrives in cycle 2,
+UAT-15,1,2027-03-05,Pass,As expected,
+UAT-16,1,2027-03-01,Fail,Not detected: patient control number with spaces 'SMC - IP - 27 - 00451',DEF-02
+UAT-17,1,2027-03-02,Pass,As expected,
+UAT-18,1,2027-03-03,Pass,As expected,
+UAT-19,1,2027-03-04,Pass,As expected,
+UAT-20,1,2027-03-05,Blocked,Load generator not installed in UAT,

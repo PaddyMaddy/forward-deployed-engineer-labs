@@ -1,0 +1,121 @@
+ticket_id,text,queue
+TCK-0001,"VPN drops every few minutes from the Austin office",network
+TCK-0002,"Wi-Fi is very slow on floor 3 in Denver",network
+TCK-0003,"Cannot reach the intranet over VPN since this morning",network
+TCK-0004,"DNS lookups fail for internal sites in Chicago",network
+TCK-0005,"High latency to the ERP server from Austin",network
+TCK-0006,"Network share not reachable after the switch upgrade",network
+TCK-0007,"Video calls freeze, packet loss on the Seattle link",network
+TCK-0008,"Remote desktop disconnects when the VPN reconnects",network
+TCK-0009,"Firewall blocks the new supplier portal",network
+TCK-0010,"Internet down for the whole Denver branch",network
+TCK-0011,"Proxy error 502 when opening the CRM",network
+TCK-0012,"Office printers unreachable over the network on floor 7",network
+TCK-0013,"Hi team, vPN drops every few minutes from the Chicago office",network
+TCK-0014,"Urgent: wi-Fi is very slow on floor 2 in Austin",network
+TCK-0015,"Hi team, cannot reach the intranet over VPN since this morning",network
+TCK-0016,"Urgent: dNS lookups fail for internal sites in Seattle",network
+TCK-0017,"Hi team, high latency to the ERP server from Chicago",network
+TCK-0018,"Urgent: network share not reachable after the switch upgrade",network
+TCK-0019,"Hi team, video calls freeze, packet loss on the Denver link",network
+TCK-0020,"Urgent: remote desktop disconnects when the VPN reconnects",network
+TCK-0021,"Hi team, firewall blocks the new supplier portal",network
+TCK-0022,"Urgent: internet down for the whole Austin branch",network
+TCK-0023,"Hi team, proxy error 502 when opening the CRM",network
+TCK-0024,"Urgent: office printers unreachable over the network on floor 5",network
+TCK-0025,"Locked out of my account after three wrong passwords",access
+TCK-0026,"MFA prompt never arrives on my new phone",access
+TCK-0027,"Need access to the finance shared drive",access
+TCK-0028,"SSO login loops back to the sign-in page",access
+TCK-0029,"Password reset link expired before I used it",access
+TCK-0030,"New joiner Maddy needs an account and email",access
+TCK-0031,"Cannot log in to ServiceNow, says user not authenticated",access
+TCK-0032,"Please remove access for the contractor who left",access
+TCK-0033,"Admin rights needed to install the approved tool",access
+TCK-0034,"Account disabled after the holiday, please unlock",access
+TCK-0035,"MFA token lost, need a temporary access code",access
+TCK-0036,"Request read access to the sales dashboard for Maddy",access
+TCK-0037,"Hi team, locked out of my account after three wrong passwords",access
+TCK-0038,"Urgent: mFA prompt never arrives on my new phone",access
+TCK-0039,"Hi team, need access to the finance shared drive",access
+TCK-0040,"Urgent: sSO login loops back to the sign-in page",access
+TCK-0041,"Hi team, password reset link expired before I used it",access
+TCK-0042,"Urgent: new joiner Paddy needs an account and email",access
+TCK-0043,"Hi team, cannot log in to ServiceNow, says user not authenticated",access
+TCK-0044,"Urgent: please remove access for the contractor who left",access
+TCK-0045,"Hi team, admin rights needed to install the approved tool",access
+TCK-0046,"Urgent: account disabled after the holiday, please unlock",access
+TCK-0047,"Hi team, mFA token lost, need a temporary access code",access
+TCK-0048,"Urgent: request read access to the sales dashboard for Paddy",access
+TCK-0049,"Laptop battery swelling and the case is bending",hardware
+TCK-0050,"Monitor flickers and goes black every hour",hardware
+TCK-0051,"Keyboard keys stuck after a coffee spill",hardware
+TCK-0052,"Printer on floor 7 jams on every page",hardware
+TCK-0053,"Docking station does not detect the second screen",hardware
+TCK-0054,"Laptop overheats and shuts down during calls",hardware
+TCK-0055,"Headset microphone not working with the laptop",hardware
+TCK-0056,"Need a replacement charger for the Chicago office",hardware
+TCK-0057,"Laptop screen cracked in transit",hardware
+TCK-0058,"Mouse and webcam disconnect at random",hardware
+TCK-0059,"Desk phone shows no dial tone",hardware
+TCK-0060,"Hard disk making clicking noises, laptop very slow",hardware
+TCK-0061,"Hi team, laptop battery swelling and the case is bending",hardware
+TCK-0062,"Urgent: monitor flickers and goes black every hour",hardware
+TCK-0063,"Hi team, keyboard keys stuck after a coffee spill",hardware
+TCK-0064,"Urgent: printer on floor 5 jams on every page",hardware
+TCK-0065,"Hi team, docking station does not detect the second screen",hardware
+TCK-0066,"Urgent: laptop overheats and shuts down during calls",hardware
+TCK-0067,"Hi team, headset microphone not working with the laptop",hardware
+TCK-0068,"Urgent: need a replacement charger for the Seattle office",hardware
+TCK-0069,"Hi team, laptop screen cracked in transit",hardware
+TCK-0070,"Urgent: mouse and webcam disconnect at random",hardware
+TCK-0071,"Hi team, desk phone shows no dial tone",hardware
+TCK-0072,"Urgent: hard disk making clicking noises, laptop very slow",hardware
+TCK-0073,"Invoice PM-INV-1042 was charged twice this month",billing
+TCK-0074,"Refund for the cancelled order has not arrived",billing
+TCK-0075,"Payment failed but the card was charged",billing
+TCK-0076,"Need a corrected invoice with the new company address",billing
+TCK-0077,"Billing statement shows a fee we did not agree",billing
+TCK-0078,"Credit note missing for invoice PM-INV-3307",billing
+TCK-0079,"Please change the billing contact to Paddy",billing
+TCK-0080,"Tax amount on invoice PM-INV-2210 looks wrong",billing
+TCK-0081,"Subscription renewed at the old price",billing
+TCK-0082,"Overdue reminder sent although we paid invoice PM-INV-1042",billing
+TCK-0083,"Need copies of all invoices for the audit",billing
+TCK-0084,"Card on file expired, update payment method",billing
+TCK-0085,"Hi team, invoice PM-INV-1042 was charged twice this month",billing
+TCK-0086,"Urgent: refund for the cancelled order has not arrived",billing
+TCK-0087,"Hi team, payment failed but the card was charged",billing
+TCK-0088,"Urgent: need a corrected invoice with the new company address",billing
+TCK-0089,"Hi team, billing statement shows a fee we did not agree",billing
+TCK-0090,"Urgent: credit note missing for invoice PM-INV-3307",billing
+TCK-0091,"Hi team, please change the billing contact to Maddy",billing
+TCK-0092,"Urgent: tax amount on invoice PM-INV-2210 looks wrong",billing
+TCK-0093,"Hi team, subscription renewed at the old price",billing
+TCK-0094,"Urgent: overdue reminder sent although we paid invoice PM-INV-1042",billing
+TCK-0095,"Hi team, need copies of all invoices for the audit",billing
+TCK-0096,"Urgent: card on file expired, update payment method",billing
+TCK-0097,"Excel crashes when opening the monthly report",software
+TCK-0098,"CRM app shows an error after the update",software
+TCK-0099,"Outlook stuck on loading profile",software
+TCK-0100,"Teams meetings fail to start with error 500",software
+TCK-0101,"PDF editor licence expired for Paddy",software
+TCK-0102,"ERP report export to CSV is empty",software
+TCK-0103,"Browser extension blocks the HR portal",software
+TCK-0104,"Need the latest version of the analytics tool installed",software
+TCK-0105,"App freezes when saving large files",software
+TCK-0106,"Antivirus quarantined the build tool by mistake",software
+TCK-0107,"Calendar sync between phone and laptop broken",software
+TCK-0108,"Database client cannot connect after the upgrade",software
+TCK-0109,"Hi team, excel crashes when opening the monthly report",software
+TCK-0110,"Urgent: cRM app shows an error after the update",software
+TCK-0111,"Hi team, outlook stuck on loading profile",software
+TCK-0112,"Urgent: teams meetings fail to start with error 500",software
+TCK-0113,"Hi team, pDF editor licence expired for Maddy",software
+TCK-0114,"Urgent: eRP report export to CSV is empty",software
+TCK-0115,"Hi team, browser extension blocks the HR portal",software
+TCK-0116,"Urgent: need the latest version of the analytics tool installed",software
+TCK-0117,"Hi team, app freezes when saving large files",software
+TCK-0118,"Urgent: antivirus quarantined the build tool by mistake",software
+TCK-0119,"Hi team, calendar sync between phone and laptop broken",software
+TCK-0120,"Urgent: database client cannot connect after the upgrade",software

@@ -1,0 +1,9 @@
+fastapi>=0.165
+uvicorn>=0.55
+httpx>=0.29
+pyjwt[crypto]>=2.15
+cryptography>=50.0
+pytest>=9.0
+pydantic>=2.12
+# optional, for the PostgreSQL path
+# psycopg[binary]>=3.3

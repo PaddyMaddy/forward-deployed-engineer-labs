@@ -1,0 +1,7 @@
+[
+  {"id": "PM-1001", "customer": "Paddy", "city": "Austin", "items": [{"sku": "KB-01", "qty": 2, "price": 49.99}, {"sku": "MS-02", "qty": 1, "price": 24.99}], "status": "paid"},
+  {"id": "PM-1002", "customer": "Maddy", "city": "Denver", "items": [{"sku": "MN-27", "qty": 1, "price": 229.99}], "status": "paid"},
+  {"id": "PM-1003", "customer": "Paddy", "city": "Austin", "items": [{"sku": "CB-03", "qty": 3, "price": 9.99}], "status": "refunded"},
+  {"id": "PM-1004", "customer": "Acme Retail (sample)", "city": "Seattle", "items": [{"sku": "KB-01", "qty": 10, "price": 45.99}], "status": "paid"},
+  {"id": "PM-1005", "customer": "Maddy", "city": "Denver", "items": [{"sku": "MS-02", "qty": "two", "price": 24.99}], "status": "paid"}
+]

@@ -1,0 +1,7 @@
+vendor/
+out/
+bin/
+obj/
+.venv/
+__pycache__/
+*.db
