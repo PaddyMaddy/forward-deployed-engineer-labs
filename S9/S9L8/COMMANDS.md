@@ -14,7 +14,8 @@ python worker.py
 
 ```bash
 curl -i -X POST http://127.0.0.1:8000/v1/reports -H 'Content-Type: application/json' -d '{"status":"open","step_delay_s":0.2}'
-curl -N http://127.0.0.1:8000/v1/jobs/<job_id>/events
+# Use this instead: J=$(curl -s -X POST http://127.0.0.1:8000/v1/reports -H 'Content-Type: application/json' -d '{"status":"open","step_delay_s":1}' | grep -o '[0-9a-f]\{12\}'); curl -N http://127.0.0.1:8000/v1/jobs/$J/events (With step_delay_s 0.2 the job finishes in under a second, so connecting by hand shows only 'done'. Submitting and following in one line, with a 1 s step, shows progress 25, 50, 75, 100)
+# (bash form, not for Windows PowerShell) curl -N http://127.0.0.1:8000/v1/jobs/<job_id>/events
 curl http://127.0.0.1:8000/v1/reports/<job_id>.csv
 curl 'http://127.0.0.1:8000/v1/tickets/export.csv?rows=5'
 ```
@@ -24,9 +25,3 @@ curl 'http://127.0.0.1:8000/v1/tickets/export.csv?rows=5'
 ```bash
 pytest -q
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `curl -N http://127.0.0.1:8000/v1/jobs/<job_id>/events (typed after the POST)`: J=$(curl -s -X POST http://127.0.0.1:8000/v1/reports -H 'Content-Type: application/json' -d '{"status":"open","step_delay_s":1}' | grep -o '[0-9a-f]\{12\}'); curl -N http://127.0.0.1:8000/v1/jobs/$J/events. With step_delay_s 0.2 the job finishes in under a second, so connecting by hand shows only 'done'. Submitting and following in one line, with a 1 s step, shows progress 25, 50, 75, 100.

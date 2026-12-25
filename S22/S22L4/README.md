@@ -95,8 +95,7 @@ Turn scanned documents into trusted data: positions and confidence for every val
 Open a terminal in this folder and follow `COMMANDS.md` in order. The sections are:
 
 1. Run
-2. Corrections (use these instead)
-3. Programs to install first
+2. Programs to install first
 
 ## Note about the video
 In the video, some steps are shown as pre-recorded simulations because they need accounts, paid resources, live services or other people. The commands in `COMMANDS.md` are the same. Simulated in the video:

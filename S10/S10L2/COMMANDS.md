@@ -2,6 +2,13 @@
 
 Every command shown in the video, in order. Run them from the top folder of these exercise files.
 
+
+**Also run:**
+
+```
+$env:WEBHOOK_SECRET="<value>"
+```
+
 ## 1. Setup
 
 ```bash
@@ -32,7 +39,7 @@ python send_event.py --number INC0010102 --times 3
 curl.exe -s -X POST http://127.0.0.1:8000/webhooks/servicenow -H "webhook-id: msg_fake" -H "webhook-timestamp: $([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())" -H "webhook-signature: v1,AAAA" -d "{}"
 python send_event.py --number INC0010103 --simulate flaky
 python send_event.py --number INC0010104 --simulate down --id msg_down_demo
-curl -s http://127.0.0.1:8000/admin/stats
+curl.exe -s http://127.0.0.1:8000/admin/stats
 curl -s http://127.0.0.1:8000/admin/dlq
 curl -s -X POST http://127.0.0.1:8000/admin/dlq/msg_down_demo/replay
 ```
@@ -49,10 +56,3 @@ python sqs_demo.py --aws   # real AWS account, creates two queues
 ```bash
 pytest -q
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `curl -s http://127.0.0.1:8000/admin/stats (and /admin/dlq, POST replay)`: `curl.exe -s ...`. Use curl.exe in PowerShell.
-- Instead of `export WEBHOOK_SECRET=<value>`: `$env:WEBHOOK_SECRET="<value>"`.

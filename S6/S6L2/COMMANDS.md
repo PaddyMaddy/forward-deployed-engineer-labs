@@ -22,7 +22,7 @@ claude
 
 ```bash
 npm install -g @openai/codex
-codex
+codex --no-daemon
 # /permissions, /model; paste TASK.md
 codex exec "$(cat TASK.md)"   # non-interactive run
 ```
@@ -34,9 +34,3 @@ cd ../final
 pytest -q tests/test_rules.py
 pytest -q tests/test_agent_configs.py   # the two tests of the settings checker
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `codex`: codex --no-daemon.

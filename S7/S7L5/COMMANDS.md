@@ -13,7 +13,7 @@ pytest -q
 ## 2. MySQL (needs a MySQL server, e.g. docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=change-me mysql:9.7)
 
 ```bash
-mysql -h 127.0.0.1 -u root -p
+mysql -h 127.0.0.1 -u root
 CREATE DATABASE servicedesk; USE servicedesk;
 SOURCE schema_mysql.sql;
 SHOW TABLES;
@@ -56,9 +56,3 @@ UPDATE support_contracts SET hours_left = hours_left + 1 WHERE customer_id = 1;
 -- the session without the error
 COMMIT;
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `mysql -h 127.0.0.1 -u root -p`: `mysql -h 127.0.0.1 -u root`.

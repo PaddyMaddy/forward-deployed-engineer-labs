@@ -89,7 +89,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 4. Send events (terminal 2)
 5. SQS
 6. Tests
-7. Corrections (use these instead)
 
 ## Note about the video
 In the video, some steps are shown as pre-recorded simulations because they need accounts, paid resources, live services or other people. The commands in `COMMANDS.md` are the same. Simulated in the video:

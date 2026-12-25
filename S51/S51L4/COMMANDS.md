@@ -35,6 +35,9 @@ python scripts/demo_flow.py
 
 (bash: the same line.)
 
+
+> **Step:** start the claims API (uvicorn claims_api.app:app --port 8000, plus the payments mock on 8083 for approvals), npm run start in web, open http://localhost:3000. 
+
 ## 4. The claims web app
 
 ```powershell
@@ -42,7 +45,7 @@ cd web; npm install; npm run build
 ```
 
 ```bash
-cd web && npm install && npm run build
+cd web; npm install; npm run build
 ```
 
 To use it in a browser, start the claims API in the project folder (`uvicorn claims_api.app:app --port 8000`; for approvals also `uvicorn integrations.mock_payments:app --port 8083`), then in `web` run `npm run start` and open http://localhost:3000. The pages call the API at `NEXT_PUBLIC_API_URL` (default http://localhost:8000).
@@ -54,10 +57,3 @@ pytest -q
 ```
 
 (bash: the same line.)
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `cd web && npm install && npm run build`: `cd web; npm install; npm run build`.
-- Instead of `4. Use the web app. (no command to start it)`: start the claims API (uvicorn claims_api.app:app --port 8000, plus the payments mock on 8083 for approvals), npm run start in web, open http://localhost:3000.

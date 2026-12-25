@@ -12,7 +12,8 @@ uvicorn app.main:app --port 8000
 ## 2. Use it
 
 ```bash
-TOKEN=$(curl -s -X POST http://127.0.0.1:8000/v1/auth/token -d 'username=maddy&password=Maddy 2026 demo' | python -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
+# Use this instead: read -rsp 'Password: ' PW; then curl -d username=... --data-urlencode "password=$PW"; response printed with the access token masked (Passwords and tokens must stay off screen)
+# (bash form, not for Windows PowerShell) TOKEN=$(curl -s -X POST http://127.0.0.1:8000/v1/auth/token -d 'username=maddy&password=Maddy 2026 demo' | python -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
 curl -i -X POST http://127.0.0.1:8000/v1/assist -H "Authorization: Bearer $TOKEN" -H 'Idempotency-Key: k-0001-demo' -H 'Content-Type: application/json' -d '{"title":"VPN drops every 10 minutes","description":"Austin office, since the client update."}'
 # send the same command again: idempotent-replayed: true
 curl -i -X POST http://127.0.0.1:8000/v1/assist -H "Authorization: Bearer $TOKEN" -H 'Idempotency-Key: k-0002-demo' -H 'Content-Type: application/json' -d '{"title":"VPN drops every 10 minutes","description":"Austin office, since the client update."}'
@@ -37,9 +38,3 @@ docker run --rm -p 8000:8000 -e JWT_SECRET=$JWT_SECRET paddymaddy/assist-api:1.0
 ```bash
 pytest -q
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `TOKEN=$(curl ... -d 'username=maddy&password=<sample password>' ...) (same for ADMIN with paddy)`: `read -rsp 'Password: ' PW; then curl -d username=... --data-urlencode "password=$PW"; response printed with the access token masked`. Passwords and tokens must stay off screen.

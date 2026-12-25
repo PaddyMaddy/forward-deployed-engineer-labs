@@ -6,7 +6,8 @@ Every command shown in the video, in order. Run them from the top folder of thes
 
 ```bash
 docker compose up -d
-docker exec kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --create --topic ticket-events --partitions 3 --replication-factor 1
+# Use this instead: in Git Bash run `export MSYS_NO_PATHCONV=1` first, then the same commands
+# (bash form, not for Windows PowerShell) docker exec kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --create --topic ticket-events --partitions 3 --replication-factor 1
 docker exec kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --describe --topic ticket-events
 ```
 
@@ -44,9 +45,3 @@ pytest -q
 ```bash
 docker compose down
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `docker exec kafka /opt/kafka/bin/kafka-topics.sh ... (and kafka-consumer-groups.sh)`: in Git Bash run `export MSYS_NO_PATHCONV=1` first, then the same commands.

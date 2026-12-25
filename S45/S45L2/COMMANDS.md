@@ -8,6 +8,8 @@ Every command shown in the video, in order. Run them in bash from the `final/` f
 # Git Bash on Windows only: keep LF line endings in petclinic/ (Git for Windows defaults to core.autocrlf=true)
 export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=core.autocrlf GIT_CONFIG_VALUE_0=false
 python get_petclinic.py
+# On Windows (Git Bash) the formatting check expects CRLF while the sources use LF; this makes Maven expect LF
+export MAVEN_OPTS=-Dspring-javaformat.lineSeparator=LF
 bash upgrade.sh
 python apply_agent_fix.py petclinic/build.gradle
 python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt    # Windows: . .venv/Scripts/activate
@@ -22,6 +24,8 @@ cd vets-service && mvn -B verify && cd ..
 ## 2. Build and start the lab
 
 ```bash
+# On Windows (Git Bash) the formatting check expects CRLF while the sources use LF; this makes Maven expect LF
+export MAVEN_OPTS=-Dspring-javaformat.lineSeparator=LF
 bash build_all.sh
 docker compose up -d
 docker compose ps

@@ -64,7 +64,6 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 1. Local practice
 2. GitHub (needs gh auth login)
 3. Release
-4. Corrections (use these instead)
 
 ## Note about the video
 In the video, some steps are shown as pre-recorded simulations because they need accounts, paid resources, live services or other people. The commands in `COMMANDS.md` are the same. Simulated in the video:

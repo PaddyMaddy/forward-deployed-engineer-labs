@@ -2,6 +2,13 @@
 
 Every command shown in the video, in order. Run them from the top folder of these exercise files.
 
+
+**Also run (PowerShell parses $PWD: as a scoped variable):**
+
+```
+-v "${PWD}:/repo"
+```
+
 ## 1. What the test job runs
 
 ```bash
@@ -30,9 +37,3 @@ git add . ; git commit -m "ci: build, test, scan, deploy"
 git push origin main
 gh run watch
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `docker run ... -v "$PWD:/repo"`: `-v "${PWD}:/repo"`. PowerShell parses $PWD: as a scoped variable.

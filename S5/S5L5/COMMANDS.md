@@ -5,7 +5,8 @@ Every command shown in the video, in order. Run them from the top folder of thes
 ## 1. Local practice
 
 ```bash
-bash git_lab.sh
+# Use this instead: bash git_lab.sh (Git Bash first on PATH) (On Windows `bash` can resolve to WSL, which fails without a Linux distro)
+# (bash form, not for Windows PowerShell) bash git_lab.sh
 cd practice-repos/merge-demo && git log --oneline --graph --all
 ```
 
@@ -28,9 +29,3 @@ git tag -a v1.1.0 -m "v1.1.0: search + VPN triage"
 git push --tags
 gh release create v1.1.0 --generate-notes
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `bash git_lab.sh`: bash git_lab.sh (Git Bash first on PATH). On Windows `bash` can resolve to WSL, which fails without a Linux distro.

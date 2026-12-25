@@ -2,6 +2,13 @@
 
 Every command shown in the video, in order. Run them from the top folder of these exercise files.
 
+
+**Also run (The video copies the config blocks; the command is not listed):**
+
+```
+cp -n ssh/config.example ~/.ssh/config
+```
+
 ## 1. Users and permissions (lab VM)
 
 ```bash
@@ -32,7 +39,7 @@ chmod +x scripts/*.sh
 
 ```bash
 ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_lab -C paddy@paddymaddy.com
-ssh-copy-id -i ~/.ssh/id_ed25519_lab.pub paddy@<lab-ip>
+# (skipped in this lab: There is no second server to copy the key to, and the video does not narrate this command) ssh-copy-id -i ~/.ssh/id_ed25519_lab.pub paddy@<lab-ip>
 ssh paddymaddy-app
 ```
 
@@ -51,10 +58,3 @@ bash from_windows.sh
 pip install -r requirements.txt
 pytest -q
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `ssh-copy-id -i ~/.ssh/id_ed25519_lab.pub paddy@<lab-ip>`: (not run). There is no second server to copy the key to, and the video does not narrate this command.
-- Add this step: `cp -n ssh/config.example ~/.ssh/config`. The video copies the config blocks; the command is not listed.

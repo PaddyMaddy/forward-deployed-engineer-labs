@@ -79,6 +79,5 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 2. MySQL (needs a MySQL server, e.g. docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=change-me mysql:9.7)
 3. Two MySQL sessions: the row lock
 4. Two MySQL sessions: the deadlock
-5. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

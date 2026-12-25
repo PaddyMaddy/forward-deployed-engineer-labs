@@ -18,7 +18,8 @@ kind create cluster --config kind-config.yaml
 docker build -t paddymaddy/triage-api:1.0.0 app
 kind load docker-image paddymaddy/triage-api:1.0.0 --name paddymaddy
 kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
-kubectl -n kube-system patch deployment metrics-server --type=json -p '[{"op":"add","path":"/spec/template/spec/containers/0/args/-","value":"--kubelet-insecure-tls"}]'
+# Use this instead: kubectl ... -p '[{\"op\":\"add\",\"path\":\"/spec/template/spec/containers/0/args/-\",\"value\":\"--kubelet-insecure-tls\"}]'  and the same with backslash-escaped double quotes for the liveness patch (Windows PowerShell 5.1 strips the inner double quotes from a single-quoted JSON argument passed to a native program, so kubectl rejects it; escape each inner quote with a backslash)
+# (bash form, not for Windows PowerShell) kubectl -n kube-system patch deployment metrics-server --type=json -p '[{"op":"add","path":"/spec/template/spec/containers/0/args/-","value":"--kubelet-insecure-tls"}]'
 kubectl top nodes
 ```
 
@@ -33,7 +34,8 @@ kubectl -n paddymaddy-ai patch deploy triage-api --type=json -p '[{"op":"replace
 $p = kubectl -n paddymaddy-ai get pods -o name | Select-Object -First 1; kubectl -n paddymaddy-ai describe $p
 kubectl -n paddymaddy-ai rollout undo deploy/triage-api
 kubectl apply -f k8s/examples/oom-demo.yaml
-kubectl -n paddymaddy-ai describe pod oom-demo
+# Use this instead: same command, then scroll up in the terminal (The Last State block sits above Conditions and Events, so the terminal shows only the Events; scroll up to see Terminated, OOMKilled, exit code 137)
+# (bash form, not for Windows PowerShell) kubectl -n paddymaddy-ai describe pod oom-demo
 kubectl -n paddymaddy-ai delete pod oom-demo
 ```
 
@@ -58,10 +60,3 @@ eksctl create cluster --name paddymaddy --region us-east-1 --enable-auto-mode
 ```bash
 kind delete cluster --name paddymaddy
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `kubectl -n kube-system patch deployment metrics-server --type=json -p '[{"op":"add",...}]'  (and the liveness patch with -p '[{"op":"replace",...}]')`: `kubectl ... -p '[{\"op\":\"add\",\"path\":\"/spec/template/spec/containers/0/args/-\",\"value\":\"--kubelet-insecure-tls\"}]'  and the same with backslash-escaped double quotes for the liveness patch`. Windows PowerShell 5.1 strips the inner double quotes from a single-quoted JSON argument passed to a native program, so kubectl rejects it; escape each inner quote with a backslash.
-- Instead of `kubectl -n paddymaddy-ai describe pod oom-demo (Last State: OOMKilled, exit code 137)`: same command, then scroll up in the terminal. The Last State block sits above Conditions and Events, so the terminal shows only the Events; scroll up to see Terminated, OOMKilled, exit code 137.

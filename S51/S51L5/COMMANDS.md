@@ -51,6 +51,9 @@ Plan against your own subscription only after signing in with `az login` and cre
 
 Expected: `24 passed`.
 
+
+> **Step:** Open config/entra.json and set "audience" to the client ID of your own API app registration (version 2 tokens carry the client ID as the audience). The tests use the placeholder as it ships, so leave it unchanged until you connect a real tenant. 
+
 ## The six fixes (corrected files in this folder)
 
 1. `config/entra.json`: set `audience` to the API registration's client ID (version 2 tokens), not `api://paddymaddy-claims`.

@@ -14,14 +14,7 @@ pytest -q
 
 ```bash
 python -m venv .venv-crew
-.venv-crew/bin/pip install crewai
+.\.venv-crew\Scripts\pip install crewai
 $env:OPENAI_API_KEY="<your key>"
-.venv-crew/bin/python crew.py
+.\.venv-crew\Scripts\python crew.py
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `.venv-crew/bin/pip install crewai`: .\.venv-crew\Scripts\pip install crewai. Windows venv layout.
-- Instead of `.venv-crew/bin/python crew.py`: .\.venv-crew\Scripts\python crew.py. Windows venv layout.

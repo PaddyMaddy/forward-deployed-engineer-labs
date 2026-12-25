@@ -72,6 +72,5 @@ Open a terminal in this folder and follow `COMMANDS.md` in order. The sections a
 
 1. Real servers (optional)
 2. Run
-3. Corrections (use these instead)
 
 See `CHANGES.md` for what was corrected compared with the first version of these files.

@@ -11,15 +11,10 @@ python ocr_pipeline.py data/images/invoice_pm-inv-2041_scan.png
 python annotate.py data/images/invoice_pm-inv-2041_scan.png
 python review.py out/invoice_pm-inv-2041_scan.json
 python review.py out/invoice_pm-inv-2041_scan.json --by Maddy --set invoice_number=PM-INV-2041 --set tax=696.30
-python review.py out/invoice_pm-inv-2041_scan.json --by Maddy --set invoice_number=PM-INV-2041 --set tax=696.30 --set subtotal=8,440.00 --set total=9,136.30
+# Use this instead: ... --set "subtotal=8,440.00" --set "total=9,136.30" (PowerShell 5.1 splits an unquoted value at the comma)
+# (bash form, not for Windows PowerShell) python review.py out/invoice_pm-inv-2041_scan.json --by Maddy --set invoice_number=PM-INV-2041 --set tax=696.30 --set subtotal=8,440.00 --set total=9,136.30
 pytest -q
 ```
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `... --set subtotal=8,440.00 --set total=9,136.30`: ... --set "subtotal=8,440.00" --set "total=9,136.30". PowerShell 5.1 splits an unquoted value at the comma.
 
 ## Programs to install first
 

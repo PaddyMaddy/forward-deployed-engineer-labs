@@ -25,6 +25,10 @@ Refactor legacy-style code safely: pin its behavior with a test, then separate i
 2. Write the characterization test.
 3. Refactor step by step; run the test after each step.
 4. Compare with `final/`.
+> **Use this instead of the command below:** cd final
+pytest -q  
+> Windows PowerShell 5.1 (the default VS Code terminal on Windows) has no && operator; run cd and the command as two lines.
+
 5. Run `cd final && pytest -q`.
 
 ## Expected output
@@ -42,13 +46,6 @@ TOTAL 18716.03
 ## Try it yourself
 - Add a TieredRate tax rule (different rate above an amount).
 - Write a JsonInvoices repository and use it without touching build_report().
-
-## Corrections (use these instead)
-
-These replace the matching commands above, for Windows PowerShell and for the current tool versions.
-
-- Instead of `cd final && pytest -q`: cd final
-pytest -q. Windows PowerShell 5.1 (the default VS Code terminal on Windows) has no && operator; run cd and the command as two lines.
 
 ## What this lab covers
 Refactor legacy-style code safely: pin its behavior with a test, then separate its responsibilities with well-known patterns.
