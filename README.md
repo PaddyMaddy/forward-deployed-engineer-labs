@@ -237,9 +237,9 @@ Each lab folder is self-contained. Sample data in the files is fictional.
 
 ### S32: Mainframe and COBOL for Modernizers
 
-- [S32L2: Demo: COBOL Program Structure, Copybooks, and Batch vs CICS Software Programs](S32-Mainframe-and-COBOL-for-Modernizers/S32L2-COBOL-Program-Structure-Copybooks)
-- [S32L3: Demo: Running CardDemo Batch Programs with GnuCOBOL and Tracing Data](S32-Mainframe-and-COBOL-for-Modernizers/S32L3-Running-CardDemo-Batch-Programs)
-- [S32L4: Mini-lab: Run and Document One CardDemo Batch Program End to End](S32-Mainframe-and-COBOL-for-Modernizers/S32L4-Mini-lab-Run-and-Document-One)
+- [S32L3: Demo: COBOL Program Structure, Copybooks, and Batch vs CICS Software Programs](S32-Mainframe-and-COBOL-for-Modernizers/S32L3-COBOL-Program-Structure-Copybooks)
+- [S32L4: Demo: Running CardDemo Batch Programs with GnuCOBOL and Tracing Data](S32-Mainframe-and-COBOL-for-Modernizers/S32L4-Running-CardDemo-Batch-Programs)
+- [S32L5: Mini-lab: Run and Document One CardDemo Batch Program End to End](S32-Mainframe-and-COBOL-for-Modernizers/S32L5-Mini-lab-Run-and-Document-One)
 
 ### S33: AI-Assisted Modernization Toolchain
 
